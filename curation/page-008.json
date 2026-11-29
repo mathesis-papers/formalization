@@ -203,5 +203,85 @@
     "target": null,
     "title": "[Formalization] For every straight horizontal width k ≥ 2 and nonzero complex corner factors A, B, C and D, no separately holomorphic single family on a nonempty connected open complex domain s… | No DOI | §4.1, remark after Corollary 4.2; §5, Question 5.2",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159\n- Source location: Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.\n- Note location: Section 1, quadratic obstruction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, quadratic obstruction, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For f(x)=b+a(x−1/2)² with a,b>0 and b+a/4≤1, both Occil corrections converge uniformly from below and yield increment a(x−1/2)²/(2n) for every posit… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the pinned degree-four witness to both recipes at all scales and representation degrees.",
+    "references": [
+      "https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159"
+    ],
+    "request": 933,
+    "request_kind": "formalization",
+    "source_digest": "631efb328f2a07e68bcf8a56a03c18dd7a111f0080721d89a5c9cf4afb750a11",
+    "state": "preparing",
+    "statement": "For f(x)=b+a(x−1/2)² with a,b>0 and b+a/4≤1, both Occil corrections converge uniformly from below and yield increment a(x−1/2)²/(2n) for every positive integer n. That increment has a negative coefficient in every representation degree d≥2.",
+    "target": null,
+    "title": "[Formalization] For f(x)=b+a(x−1/2)² with a,b>0 and b+a/4≤1, both Occil corrections converge uniformly from below and yield increment a(x−1/2)²/(2n) for every posit… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159\n- Source location: Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.\n- Note location: Section 1, lower-bound paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, lower-bound paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For continuous convex f:[0,1]→(0,1], gₙ=Bₙf−max|Bₙf−f| converges uniformly to f from below. For the symmetric convex f(x)=1/2+(x−1/2)⁴, B₂f(1/4)−|B₂… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the lower-bound conjunct from the coefficient conjunct covered by the existing Lean proof.",
+    "references": [
+      "https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159"
+    ],
+    "request": 934,
+    "request_kind": "formalization",
+    "source_digest": "fc24a07fb7d592a649f25a84b1eec2497329ddb005e0b55d7b5989abad59512a",
+    "state": "preparing",
+    "statement": "For continuous convex f:[0,1]→(0,1], gₙ=Bₙf−max|Bₙf−f| converges uniformly to f from below. For the symmetric convex f(x)=1/2+(x−1/2)⁴, B₂f(1/4)−|B₂f(1/2)−f(1/2)|−f(1/4)=1/256>0.",
+    "target": null,
+    "title": "[Formalization] For continuous convex f:[0,1]→(0,1], gₙ=Bₙf−max|Bₙf−f| converges uniformly to f from below. For the symmetric convex f(x)=1/2+(x−1/2)⁴, B₂f(1/4)−|B₂… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.",
+    "translations": {}
   }
 ]
