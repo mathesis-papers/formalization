@@ -26673,6 +26673,100 @@
       "claim": "s1",
       "classification": "no_target_yet",
       "contributor": null,
+      "identity": "collected:hanna-a075885:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "e56370896be2bb94704f41eddd6c8be5c8e0446c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/e56370896be2bb94704f41eddd6c8be5c8e0446c/D5/S3/ArithSums/HannaA075885FloorGrowth.lean#L305"
+      },
+      "lineage": "collected:hanna-a075885:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hanna-a075885",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "The series in \\eqref{eq:c} converges. For every integer \\(n\\ge1\\),\n\\begin{equation}\n nc-\\log n-1\\ \\le\\ \\log P_n\\ \\le\\ nc,\n \\qquad\n nc-\\log n-1\\ \\le\\ \\log a(n)\\ \\le\\ nc+\\log(n+1).\n\\end{equation}\nIn particular, \\(a(n)^{1/n}\\to L\\). More precisely, writing \\(h=\\lfloor n/2\\rfloor\\) and \\(g=\\lfloor n/3\\rfloor\\), we have\n\\begin{equation}\n 0<n-h+2-\\frac{a(n)}{P_n}\\le 2^{-(h-g)}.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "A direct proof and extensions of Hanna's floor-product root limit",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 2,
+      "work": "hanna-a075885"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hanna-a075885:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "e56370896be2bb94704f41eddd6c8be5c8e0446c",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/e56370896be2bb94704f41eddd6c8be5c8e0446c/D5/S3/ArithSums/HannaA075885FloorGrowth.lean#L305"
+      },
+      "lineage": "collected:hanna-a075885:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hanna-a075885",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "The row and antidiagonal generating functions of A207645, namely A207643 and A207644, have radii \\(e^{-d}\\) and \\(e^{-3d/4}\\), respectively. The \\(n\\)th roots of the right-border entries \\(Q_{2n}\\) and \\(Q_{2n+1}\\) both converge to \\(e^{2d}\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "A direct proof and extensions of Hanna's floor-product root limit",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 2,
+      "work": "hanna-a075885"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "classification": "no_target_yet",
+      "contributor": null,
       "identity": "collected:hanna-a181074-binomial-exponentials:3:s1",
       "kind": "paper",
       "label": "Theorem",
@@ -81217,6 +81311,153 @@
       },
       "version": 2,
       "work": "zelinsky-2021-conjecture-1-or-density"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:zelinsky-2026-radical-component-density:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+      },
+      "lineage": "collected:zelinsky-2026-radical-component-density:s1",
+      "macros": {
+        "\\rad": "\\operatorname{rad}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "zelinsky-2026-radical-component-density",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For every fixed $\\lambda>0$, put $F=\\{n\\ge2:P(n)^2<n\\}$. Then\n\\[\n (B_\\lambda\\mathbin{\\triangle}F)(x)=O_\\lambda(x/\\log x),\\qquad\n B_\\lambda(x)=(1-\\log 2)x+O_\\lambda(x/\\log x),\n\\]\nwhere $\\triangle$ denotes symmetric difference.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "The density of Zelinsky's radical-component set",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 2,
+      "work": "zelinsky-2026-radical-component-density"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:zelinsky-2026-radical-component-density:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+      },
+      "lineage": "collected:zelinsky-2026-radical-component-density:s2",
+      "macros": {
+        "\\rad": "\\operatorname{rad}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "zelinsky-2026-radical-component-density",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For every fixed $\\lambda>0$ and $S\\subseteq C$,\n$(B_\\lambda\\cap S)(x)/B_\\lambda(x)=o(1/(\\log x)^2)$.\nAt $\\lambda=2$ this proves Conjectures 10 ($S=C$), 12 ($S=C_O$) and\n14 ($S=C_M$, for every nonempty finite set $M$ of primes).",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "The density of Zelinsky's radical-component set",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 2,
+      "work": "zelinsky-2026-radical-component-density"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:zelinsky-2026-radical-component-density:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "415b701de688bfbb9542c8583b0b16be1608eea8",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/415b701de688bfbb9542c8583b0b16be1608eea8/D5/S3/Arith/Abundancy/ZelinskyRadicalComponentDensity.lean"
+      },
+      "lineage": "collected:zelinsky-2026-radical-component-density:s3",
+      "macros": {
+        "\\rad": "\\operatorname{rad}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "zelinsky-2026-radical-component-density",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For every fixed $\\lambda>0$, the set\n$A_\\lambda=\\{n\\ge2:p^{a+1}<\\lambda\\rad(n)\\text{ for some }p^a\\parallel n\\}$\nhas natural density one.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "The density of Zelinsky's radical-component set",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 2,
+      "work": "zelinsky-2026-radical-component-density"
     },
     {
       "attribution": null,
