@@ -1,0 +1,269 @@
+[
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A075887/internal\n- Source location: First Comment and Formula\n- Note location: §2, Ceilings: root growth, not ratio convergence, equation (6) and final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For §2, Ceilings: root growth, not ratio convergence, equation (6) and final paragraph, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the root-growth statement that replaces the asserted asymptotic equivalence.",
+    "references": [
+      "https://oeis.org/A075887/internal"
+    ],
+    "request": 902,
+    "request_kind": "formalization",
+    "source_digest": "bf23735832704d7d0c05ceaaaddc2e220985a6dc82b5925302c5401561daddc5",
+    "state": "preparing",
+    "statement": "For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3.",
+    "target": null,
+    "title": "[Formalization] For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3. | No DOI | First Comment and Formula",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A131385/internal\n- Source location: Hanna’s November 26, 2012 Formula block beginning Limits; related first Comment in A075887\n- Note location: §2, Ceilings: root growth, not ratio convergence, equation (7) and its consequences",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For §2, Ceilings: root growth, not ratio convergence, equation (7) and its consequences, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every integer n≥1, C_{n+1}/C_n=∏_{s|n}(1+1/s). Neither C_{n+1}/C_n nor B_{n+1}/B_n converges: along primes both tend to 2, and along …”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates successive-term ratios from root growth and asymptotic equivalence.",
+    "references": [
+      "https://oeis.org/A131385/internal"
+    ],
+    "request": 903,
+    "request_kind": "formalization",
+    "source_digest": "e1505e5d8cdbc2020ac30c7a4bcb160cba3b4f3201b03b870d937058799a49a9",
+    "state": "preparing",
+    "statement": "For every integer n≥1, C_{n+1}/C_n=∏_{s|n}(1+1/s). Neither C_{n+1}/C_n nor B_{n+1}/B_n converges: along primes both tend to 2, and along powers of 2 both have lower limit at least 3. In particular B_n is not asymptotic to Λ^n.",
+    "target": null,
+    "title": "[Formalization] For every integer n≥1, C_{n+1}/C_n=∏_{s|n}(1+1/s). Neither C_{n+1}/C_n nor B_{n+1}/B_n converges: along primes both tend to 2, and along … | No DOI | Hanna’s November 26, 2012 Formula block beginning Limits; related first Comment in A075887",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Aurel Wintner · 1943 · Eratosthenian Averages, §5 equations (15), (19)–(20), §9 assertion (I), and §20 after criterion (VIII). The mean of a divisor sum with absolutely summable weighted coefficients. Applying the theorem with b(1)=0 and b(j)=log(j/(j−1)) gives the logarithmic rate of the full floor product; the prefix comparison then implies Hanna’s exact limit. The book does not state this application.\n  https://archive.org/details/EratosthenianAverages\n- Olivier Bordellès, Randell Heyman, Igor E. Shparlinski · 2018-08-01 · On a sum involving the Euler function, arXiv:1808.00188v1, Theorem 2.6 and §6.2. The general estimate with f(j)=log(j) gives log P_n=nc+o(n). The inequalities P_n≤a(n)≤(n+1)P_n then independently imply the exact posed limit; the paper does not name A075885.\n  https://arxiv.org/abs/1808.00188v1",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "This is a prior-work/attribution request. Audit the cited earlier result and credit; it is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://archive.org/details/EratosthenianAverages",
+      "https://arxiv.org/abs/1808.00188v1",
+      "https://github.com/the-omega-institute/trureturing/blob/e56370896be2bb94704f41eddd6c8be5c8e0446c/D5/S3/ArithSums/HannaA075885FloorGrowth.lean#L305",
+      "https://oeis.org/history/view?seq=A075885&v=28"
+    ],
+    "request": 904,
+    "request_kind": "attribution_review",
+    "source_digest": "401df8e2983e13a43c68a4ff7e0f6a416501dfe016917608378709dac907c825",
+    "state": "preparing",
+    "statement": "For a(n) = 1 + ∑_{m=1}^n ∏_{k=1}^m floor(n/k), lim_{n→∞} a(n)^(1/n) = L, where log(L) = ∑_{j≥1} log(j)/(j(j+1)).",
+    "target": null,
+    "title": "[Prior work] For a(n) = 1 + ∑_{m=1}^n ∏_{k=1}^m floor(n/k), lim_{n→∞} a(n)^(1/n) = L, where log(L) = ∑_{j≥1} log(j)/(j(j+1)). | OEIS A075885, revision 28 (February 16, 2025), first Comment, internal sequence text line 6; Formula at line 11. Hanna’…",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2005.12115v5\n- Public source: https://arxiv.org/abs/2005.12115v5\n- Source location: §3, p. 9, strict all-component predicate and counting question\n- Note location: Theorem 1, first estimate",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 1, first estimate, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For each fixed real λ>0, let Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n} and F={n≥2 : P(n)^2<n}. Then #( (Bλ △ F) ∩ [1,x] )=Oλ(x/log x) as real x→∞.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This quantifies disagreement between the predicates, which is stronger than equality of limiting densities.",
+    "references": [
+      "https://arxiv.org/abs/2005.12115v5"
+    ],
+    "request": 905,
+    "request_kind": "formalization",
+    "source_digest": "d8c7200898f570b014c6d55ef66dfb214b89d205a97192b98bf737ef091f8c40",
+    "state": "preparing",
+    "statement": "For each fixed real λ>0, let Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n} and F={n≥2 : P(n)^2<n}. Then #( (Bλ △ F) ∩ [1,x] )=Oλ(x/log x) as real x→∞.",
+    "target": null,
+    "title": "[Formalization] For each fixed real λ>0, let Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n} and F={n≥2 : P(n)^2<n}. Then #( (Bλ △ F) ∩ [1,x] )=Oλ(x/log x) as real x→∞. | No DOI | §3, p. 9, strict all-component predicate and counting question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2005.12115v5\n- Public source: https://arxiv.org/abs/2005.12115v5\n- Source location: §3, p. 9, counting question\n- Note location: Theorem 1, second estimate",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 1, second estimate, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For each fixed real λ>0 and Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n}, one has Bλ(x)=(1−log 2)x+Oλ(x/log x) as real x→∞.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The existing declaration gives the limit at natural endpoints, not the stated error term.",
+    "references": [
+      "https://arxiv.org/abs/2005.12115v5"
+    ],
+    "request": 906,
+    "request_kind": "formalization",
+    "source_digest": "1a2e68c857331786a6a7c89237bff6b78bd8e63f30168b00e4d3a4d87b9173bc",
+    "state": "preparing",
+    "statement": "For each fixed real λ>0 and Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n}, one has Bλ(x)=(1−log 2)x+Oλ(x/log x) as real x→∞.",
+    "target": null,
+    "title": "[Formalization] For each fixed real λ>0 and Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n}, one has Bλ(x)=(1−log 2)x+Oλ(x/log x) as real x→∞. | No DOI | §3, p. 9, counting question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2005.12115v5\n- Public source: https://arxiv.org/abs/2005.12115v5\n- Source location: §3, pp. 9–10, Conjectures 10, 12 and 14\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For each fixed real λ>0 and each subset S of the primitive non-deficient positive integers, (Bλ∩S)(x)/Bλ(x)=o(1/(log x)^2) as real x→∞, where Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n}.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The rate uses Erdős’s quantitative sparsity theorem, whereas the pinned relative-density declarations give convergence without a rate.",
+    "references": [
+      "https://arxiv.org/abs/2005.12115v5"
+    ],
+    "request": 907,
+    "request_kind": "formalization",
+    "source_digest": "adfbc54980aa0a876d528d0ae93299b932a78b77262834e26607c49931f79f4a",
+    "state": "preparing",
+    "statement": "For each fixed real λ>0 and each subset S of the primitive non-deficient positive integers, (Bλ∩S)(x)/Bλ(x)=o(1/(log x)^2) as real x→∞, where Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n}.",
+    "target": null,
+    "title": "[Formalization] For each fixed real λ>0 and each subset S of the primitive non-deficient positive integers, (Bλ∩S)(x)/Bλ(x)=o(1/(log x)^2) as real x→∞, where Bλ={n≥2 : p^(a+1)<λ rad(n) for every p^a∥n}. | No DOI | §3, pp. 9–10, Conjectures 10, 12 and 14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2005.12115v5\n- Public source: https://arxiv.org/abs/2005.12115v5\n- Source location: §3, p. 9, definition of A and its density-one assertion\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For each fixed real λ>0, Aλ={n≥2 : p^(a+1)<λ rad(n) for at least one p^a∥n} has natural density one.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This is the companion existential predicate; neither pinned declaration gives its density.",
+    "references": [
+      "https://arxiv.org/abs/2005.12115v5"
+    ],
+    "request": 908,
+    "request_kind": "formalization",
+    "source_digest": "b725806e60c3dfedf25cf97e5967d5d41b2bb6cc9e05efa1bea6654a7a2d6ecc",
+    "state": "preparing",
+    "statement": "For each fixed real λ>0, Aλ={n≥2 : p^(a+1)<λ rad(n) for at least one p^a∥n} has natural density one.",
+    "target": null,
+    "title": "[Formalization] For each fixed real λ>0, Aλ={n≥2 : p^(a+1)<λ rad(n) for at least one p^a∥n} has natural density one. | No DOI | §3, p. 9, definition of A and its density-one assertion",
+    "translations": {}
+  }
+]
