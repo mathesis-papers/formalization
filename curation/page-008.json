@@ -345,5 +345,545 @@
     "target": null,
     "title": "[Formalization] If G is finite, p is prime, and C≤Z(G) has order p, then for each T in {S,D,B} and 0≤m≤|G|, T_G(m) is congruent modulo p to zero when p∤m, and to T_(G/C)(m/p) when p∣m. | No DOI | Section 6, Question 6.3, p. 18 (motivation)",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Question 6.3, p. 18 (motivation)\n- Note location: note.tex, Proposition 3, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Proposition 3, p. 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For a prime p and a finite group G of order p^d, each of S_G(m), D_G(m), and B_G(m) is divisible by p whenever 0<m<|G|.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the positive result at every proper nonempty size for power-of-two dicyclic parameters.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 911,
+    "request_kind": "formalization",
+    "source_digest": "ea73526c1cde43f59dcbec3cf503440cc4926c47fda23236ac68d91f029c2306",
+    "state": "preparing",
+    "statement": "For a prime p and a finite group G of order p^d, each of S_G(m), D_G(m), and B_G(m) is divisible by p whenever 0<m<|G|.",
+    "target": null,
+    "title": "[Formalization] For a prime p and a finite group G of order p^d, each of S_G(m), D_G(m), and B_G(m) is divisible by p whenever 0<m<|G|. | No DOI | Section 6, Question 6.3, p. 18 (motivation)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Question 6.3, p. 18 (motivation)\n- Note location: note.tex, Proposition 4, pp. 2–3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Proposition 4, pp. 2–3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For n=2^r q≥1 with q odd and 0≤m≤4n, each dicyclic comparison count is even if 2^(r+1)∤m and is congruent modulo two otherwise to the corresponding count in the dihedral group of order…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the parity of each class at every size, not just at the first failure.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 912,
+    "request_kind": "formalization",
+    "source_digest": "c04208e39026f2ef481b470ead4cf1dfb5826d336ccebfe36fa76ac36ccc3d7d",
+    "state": "preparing",
+    "statement": "For n=2^r q≥1 with q odd and 0≤m≤4n, each dicyclic comparison count is even if 2^(r+1)∤m and is congruent modulo two otherwise to the corresponding count in the dihedral group of order 2q at size m/2^(r+1).",
+    "target": null,
+    "title": "[Formalization] For n=2^r q≥1 with q odd and 0≤m≤4n, each dicyclic comparison count is even if 2^(r+1)∤m and is congruent modulo two otherwise to the corresponding count in the dihedral group of order… | No DOI | Section 6, Question 6.3, p. 18 (motivation)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Question 6.3, p. 18 (motivation)\n- Note location: note.tex, Lemma 5, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Lemma 5, p. 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For each odd q≥1, the exact size-two (S,D,B) counts in the dihedral group of order 2q are (q(q−1),0,q²).”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the balanced class as the only odd class at the first failure.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 913,
+    "request_kind": "formalization",
+    "source_digest": "d9eb9406ecf80444c9df3e155c8b1178831a2b6b47a8bd932a36b14dacfb7308",
+    "state": "preparing",
+    "statement": "For each odd q≥1, the exact size-two (S,D,B) counts in the dihedral group of order 2q are (q(q−1),0,q²).",
+    "target": null,
+    "title": "[Formalization] For each odd q≥1, the exact size-two (S,D,B) counts in the dihedral group of order 2q are (q(q−1),0,q²). | No DOI | Section 6, Question 6.3, p. 18 (motivation)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Question 6.3, p. 18\n- Note location: note.tex, Corollary 6, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Corollary 6, p. 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For n≥1 and every odd m with 1≤m≤4n, all three comparison counts in Dic_(4n) are even.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the posing paper’s size-three observation to every odd size.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 914,
+    "request_kind": "formalization",
+    "source_digest": "5f84a7a455d9c73757ac376bf7c014c580f24f732e827ff4b70d84770ad0606c",
+    "state": "preparing",
+    "statement": "For n≥1 and every odd m with 1≤m≤4n, all three comparison counts in Dic_(4n) are even.",
+    "target": null,
+    "title": "[Formalization] For n≥1 and every odd m with 1≤m≤4n, all three comparison counts in Dic_(4n) are even. | No DOI | Section 6, Question 6.3, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5269/bspm.78446\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Questions 6.1–6.3, p. 18; Tables 1–2, p. 3; DOI source, Lemma 3.1 and following paragraph\n- Note location: note.tex, Section 4, p. 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Section 4, p. 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For Dic₁₂ and m=4 the exact (S,D,B) counts are (126,228,141). At fixed m=4, 4 does not divide the gcd of the MS…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Verifies the exact numerical antecedent and the two divisibility consequences independently of the odd-total proof.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1",
+      "https://doi.org/10.5269/bspm.78446"
+    ],
+    "request": 915,
+    "request_kind": "formalization",
+    "source_digest": "60d20bb4024a894099794323a614442403f925680126c5608bc6a7ae81fb3ddc",
+    "state": "preparing",
+    "statement": "For Dic₁₂ and m=4 the exact (S,D,B) counts are (126,228,141). At fixed m=4, 4 does not divide the gcd of the MSTD counts over eligible n≥3; at fixed n=3, 12 does not divide the gcd of the MSTD counts over m≥2.",
+    "target": null,
+    "title": "[Formalization] For Dic₁₂ and m=4 the exact (S,D,B) counts are (126,228,141). At fixed m=4, 4 does not divide the gcd of the MS… | DOI:10.5269/bspm.78446 | Section 6, Questions 6.1–6.3, p. 18; Tables 1–2, p. 3; DOI source, Lemma 3.1 and following paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Conjectures 6.1–6.2, p. 18\n- Note location: note.tex, Theorem 7, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Theorem 7, p. 4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For fixed m≥3 and G=Dic_(4n), S_G(m)=(m+binom(m,2))(2n)^m/m!+O_m(n^(m−1)) and D_G(m)=(1_{m=3}+sum_{h=4}^m binom(m,h))(2n)^m/m!+O_m(n^(m−1)) as n tends to infinity.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the comparison for each rotation/coset split and the error bound for additional collisions.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 916,
+    "request_kind": "formalization",
+    "source_digest": "8754c78cb7105ca559616389e23fd0085b0d6de9da0633c79e2bd70ca7ffb1fc",
+    "state": "preparing",
+    "statement": "For fixed m≥3 and G=Dic_(4n), S_G(m)=(m+binom(m,2))(2n)^m/m!+O_m(n^(m−1)) and D_G(m)=(1_{m=3}+sum_{h=4}^m binom(m,h))(2n)^m/m!+O_m(n^(m−1)) as n tends to infinity.",
+    "target": null,
+    "title": "[Formalization] For fixed m≥3 and G=Dic_(4n), S_G(m)=(m+binom(m,2))(2n)^m/m!+O_m(n^(m−1)) and D_G(m)=(1_{m=3}+sum_{h=4}^m binom(m,h))(2n)^m/m!+O_m(n^(m−1)) as n tends to infinity. | No DOI | Section 6, Conjectures 6.1–6.2, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Conjectures 6.1–6.2, p. 18\n- Note location: note.tex, Corollary 8, p. 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Corollary 8, p. 4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For each fixed m≥2 and all sufficiently large n, S_Dic(4n)(m)>D_Dic(4n)(m) for 2≤m≤5 and S_Dic(4n)(m)<D_Dic(4n)(m) for m≥6. For every fixed m≥2, S_Dic(4n)(m)>2^(m/2) for all sufficiently lar…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures both the corrected dominance threshold and the positive resolution of the lower-bound conjecture.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 917,
+    "request_kind": "formalization",
+    "source_digest": "ac08a2bf15fff6dd453492aaaba441379e2a024b30d771597ca60d09788de74f",
+    "state": "preparing",
+    "statement": "For each fixed m≥2 and all sufficiently large n, S_Dic(4n)(m)>D_Dic(4n)(m) for 2≤m≤5 and S_Dic(4n)(m)<D_Dic(4n)(m) for m≥6. For every fixed m≥2, S_Dic(4n)(m)>2^(m/2) for all sufficiently large n.",
+    "target": null,
+    "title": "[Formalization] For each fixed m≥2 and all sufficiently large n, S_Dic(4n)(m)>D_Dic(4n)(m) for 2≤m≤5 and S_Dic(4n)(m)<D_Dic(4n)(m) for m≥6. For every fixed m≥2, S_Dic(4n)(m)>2^(m/2) for all sufficiently lar… | No DOI | Section 6, Conjectures 6.1–6.2, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17457v1\n- Public source: https://arxiv.org/html/2611.17457v1\n- Source location: Equation (23) and §5.3\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Lemma 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For positive integers n,m and real Ω≠0, the full Poisson center of the canonical bracket on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) is exactly ℝ[u−v].”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "States center equality independently of the odd-exponent obstruction.",
+    "references": [
+      "https://arxiv.org/abs/2611.17457v1",
+      "https://arxiv.org/html/2611.17457v1"
+    ],
+    "request": 918,
+    "request_kind": "formalization",
+    "source_digest": "7baecd6bbaa247dfa0361fe97e272386c6d3f7bd821ad6a68e91ca4cbca6ec6e",
+    "state": "preparing",
+    "statement": "For positive integers n,m and real Ω≠0, the full Poisson center of the canonical bracket on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) is exactly ℝ[u−v].",
+    "target": null,
+    "title": "[Formalization] For positive integers n,m and real Ω≠0, the full Poisson center of the canonical bracket on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) is exactly ℝ[u−v]. | No DOI | Equation (23) and §5.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17457v1\n- Public source: https://arxiv.org/html/2611.17457v1\n- Source location: §5.2, (26)–(27)\n- Note location: Section 1, Relation to earlier results",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Section 1, Relation to earlier results, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For positive integers n,m and real Ω≠0, the full Poisson center of the alternative bracket on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) is exactly ℝ[u+v].”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Completes the formal center calculation for both signs.",
+    "references": [
+      "https://arxiv.org/abs/2611.17457v1",
+      "https://arxiv.org/html/2611.17457v1"
+    ],
+    "request": 919,
+    "request_kind": "formalization",
+    "source_digest": "52bfe610b46626d83a49c168a3a8372181fea49792a3aa787dbc93ce40dd8023",
+    "state": "preparing",
+    "statement": "For positive integers n,m and real Ω≠0, the full Poisson center of the alternative bracket on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) is exactly ℝ[u+v].",
+    "target": null,
+    "title": "[Formalization] For positive integers n,m and real Ω≠0, the full Poisson center of the alternative bracket on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) is exactly ℝ[u+v]. | No DOI | §5.2, (26)–(27)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17457v1\n- Public source: https://arxiv.org/html/2611.17457v1\n- Source location: §5.3, (28)–(29)\n- Note location: Theorem 1, even-exponent direction",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 1, even-exponent direction, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For positive integers n,m with at least one even and real Ω≠0, the canonical and alternative brackets on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) are isomorphic as real Poisson algebras.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines with the pinned odd obstruction to give the full parity criterion.",
+    "references": [
+      "https://arxiv.org/abs/2611.17457v1",
+      "https://arxiv.org/html/2611.17457v1"
+    ],
+    "request": 920,
+    "request_kind": "formalization",
+    "source_digest": "ef5a7c161aa25aea1183e96a3a82639028bde3f6fe5b065f689136d13ffccad5",
+    "state": "preparing",
+    "statement": "For positive integers n,m with at least one even and real Ω≠0, the canonical and alternative brackets on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) are isomorphic as real Poisson algebras.",
+    "target": null,
+    "title": "[Formalization] For positive integers n,m with at least one even and real Ω≠0, the canonical and alternative brackets on ℝ[u,v,x,y]/(x²+y²−uⁿvᵐ) are isomorphic as real Poisson algebras. | No DOI | §5.3, (28)–(29)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17457v1\n- Public source: https://arxiv.org/html/2611.17457v1\n- Source location: §5.3, (30) and following paragraph\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For positive integers n,m and real Ω≠0, no real Poisson isomorphism of the two full quotient algebras induces a bijection of the real character subset u,v≥0 onto itself.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates preservation of the physical domain from abstract Poisson isomorphism.",
+    "references": [
+      "https://arxiv.org/abs/2611.17457v1",
+      "https://arxiv.org/html/2611.17457v1"
+    ],
+    "request": 921,
+    "request_kind": "formalization",
+    "source_digest": "455954dd242730309874e525732fe796b2d62be7df9603702f33ac42f70d75e1",
+    "state": "preparing",
+    "statement": "For positive integers n,m and real Ω≠0, no real Poisson isomorphism of the two full quotient algebras induces a bijection of the real character subset u,v≥0 onto itself.",
+    "target": null,
+    "title": "[Formalization] For positive integers n,m and real Ω≠0, no real Poisson isomorphism of the two full quotient algebras induces a bijection of the real character subset u,v≥0 onto itself. | No DOI | §5.3, (30) and following paragraph",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.17457v1\n- Public source: https://arxiv.org/html/2611.17457v1\n- Source location: §5.2 final paragraph; §5.3 after (30)\n- Note location: Theorem 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For positive integers n,m and real Ω≠0, on the locus u,v>0 and x²+y²=uⁿvᵐ, every canonical symplectic leaf has infinite area and each alternative leaf at u+v=h>0 has area 2πh/|Ω|. The two re…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguishes the open physical domains without assuming an extension to the boundary or to the full algebra.",
+    "references": [
+      "https://arxiv.org/abs/2611.17457v1",
+      "https://arxiv.org/html/2611.17457v1"
+    ],
+    "request": 922,
+    "request_kind": "formalization",
+    "source_digest": "297cff4598e471413b0af2f8c95240f16bc3276999b30999593e2caac60333a3",
+    "state": "preparing",
+    "statement": "For positive integers n,m and real Ω≠0, on the locus u,v>0 and x²+y²=uⁿvᵐ, every canonical symplectic leaf has infinite area and each alternative leaf at u+v=h>0 has area 2πh/|Ω|. The two restricted Poisson manifolds are not smoothly Poisson-isomorphic.",
+    "target": null,
+    "title": "[Formalization] For positive integers n,m and real Ω≠0, on the locus u,v>0 and x²+y²=uⁿvᵐ, every canonical symplectic leaf has infinite area and each alternative leaf at u+v=h>0 has area 2πh/|Ω|. The two re… | No DOI | §5.2 final paragraph; §5.3 after (30)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Neetu, Anupriya Shetty, B. R. Shankar · 2025-10 · A Note on Sumsets and Difference Sets in Groups of Order 12, Lemma 3.1, p. 6, and the first paragraph after its proof, p. 7. Among the 495 four-element subsets of the order-twelve dicyclic group, 126 are MSTD and 228 are MDTS. The remaining 141 are balanced, refuting the universal parity assertion. The count 126 also supplies the counterinstances for Questions 6.1 and 6.2.\n  https://doi.org/10.5269/bspm.78446",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "This is a prior-work/attribution request. Audit the cited earlier result and credit; it is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1",
+      "https://doi.org/10.5269/bspm.78446",
+      "https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S3/FiniteGroups/SubsetProducts/DicyclicSubsetParityRefutation.lean"
+    ],
+    "request": 923,
+    "request_kind": "attribution_review",
+    "source_digest": "5518bfcb469d1839980b4eef8f421df71e1507686b0440eea4a799ea0cbf5359",
+    "state": "preparing",
+    "statement": "For every integer n≥3 and 2≤m≤2n, all three MSTD, MDTS and balanced m-subset counts in Dic_(4n) are even.",
+    "target": null,
+    "title": "[Prior work] For every integer n≥3 and 2≤m≤2n, all three MSTD, MDTS and balanced m-subset counts in Dic_(4n) are even. | arXiv:2602.09073v1, Section 6, Question 6.3, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Daniel Daigle · 2004-03 · Lemma 2.10, p. 55. The defining polynomial of a Danielewski surface is determined up to affine substitution and a unit factor. For t≠0 this distinguishes the complexified canonical fiber, whose polynomial has two distinct roots, from the complexified odd alternative zero fiber, whose polynomial has one.\n  https://doi.org/10.18910/7758\n- V. V. Bavula · 2019-02-02 · Corollary 3.2(1), p. 9; defining relations (1), p. 2. The Poisson center theorem gives ℝ[u−sv] for both signs after complexification and descent. Consequently an isomorphism would send the alternative zero fiber to some canonical fiber u−v=t.\n  https://arxiv.org/abs/1902.00695v1\n- Jérémy Blanc, Anna Bot and Pierre-Marie Poloni · 2021-08-27 · Theorem 3.2, p. 7; Proposition 3.20, p. 18; Proposition 3.21(1)(ii), p. 19. Restates Daigle’s criterion and distinguishes the two real forms at t=0, treating n+m=2 separately from even n+m≥4. Combined with Bavula and Daigle, this excludes every possible matching fiber and gives the negative answer.\n  https://arxiv.org/abs/2108.12389v1",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "This is a prior-work/attribution request. Audit the cited earlier result and credit; it is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1902.00695v1",
+      "https://arxiv.org/abs/2108.12389v1",
+      "https://arxiv.org/pdf/2611.17457v1#page=5",
+      "https://doi.org/10.18910/7758",
+      "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+    ],
+    "request": 924,
+    "request_kind": "attribution_review",
+    "source_digest": "90a5e8ba5ae03c9779a63c9f68fa957856c620c0d01520c6659207f9f1cc77e0",
+    "state": "preparing",
+    "statement": "For m and n both odd: “we leave open whether the two algebras are isomorphic by a nonlinear change of generators.”",
+    "target": null,
+    "title": "[Prior work] For m and n both odd: “we leave open whether the two algebras are isomorphic by a nonlinear change of generators.” | §5.3, p. 5, immediately after (29); repeated in §7, p. 7",
+    "translations": {}
   }
 ]
