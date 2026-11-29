@@ -885,5 +885,169 @@
     "target": null,
     "title": "[Prior work] For m and n both odd: “we leave open whether the two algebras are isomorphic by a nonlinear change of generators.” | §5.3, p. 5, immediately after (29); repeated in §7, p. 7",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S2.T1\n- Source location: Lemma 2.2 and Table 2.1\n- Note location: Proposition 1, five-round bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Proposition 1, five-round bound, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “In any Steiner triple system, at most 25 points are burned by the end of five ordinary rounds.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned file proves the four-round cap of 8 but bounds round five by 37; the sharp cap of 25 supplies the order-27 lower bound.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S2.T1"
+    ],
+    "request": 925,
+    "request_kind": "formalization",
+    "source_digest": "635cac8d9271d0f2984cc6eaff32f455ab69fac4554502769237af9bcb91c4d0",
+    "state": "preparing",
+    "statement": "In any Steiner triple system, at most 25 points are burned by the end of five ordinary rounds.",
+    "target": null,
+    "title": "[Formalization] In any Steiner triple system, at most 25 points are burned by the end of five ordinary rounds. | No DOI | Lemma 2.2 and Table 2.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p5.1\n- Source location: Section 5, paragraph beginning “Theorems 4.7 and 4.8”\n- Note location: Theorem 2, construction-independent lower bound",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 2, construction-independent lower bound, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “Let H be the cyclic Steiner triple system of translates of {0,1,4} and {0,2,7} modulo 13. Every doubling and every tripling of H has ordinary burning number at least 6, stric…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the increase independently of a chosen block rule; the existing Lean declaration treats only Bose tripling.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S5.p5.1"
+    ],
+    "request": 926,
+    "request_kind": "formalization",
+    "source_digest": "b24ce03caeeee78e4183e876b06fe7a6d9a7c04f437e82f2bd1bdd1eade2e2ae",
+    "state": "preparing",
+    "statement": "Let H be the cyclic Steiner triple system of translates of {0,1,4} and {0,2,7} modulo 13. Every doubling and every tripling of H has ordinary burning number at least 6, strictly greater than b(H)=5.",
+    "target": null,
+    "title": "[Formalization] Let H be the cyclic Steiner triple system of translates of {0,1,4} and {0,2,7} modulo 13. Every doubling and every tripling of H has ordinary burning number at least 6, stric… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p5.1\n- Source location: Section 5, paragraph beginning “Theorems 4.7 and 4.8”\n- Note location: Theorem 2 and Section 4, D1 and D2 rows",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 2 and Section 4, D1 and D2 rows, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),o…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies six-round attainment for the cyclic-midpoint and paired-copy doublings.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S5.p5.1"
+    ],
+    "request": 927,
+    "request_kind": "formalization",
+    "source_digest": "6fc7fe0e16bd728943cba2a3f30f4b848ca2bc49c7fdfca2c7e05721e2c7e10e",
+    "state": "preparing",
+    "statement": "For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),overline(k+d)} for k modulo 13 and 1≤d≤6. D2 retains the base blocks and adds {x,x̄,∞} and the three two-barred lifts of every base block.",
+    "target": null,
+    "title": "[Formalization] For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),o… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p5.1\n- Source location: Section 5, paragraph beginning “Theorems 4.7 and 4.8”\n- Note location: Theorem 2 and Section 4, Product row",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 2 and Section 4, Product row, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For the cyclic system H above, the coordinatewise product with STS(3), with pair completion (x,i)*(y,j)=(x*y,−i−j) where the second coordinate is modulo 3, has ordinary burni…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies attainment for the affine-preserving tripling rule, separately from Bose.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S5.p5.1"
+    ],
+    "request": 928,
+    "request_kind": "formalization",
+    "source_digest": "1c3a51740f350d7943845e25a44355ea5aef4567f37b8203c148044b6a52357c",
+    "state": "preparing",
+    "statement": "For the cyclic system H above, the coordinatewise product with STS(3), with pair completion (x,i)*(y,j)=(x*y,−i−j) where the second coordinate is modulo 3, has ordinary burning number 6.",
+    "target": null,
+    "title": "[Formalization] For the cyclic system H above, the coordinatewise product with STS(3), with pair completion (x,i)*(y,j)=(x*y,−i−j) where the second coordinate is modulo 3, has ordinary burni… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
+    "translations": {}
   }
 ]
