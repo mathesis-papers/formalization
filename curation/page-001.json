@@ -3150,29 +3150,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: Four-level closure separation at Narasimhachar–Gour's Conjecture 1 (Supplementary Sec. S2 F, p. S11): beyond Maestro's exact qutrit separation (2026), using Dykema–Juschenko (2009), by Haobo Ma and Wenlin Zhang.\n- Exact public version: https://github.com/mathesis-papers/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/blob/main/manuscript/note.tex (Lemma 3, Section 3; frozen Mathesis version 3).\n- Immutable mathematical input: [version-3 PDF](https://mathesis-omega-research.apps.chrono-ai.fun/api/v1/collected-papers/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/files/pdf?version=3), SHA-256 3567c8c170be766be683a3af63dbfabc336094af604e1f4c285b08d060297162.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation?version=3.\n- Paper repository: https://github.com/mathesis-papers/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation.\n- DOI: the frozen metadata omitted it; exact version 3 is verified as https://doi.org/10.5281/zenodo.24209470 (concept DOI 10.5281/zenodo.24209469), with PDF and source hashes matching the frozen inputs. Earlier literature retains its own distinct source identifiers.\n- Prior work: Narasimhachar–Gour (2015), DOI 10.1038/ncomms8689, Supplementary S2 F; Dykema–Juschenko (2009 preprint/2011 journal), DOI 10.7146/math.scand.a-15186; Haagerup–Musat (2011), DOI 10.1007/s00220-011-1216-y; Musat–Rørdam (2020), DOI 10.1007/s00220-019-03449-w; Maestro v0.1, Minimum Bath Dimension for Qutrit Cooling Maps (27 August 2026). Preserve the original attribution in the manuscript, including Kümmerer's earlier obstruction.\n\n\n10.5281/zenodo.24209470 | Lemma 3, Section 3\n\n- Book and chapter: books/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation/zh/ and en/, result `gram-gap`; exact catalog identity `collected:narasimhachar-gour-2015-cooling-map-thermal-operation-refutation:3:s3`.\n- Use: teach the four-level cooling obstruction and its precise consequences; this attributed remark has no verification badge.\n- Contribution route: coordinate this scope here, then use a focused branch in a contributor fork and PR directly to the-omega-institute/trureturing:dev under existing admission/review/CI rules. No preliminary Mathesis-fork merge is required. GitHub activity grants no platform receipt or points.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "Inspected revision: 0eae8e045cb2ba958e2097dbac034f62f9c1dd7a. [Public source](https://github.com/the-omega-institute/trureturing/blob/0eae8e045cb2ba958e2097dbac034f62f9c1dd7a/D5/S3/QuantumChannels/CoolingMapThermalOperationRefutation.lean), corresponding Golden/Frozen state and Blueprint. Also searched the frozen QuantumChannels and Quantum/Thermal inventories, the SchurChannelMixedUnitaryDistance and UnitaryKrausMixingInvariance sources, and all open and closed shared-request titles/bodies (75 issues at registration). No matching request was present. The repository-wide recursive tree was truncated; the two relevant directory inventories were fetched separately. This is a scoped search, not a claim about every library theorem.\n\nThe inspected public result proves only failure of universal exact equivalence. Private block lemmas are specialized to the fixed uniform input; the public signature supplies neither this complete general statement nor quantitative, closure, or sibling conclusions. Reuse existing lemmas where applicable.",
-    "motivation": "teach the four-level cooling obstruction and its precise consequences; this attributed remark has no verification badge.",
+    "basis": "existing_admitted_target",
+    "contribution": "Formalize normalized Hilbert–Schmidt residual estimates for both row relations, use unitarity to bound the Hermitian and skew-Hermitian parts of V₀V₁*, and derive 1≤12√δ. Preserve the rational constant for all g≥1.",
+    "credit": "The rational quantitative lemma is written by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI). Preserve the manuscript chronology: Kümmerer, Dykema–Juschenko, Haagerup–Musat, and the distinct Maestro qutrit separation. No new proof or novelty claim is made here.",
+    "gaps": [],
+    "known_evidence": "The existential entry formulation replaces only the notation for a maximum over the fixed nonempty 16-entry set. It does not replace the dimension-uniform inequality by exact non-equality. This preparer has read the full manuscript and the full 511-line comparison module.\n\nOriginal author dependency reading: All quantitative inputs appear in the complete source proof: normalized Hilbert–Schmidt norm, unitary norm one, submultiplicativity by operator norm, the two exact B-row residuals, and the triangle inequality. The exact obstruction theorem is motivational, not an extra hypothesis.",
+    "motivation": "A positive distance uniform in bath dimension turns an exact algebraic obstruction into a closure obstruction. This is the quantitative input to the four-level thermal-output separation and its extensions.",
     "references": [
       "https://doi.org/10.5281/zenodo.24209470",
       "https://github.com/mathesis-papers/narasimhachar-gour-2015-cooling-map-thermal-operation-refutation",
@@ -3184,11 +3167,18 @@
     "request": 78,
     "request_kind": "formalization",
     "source_digest": "124742de3e14f9f6a0608c9a21f78f201d5236c74e2ca4572b4cd2d74c2e9080",
-    "state": "preparing",
-    "statement": "For any four $g\\times g$ unitaries, $g\\geq1$, their correlation matrix\n$D_{jk}=g^{-1}\\Tr(V_jV_k^\\dagger)$ satisfies\n$\\max_{j,k}|D_{jk}-C_{jk}|\\geq1/144$.\n\n### Definitions resolving the source equation references\n\nUse system indices 0,1,2,3. The fixed data are H=diag(0,1,3,7), B with rows (1,0), (0,1), (3/5,4/5), (3/5,4i/5), C=BB*, rho=|+><+| with |+>=(1/2)sum_j|j>, sigma=C/4. The two diagonal Kraus operators are diag(1,0,3/5,3/5) and diag(0,1,4/5,4i/5). Equation (1) means T(rho)=Tr_A[U(rho tensor P0/g)U*], with an arbitrary nonzero finite ancilla, arbitrary real energy spectrum, full ground projector P0 of rank g>=1, and [U,H tensor I+I tensor H_A]=0. Norm 1 means the full trace norm, without the conventional factor 1/2.\n\nSource: Lemma 3, Section 3. Preserve every stated quantifier and boundary case; follow the complete proof in the public version-3 manuscript for extensions. This is manuscript-proved mathematics awaiting exact public formalization, not a conjecture.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For every positive matrix size g and four complex g-by-g unitaries V₀,…,V₃, the normalized trace correlation matrix differs by at least 1/144 in some entry from the fixed rational rank-two matrix C=BB*. The four rows of B are (1,0), (0,1), (3/5,4/5), and (3/5,4i/5).",
+    "target": "request-78",
     "title": "[Formalization] Dimension-independent rational four-unitary Gram gap | 10.5281/zenodo.24209470 | Lemma 3, Section 3",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要形式化两个行关系的归一化 Hilbert–Schmidt 残差估计，再利用酉性分别控制 V₀V₁* 的 Hermitian 与斜 Hermitian 部分，推出 1≤12√δ，准确保留所有正维数下的有理常数。",
+        "credit": "该有理定量引理由 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）书面证明。必须保留原文对 Kümmerer、Dykema–Juschenko、Haagerup–Musat 的先行结果，以及 Maestro 不同的三能级分离的署名。",
+        "motivation": "与浴空间维数无关的正距离，把精确实现的不可能性加强为闭包中的不可能性，是四能级热操作迹范数分离及其推广的定量输入。",
+        "statement": "对每个正整数 g 和四个 g 阶复酉矩阵，其归一化迹相关矩阵至少有一个元素与固定矩阵 C=BB* 相差 1/144。B 的四行明确为 (1,0)、(0,1)、(3/5,4/5)、(3/5,4i/5)。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -3673,6 +3663,45 @@
     "statement": "Among distinct-part partitions, $R>0$ means odd length and $R<0$\nmeans even length. Thus the distinct negative-sum count is\n\\mathrm{A067661}$(m)$ for $m>0$, and is zero at $m=0$.\nThe distinct nonnegative-sum count is \\mathrm{A067659}$(m)$ for $m>0$,\nwith the empty partition added at zero.\nThe identification of the distinct negative-sum count with A067659\nin A344608, CROSSREFS, fails at $m=5$: $(4,1),(3,2)$ give two\nnegative objects, whereas $(5)$ is the sole positive one.\n\nNotation: partitions have positive parts in nonincreasing order, weight m and length k; R(lambda)=sum_i (-1)^(k-i) lambda_i, R(empty)=0. O and E count odd/even lengths, p=O+E, C counts R>=0 and N counts R<0. The empty partition is counted in p(0)=E(0)=C(0)=1. All indices are nonnegative integers unless explicitly restricted.",
     "target": null,
     "title": "[Formalization] Distinct-part reverse-alternating count correction | DOI:10.5281/zenodo.24209474 | Corollary 5, Section 3, PDF page 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Strictness and sibling corrections for OEIS A344611, FORMULA, with an alternative derivation of Manyama's (2026) convolution, by Haobo Ma and Wenlin Zhang.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      }
+    ],
+    "known_evidence": "Inspected public commit 8a24ea4e79de962725aab9d9b49cc605fcc211d8, including WisemanA344611OddLengthInjection.lean, its Golden/Frozen/state declaration evidence, its blueprint and TrimmedAlternatingPartitions.lean. The recorded paper source at d133fcb1d5e4878bdf5232fd0c07ef2abb3da1d9 is byte-identical for the injection module. Public result states only forall n : Nat, C(2*n) <= O(2*n+1). The private all-weight injection helpers do not expose a public frozen declaration of the full requested result. The trimmed-endpoint distinctness and distinct-tail counting theorems concern a different property. The pinned Compositions namespace and public tree were searched for Wiseman, alternating partitions, signed partition counts, the sequence numbers and convolution terminology; no full matching public declaration was identified in the inspected scope. This is not a claim of an exhaustive theorem-equivalence search across all mathematics.",
+    "motivation": "teach the source result and its proof mechanism; replace the attributed written proof with exact frozen evidence when its complete scope is available.\n`signed-convolution` in the bilingual explanation. Existing concept DOI is 10.5281/zenodo.24209473; do not create a replacement DOI.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24209474",
+      "https://github.com/mathesis-papers/wiseman-a344611",
+      "https://github.com/mathesis-papers/wiseman-a344611/tree/main/books/wiseman-a344611",
+      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/wiseman-a344611?version=2"
+    ],
+    "request": 91,
+    "request_kind": "formalization",
+    "source_digest": "71dc1d910f199cf84e38998da0edc5e797b733f568bdc6351c79e86ae057539c",
+    "state": "preparing",
+    "statement": "Let $d(0)=1$, and for $r\\ge1$ let $d(r)$ count distinct-part partitions\nof $2r$ with odd length, namely A344650$(r)$.\nThen\n$$\n C(2n)=\\sum_{r=0}^n d(r)p(n-r).\n$$\nConjugation also identifies the partitions counted by $C(m)$ with\npartitions of $m$ whose largest part is odd or whose parts are all even,\nwith the empty partition included in the latter class.\nMore generally, let $B_m(s)$ and $D_m(s)$ count unrestricted and\ndistinct-part partitions of $m$ with $R=s$. Then for every integer $s$,\n$$\n B_m(s)=\\sum_{t=0}^{\\lfloor m/2\\rfloor}p(t)D_{m-2t}(s).\n$$\n\nNotation: partitions have positive parts in nonincreasing order, weight m and length k; R(lambda)=sum_i (-1)^(k-i) lambda_i, R(empty)=0. O and E count odd/even lengths, p=O+E, C counts R>=0 and N counts R<0. The empty partition is counted in p(0)=E(0)=C(0)=1. All indices are nonnegative integers unless explicitly restricted.",
+    "target": null,
+    "title": "[Formalization] Signed multiplicity convolution and conjugation identities | DOI:10.5281/zenodo.24209474 | Proposition 6, Section 3, PDF page 4",
     "translations": {}
   }
 ]

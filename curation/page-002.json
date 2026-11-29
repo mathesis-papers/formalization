@@ -22,45 +22,6 @@
       }
     ],
     "known_evidence": "Inspected public commit 8a24ea4e79de962725aab9d9b49cc605fcc211d8, including WisemanA344611OddLengthInjection.lean, its Golden/Frozen/state declaration evidence, its blueprint and TrimmedAlternatingPartitions.lean. The recorded paper source at d133fcb1d5e4878bdf5232fd0c07ef2abb3da1d9 is byte-identical for the injection module. Public result states only forall n : Nat, C(2*n) <= O(2*n+1). The private all-weight injection helpers do not expose a public frozen declaration of the full requested result. The trimmed-endpoint distinctness and distinct-tail counting theorems concern a different property. The pinned Compositions namespace and public tree were searched for Wiseman, alternating partitions, signed partition counts, the sequence numbers and convolution terminology; no full matching public declaration was identified in the inspected scope. This is not a claim of an exhaustive theorem-equivalence search across all mathematics.",
-    "motivation": "teach the source result and its proof mechanism; replace the attributed written proof with exact frozen evidence when its complete scope is available.\n`signed-convolution` in the bilingual explanation. Existing concept DOI is 10.5281/zenodo.24209473; do not create a replacement DOI.",
-    "references": [
-      "https://doi.org/10.5281/zenodo.24209474",
-      "https://github.com/mathesis-papers/wiseman-a344611",
-      "https://github.com/mathesis-papers/wiseman-a344611/tree/main/books/wiseman-a344611",
-      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/wiseman-a344611?version=2"
-    ],
-    "request": 91,
-    "request_kind": "formalization",
-    "source_digest": "71dc1d910f199cf84e38998da0edc5e797b733f568bdc6351c79e86ae057539c",
-    "state": "preparing",
-    "statement": "Let $d(0)=1$, and for $r\\ge1$ let $d(r)$ count distinct-part partitions\nof $2r$ with odd length, namely A344650$(r)$.\nThen\n$$\n C(2n)=\\sum_{r=0}^n d(r)p(n-r).\n$$\nConjugation also identifies the partitions counted by $C(m)$ with\npartitions of $m$ whose largest part is odd or whose parts are all even,\nwith the empty partition included in the latter class.\nMore generally, let $B_m(s)$ and $D_m(s)$ count unrestricted and\ndistinct-part partitions of $m$ with $R=s$. Then for every integer $s$,\n$$\n B_m(s)=\\sum_{t=0}^{\\lfloor m/2\\rfloor}p(t)D_{m-2t}(s).\n$$\n\nNotation: partitions have positive parts in nonincreasing order, weight m and length k; R(lambda)=sum_i (-1)^(k-i) lambda_i, R(empty)=0. O and E count odd/even lengths, p=O+E, C counts R>=0 and N counts R<0. The empty partition is counted in p(0)=E(0)=C(0)=1. All indices are nonnegative integers unless explicitly restricted.",
-    "target": null,
-    "title": "[Formalization] Signed multiplicity convolution and conjugation identities | DOI:10.5281/zenodo.24209474 | Proposition 6, Section 3, PDF page 4",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "Strictness and sibling corrections for OEIS A344611, FORMULA, with an alternative derivation of Manyama's (2026) convolution, by Haobo Ma and Wenlin Zhang.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "Inspected public commit 8a24ea4e79de962725aab9d9b49cc605fcc211d8, including WisemanA344611OddLengthInjection.lean, its Golden/Frozen/state declaration evidence, its blueprint and TrimmedAlternatingPartitions.lean. The recorded paper source at d133fcb1d5e4878bdf5232fd0c07ef2abb3da1d9 is byte-identical for the injection module. Public result states only forall n : Nat, C(2*n) <= O(2*n+1). The private all-weight injection helpers do not expose a public frozen declaration of the full requested result. The trimmed-endpoint distinctness and distinct-tail counting theorems concern a different property. The pinned Compositions namespace and public tree were searched for Wiseman, alternating partitions, signed partition counts, the sequence numbers and convolution terminology; no full matching public declaration was identified in the inspected scope. This is not a claim of an exhaustive theorem-equivalence search across all mathematics.",
     "motivation": "teach the source result and its proof mechanism; replace the attributed written proof with exact frozen evidence when its complete scope is available.\n`ordered-counts` in the bilingual explanation. Existing concept DOI is 10.5281/zenodo.24209473; do not create a replacement DOI.",
     "references": [
       "https://doi.org/10.5281/zenodo.24209474",

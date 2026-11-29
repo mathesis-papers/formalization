@@ -1,56 +1,56 @@
 {
   "pages": [
     {
-      "bytes": 520772,
+      "bytes": 521889,
       "path": "curation/page-001.json",
-      "records": 90,
-      "sha256": "e5377b2f7afd1eabb70ca25cb346d0bdafbd2361926782a83e27017ff47c21f6"
+      "records": 91,
+      "sha256": "85064e0de6e7b25e521f162af04d13b3e621fa9120d6fd9d63a210ad13e6178d"
     },
     {
-      "bytes": 523614,
+      "bytes": 519493,
       "path": "curation/page-002.json",
-      "records": 92,
-      "sha256": "94621ef3886615a7643b49aae2931412843a663f95297ee9cc1cba3302802c2c"
+      "records": 91,
+      "sha256": "fcddb22e6111d628c061f89835c967b16e4f493120b0d7e9e6caa05d8e462704"
     },
     {
-      "bytes": 519766,
+      "bytes": 522117,
       "path": "curation/page-003.json",
-      "records": 92,
-      "sha256": "c6a19e4dd2cf9d502d9fcc0ff25464fb6f05032692efb9d7caaf887e18e686a9"
+      "records": 93,
+      "sha256": "0dbe79667e667f2b668dc580d1459f98cbd006377cbfe2e454a24c04ba6cce55"
     },
     {
-      "bytes": 522183,
+      "bytes": 523476,
       "path": "curation/page-004.json",
-      "records": 150,
-      "sha256": "eab78493ef0b8594336c4fe352081233a6bb65278a68c8fcf3f2272e259b0f4e"
+      "records": 151,
+      "sha256": "e92a69f5d8cffc0740e7c19355abd708bef88334a10d174eb93ce748877573bb"
     },
     {
-      "bytes": 523113,
+      "bytes": 520521,
       "path": "curation/page-005.json",
       "records": 142,
-      "sha256": "c91e90303e1d13015c86a95fd41fb35664ce6e206c6a7a84160a984eedf5a38f"
+      "sha256": "74b4413982a558f67a4ee87d22054dfce01a1cc0fce750c3fdb8b0d68a428d89"
     },
     {
-      "bytes": 524183,
+      "bytes": 521487,
       "path": "curation/page-006.json",
-      "records": 153,
-      "sha256": "a14c2109e337e37858a5b941b94631b6578da93bedd1a94bc143ee4c2b691b7c"
+      "records": 155,
+      "sha256": "886ce7fb3aac652b1ec1e0215bdb1c3e86a817e8143dce3d20857cf388c92d47"
     },
     {
-      "bytes": 523656,
+      "bytes": 522804,
       "path": "curation/page-007.json",
-      "records": 182,
-      "sha256": "67392aad0a190ef3aad3db985fff6ac01757dd06fb028a84d4fc7976261e8779"
+      "records": 179,
+      "sha256": "6577cc6069a9196b8ee84ab5496d2df1b92b792c3f093d95d8468b83453c2ece"
     },
     {
-      "bytes": 73498,
+      "bytes": 83106,
       "path": "curation/page-008.json",
-      "records": 27,
-      "sha256": "e281f4c58d26709154f7155f5b1b6d4ab3184b99e4df68eb7ce71b329a99e464"
+      "records": 30,
+      "sha256": "e069331408f3ffb267197ebc6bc24de1e9a20280b3acea5e1a7145d82ed9eeab"
     }
   ],
   "queue": "the-omega-institute/trureturing-requests",
-  "records": 928,
+  "records": 932,
   "schema": "mathesis.request-curation.v1",
-  "source_digest": "ec225735a95126b357e459e6da8ea1cb4469a47bf4a259e8d2fae5b5b84b3d5c"
+  "source_digest": "13bdd35e467ddd7a2bdea6ab79900cb0b4d6eb13eb6cc7941710b4bb6657f39b"
 }

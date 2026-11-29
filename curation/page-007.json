@@ -2,170 +2,6 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal Conjecture 3.8, (3.19)\n- Note location: §5, paragraph before Corollary 4",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For §5, paragraph before Corollary 4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “The product of the size-n reciprocal-norm and reciprocal-supernorm sums tends to 1.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Connects the formal size limit to Lehmer's separate reciprocal-norm asymptotic.",
-    "references": [
-      "https://arxiv.org/abs/2308.15303v1",
-      "https://doi.org/10.1007/s11139-024-00893-8"
-    ],
-    "request": 720,
-    "request_kind": "formalization",
-    "source_digest": "92591b13abd2d4dd7f61552f0d29d8b444830840ddc487d8c08861f600e57be0",
-    "state": "preparing",
-    "statement": "The product of the size-n reciprocal-norm and reciprocal-supernorm sums tends to 1.",
-    "target": null,
-    "title": "[Formalization] The product of the size-n reciprocal-norm and reciprocal-supernorm sums tends to 1. | DOI:10.1007/s11139-024-00893-8 | v1 and journal Conjecture 3.8, (3.19)",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §6.2 for distinct parts at fixed size; the other cases extend it\n- Note location: Corollary 2",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For every fixed integer M≥1, the reciprocal-supernorm sum over partitions with all multiplicities ≤M is asymptotic to exp(γ)…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Covers the signed-kernel argument and the residual capacity at the deleted largest part.",
-    "references": [
-      "https://arxiv.org/abs/2308.15303v1",
-      "https://doi.org/10.1007/s11139-024-00893-8"
-    ],
-    "request": 721,
-    "request_kind": "formalization",
-    "source_digest": "bf12fd524a2d491d8353ff0100f081315b75268273efca2ea468e30d8017cb27",
-    "state": "preparing",
-    "statement": "For every fixed integer M≥1, the reciprocal-supernorm sum over partitions with all multiplicities ≤M is asymptotic to exp(γ)/(ζ(M+1)n) in each of the size, perimeter and largest-part ensembles.",
-    "target": null,
-    "title": "[Formalization] For every fixed integer M≥1, the reciprocal-supernorm sum over partitions with all multiplicities ≤M is asymptotic to exp(γ)… | DOI:10.1007/s11139-024-00893-8 | v1 and journal §6.2 for distinct parts at fixed size; the other cases extend it",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §6.1, (6.2), restricted to β>1\n- Note location: Corollary 3, supernorm case",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 3, supernorm case, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For every fixed real β>1, the sum weighted by ∏_d p_d^(−βm_d) is asymptotic to p_n^(−β)∏_{d≥1}(1−p_d^(−β))⁻¹ in each of the size, perimeter and largest-part e…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Covers the summable-kernel regime in all three ensembles.",
-    "references": [
-      "https://arxiv.org/abs/2308.15303v1",
-      "https://doi.org/10.1007/s11139-024-00893-8"
-    ],
-    "request": 722,
-    "request_kind": "formalization",
-    "source_digest": "51e16a91bbf3751a396bc0a2d24b39ed22f001d6afeed9c2bf04594f74697291",
-    "state": "preparing",
-    "statement": "For every fixed real β>1, the sum weighted by ∏_d p_d^(−βm_d) is asymptotic to p_n^(−β)∏_{d≥1}(1−p_d^(−β))⁻¹ in each of the size, perimeter and largest-part ensembles.",
-    "target": null,
-    "title": "[Formalization] For every fixed real β>1, the sum weighted by ∏_d p_d^(−βm_d) is asymptotic to p_n^(−β)∏_{d≥1}(1−p_d^(−β))⁻¹ in each of the size, perimeter and largest-part e… | DOI:10.1007/s11139-024-00893-8 | v1 and journal §6.1, (6.2), restricted to β>1",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §6.1, (6.1), restricted to β>1; modified largest-part ensemble in Appendix A\n- Note location: Corollary 3, norm case",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 3, norm case, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For every fixed real β>1, the sum weighted by ∏_d d^(−βm_d) tends to D_β=∏_{d≥2}(1−d^(−β))⁻¹ in the size and per…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Captures the role of unit parts and the telescoping perimeter identity.",
-    "references": [
-      "https://arxiv.org/abs/2308.15303v1",
-      "https://doi.org/10.1007/s11139-024-00893-8"
-    ],
-    "request": 723,
-    "request_kind": "formalization",
-    "source_digest": "1b969360fe1ad80da622c938e53df877014607feb8a2166926d8dc1fbb06394d",
-    "state": "preparing",
-    "statement": "For every fixed real β>1, the sum weighted by ∏_d d^(−βm_d) tends to D_β=∏_{d≥2}(1−d^(−β))⁻¹ in the size and perimeter ensembles; the largest-part sum restricted to partitions without ones is asymptotic to D_β n^(−β).",
-    "target": null,
-    "title": "[Formalization] For every fixed real β>1, the sum weighted by ∏_d d^(−βm_d) tends to D_β=∏_{d≥2}(1−d^(−β))⁻¹ in the size and per… | DOI:10.1007/s11139-024-00893-8 | v1 and journal §6.1, (6.1), restricted to β>1; modified largest-part ensemble in Appendix A",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
     "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §1 and Appendix A.1, (A.2)\n- Note location: Corollary 4",
     "gaps": [
       {
@@ -4405,44 +4241,30 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- Public source: https://oeis.org/A191873\n- Source location: Rectangular extension of the square conjecture in the 2022-01-29 Comments\n- Note location: Corollary 5 and its proof",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 5 and its proof, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For a rectangle-free binary m × n matrix with m<n, a zero transversal exists exactly when no row is all ones. For 3≤m≤n the sharp sufficient weight thresh…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "The pinned Lean theorem only covers square matrices; the rectangular result changes the obstruction and distinguishes the two-row case.",
+    "basis": "existing_admitted_target",
+    "contribution": "Prove the rectangular Hall criterion, its sharp m+n threshold, existence and equality of both extrema, and the universal column-permutation assertion; retain the counterexample showing that universal assertion fails at two rows.",
+    "credit": "The written rectangular extension is Corollary 5 of Haobo Ma and Wenlin Zhang’s note. Max Alekseyev posed the square zero-diagonal conjecture in OEIS A191873; Hall’s theorem is the matching prerequisite. Existing square Lean results and their contributors retain credit.",
+    "gaps": [],
+    "known_evidence": "The complete immutable source is preserved and its requested clauses map to the Lean fragments below. The zero matrix satisfies rectangle-freeness and the transversal criterion for m≤n. For m≥3 the cyclic two-ones-per-row m×m construction plus one one in each extra column has weight m+n, within mn. The first-row/first-column support is rectangle-free at weight m+n−1 and has no transversal; with m=2 it attains n+1 and supplies the exceptional extremizer.",
+    "motivation": "Rectangular matrices have a different obstruction from square matrices: an all-one column no longer prevents selecting one zero in each row. The exact threshold and the two-row exception matter when transferring Zarankiewicz bounds to constrained incidence matrices.",
     "references": [
       "https://oeis.org/A191873"
     ],
     "request": 827,
     "request_kind": "formalization",
     "source_digest": "6dd944204764cb13a7d76644d3c1b6647b77dd92356835cdd3278acc21f41f2c",
-    "state": "preparing",
-    "statement": "For a rectangle-free binary m × n matrix with m<n, a zero transversal exists exactly when no row is all ones. For 3≤m≤n the sharp sufficient weight threshold is m+n, and every unrestricted extremizer can be permuted to zero diagonal. For m=2<n both maxima are n+1 but not all extremizers have a zero transversal.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "A rectangle-free binary m×n matrix with m<n has a zero in distinct columns for every row exactly when each row contains a zero. For 3≤m≤n, m+n is the least weight threshold guaranteeing such a transversal; the unrestricted and zero-diagonal maximum weights exist and agree, and every unrestricted extremizer admits a column permutation to zero diagonal. For 2<n, both two-row maxima equal n+1, but some extremizer has no zero transversal.",
+    "target": "request-827",
     "title": "[Formalization] For a rectangle-free binary m × n matrix with m<n, a zero transversal exists exactly when no row is all ones. For 3≤m≤n the sharp sufficient weight thresh… | No DOI | Rectangular extension of the square conjecture in the 2022-01-29 Comments",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "证明长方形 Hall 判据、尖锐的 m+n 阈值、两种极值的存在与相等，以及对每个极值矩阵成立的列置换断言；同时保留两行情形否定该普遍断言的极值反例。",
+        "credit": "书面长方形推广为 Haobo Ma 与 Wenlin Zhang 论文的推论 5。方形零对角线猜想由 Max Alekseyev 在 OEIS A191873 提出，匹配步骤使用 Hall 定理；保留已有方形 Lean 证明及贡献者署名。",
+        "motivation": "长方形与方形的障碍不同：全 1 列不再妨碍逐行选取不同列中的零。精确阈值和两行例外决定了无约束 Zarankiewicz 极值能否转移到受约束关联矩阵。",
+        "statement": "对 m<n 的无全 1 矩形二元矩阵，存在每行选一个零且列互异的零横截，当且仅当每行至少有一个零。对 3≤m≤n，保证该性质的最小权重阈值恰为 m+n；无约束与零对角线的最大权重均存在且相同，且每个无约束极值矩阵都可经列置换得到零对角线。对 2<n 的两行矩阵，两种最大值均为 n+1，但存在无零横截的极值矩阵。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -4902,33 +4724,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2507.14473v1\n- Public source: https://arxiv.org/html/2507.14473v1\n- Source location: §1.1, Theorem 4; §4.2, suggested nonabelian consequence\n- Note location: Corollary 4, §4",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 4, §4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “If a Cayley graph on any finite group has local counts (r,c) with r ≥ 1, then some integer x ≥ 0 satisfies x+1 ≤ 256(r²−2c)/r and 0 ≤ 2c−r(r−1)+rx ≤ 4x².”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "It verifies the one-sided neighborhood bound in nonabelian groups with the correct parity convention.",
+    "basis": "existing_admitted_target",
+    "contribution": "Formalize near-subgroup stability, the ordered-pair count and inclusion-exclusion error bounds, then handle x=0 separately. Reuse the existing oriented-neighborhood viewpoint, while keeping arbitrary finite groups throughout the quantitative argument.",
+    "credit": "The nonabelian quantitative extension is Corollary 4 of Haobo Ma and Wenlin Zhang’s note; Sheffield and Xi’s Theorem 4 and near-subgroup question are its source context. Ben-Or, Coppersmith, Luby and Rubinfeld supply related distribution-stability antecedents. Existing abelian-conjecture refutation code retains its original credit.",
+    "gaps": [],
+    "known_evidence": "Taking a finite subgroup H and S=H minus {1} gives r=|H|−1 and 2c=r(r−1), with x=0 satisfying both assertions. The group of order two gives r=1,c=0 and is a concrete endpoint. Sparse symmetric sets give noncomplete examples. The theorem concerns Cayley graphs rather than arbitrary regular graphs.",
+    "motivation": "Local vertex/triangle counts alone need not come from a Cayley graph. This inequality is a necessary constraint obtained from approximate closure under multiplication and extends the earlier abelian estimate without imposing an unjustified parity condition.",
     "references": [
       "https://arxiv.org/abs/2507.14473v1",
       "https://arxiv.org/html/2507.14473v1"
@@ -4936,11 +4737,18 @@
     "request": 839,
     "request_kind": "formalization",
     "source_digest": "68b4eb103d402d74be1b2f5dae8cbaf8432d6fad70380eff0de1a0b56e70f3de",
-    "state": "preparing",
-    "statement": "If a Cayley graph on any finite group has local counts (r,c) with r ≥ 1, then some integer x ≥ 0 satisfies x+1 ≤ 256(r²−2c)/r and 0 ≤ 2c−r(r−1)+rx ≤ 4x².",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For any inverse-closed identity-free connection set S in a finite group, let r≥1 be its size and c the unordered edge count in the identity neighborhood. Some nonnegative integer x satisfies x+1≤256(r²−2c)/r and 0≤2c−r(r−1)+rx≤4x². The assertion includes nonabelian groups and retains the exact doubled expression when rx is odd.",
+    "target": "request-839",
     "title": "[Formalization] If a Cayley graph on any finite group has local counts (r,c) with r ≥ 1, then some integer x ≥ 0 satisfies x+1 ≤ 256(r²−2c)/r and 0 ≤ 2c−r(r−1)+rx ≤ 4x². | No DOI | §1.1, Theorem 4; §4.2, suggested nonabelian consequence",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "形式化近子群稳定性、有序对计数及容斥误差界，再单独处理 x=0 的边界；可复用邻域有向边的观点，但整个定量证明必须保持任意有限群的范围。",
+        "credit": "非交换定量推广是 Haobo Ma 与 Wenlin Zhang 论文的推论 4，源背景为 Sheffield 与 Xi 的定理 4 和近子群问题。Ben-Or、Coppersmith、Luby、Rubinfeld 有相关分布稳定性先行工作；保留已有交换群猜想反驳代码的原署名。",
+        "motivation": "局部顶点数与三角形数未必能由 Cayley 图实现。该必要约束从乘法的近似封闭性推出，将已有交换群估计推广到任意有限群，并避免引入不成立的偶性条件。",
+        "statement": "设有限群中的连接集 S 不含单位元且对取逆封闭，r≥1 为其大小，c 为单位元开邻域中的无向边数。存在非负整数 x，使 x+1≤256(r²−2c)/r，且 0≤2c−r(r−1)+rx≤4x²。结论包含非交换群，并在 rx 为奇数时保留精确的二倍计数表达式。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -4984,33 +4792,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.27126v2\n- Public source: https://arxiv.org/html/2608.27126v2#S6.Thmtheorem2\n- Source location: §6, Question 6.1, second sentence and Question 6.2, second sentence, PDF p. 22; see also Li, DOI 10.5281/zenodo.22654914, Theorem 5.1 for the disjoint-upper-set description\n- Note location: Proposition 4",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Proposition 4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “Let P be a finite poset and M its maximal elements. A family of ideals of P is Boolean exactly when their complements are nonem…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Verifies the product order, not just a size bound or a bijection of sets.",
+    "basis": "existing_admitted_target",
+    "contribution": "Prove the Boolean characterization, attain the sharp maximum and build mutually inverse maps with an explicit order correspondence. Retain empty-poset and empty-component cases. The proposed Lean uses relational inverse maps so no unproved lattice instances are hidden in the target.",
+    "credit": "Proposition 4 and its order argument are written by Haobo Ma and Wenlin Zhang. Garber, Goltermann, Horiatakis, König and Gottesman posed the questions; A. C. Li’s Theorem 5.1 already gives the disjoint-upper-set description. The product order must not be advertised as a new proof of the earlier characterization.",
+    "gaps": [],
+    "known_evidence": "For any nonempty finite P, take the complementary upper sets {m} at every maximal m; their ideal complements form a Boolean family of size |M|. For a chain there is one maximal coordinate; for an antichain all component posets are empty and there is a unique maximum family. Empty P is handled explicitly.",
+    "motivation": "The result reduces a global family-order question to independent coordinates in smaller posets. It exposes the information missing from a maximum-size bound or an unstructured Catalan count, and applies to every finite distributive lattice through its lower-set representation.",
     "references": [
       "https://arxiv.org/abs/2608.27126v2",
       "https://arxiv.org/html/2608.27126v2#S6.Thmtheorem2"
@@ -5018,11 +4805,18 @@
     "request": 841,
     "request_kind": "formalization",
     "source_digest": "97b01cec59397cd1c1cef28a4e8c96c4f71518aaef3d726dc1cae0a9c35a21a0",
-    "state": "preparing",
-    "statement": "Let P be a finite poset and M its maximal elements. A family of ideals of P is Boolean exactly when their complements are nonempty pairwise disjoint upper sets. The maximum size is |M|, and the maximum families ordered by inclusion of generated ideals form the product of J(P_m minus {m}) over m in M, with P_m the points below exactly the maximal element m and with the empty product a singleton.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For any finite poset P with maximal elements M, a family of lower sets is Boolean precisely when its complements are nonempty pairwise disjoint upper sets. The maximum family size is |M|. Ordered by inclusion of generated ideals, the maximum families form the product of lower-set lattices J(P_m minus {m}), where P_m consists of points below exactly the maximal element m; the empty-poset product is a singleton.",
+    "target": "request-841",
     "title": "[Formalization] Let P be a finite poset and M its maximal elements. A family of ideals of P is Boolean exactly when their complements are nonem… | No DOI | §6, Question 6.1, second sentence and Question 6.2, second sentence, PDF p. 22; see also Li, DOI 10.",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "贡献者应证明布尔判据、达到最大值的构造，以及互逆映射和完整的包含关系对应；必须保留空偏序集与空分量。草稿使用关系式互逆映射，避免在目标中隐藏尚未证明的格结构实例。",
+        "credit": "书面命题 4 及其序关系论证由 Haobo Ma 与 Wenlin Zhang 给出。问题由 Garber、Goltermann、Horiatakis、König、Gottesman 提出；A. C. Li 的定理 5.1 已给出不交上集刻画，不能将其重复宣传为新的刻画结果。",
+        "motivation": "该结构定理将全局族之间的序关系拆成较小偏序集中的独立坐标，提供了单独的基数上界或集合双射无法表达的信息，并可经下集表示推广到任意有限分配格。",
+        "statement": "任意有限偏序集 P 的极大元集记为 M。下集族为布尔反链，当且仅当各成员的补集为非空、两两不交的上集。最大成员数为 |M|；按所生成理想的包含关系排序，所有最大族构成各 J(P_m 去掉 {m}) 的乘积，其中 P_m 是仅在极大元 m 下方的点集。空偏序集对应空乘积的唯一元素。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -5066,153 +4860,90 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2512.13201v1\n- Public source: https://arxiv.org/abs/2512.13201v1\n- Source location: §1, equation (7)\n- Note location: Theorem 1, equation (2), second identity",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 1, equation (2), second identity, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “In odd dimension, for a vector v satisfying the almost-flat and SIC hypotheses, ψ=v/√L satisfies ⟨ψ,X^(−2j)ψ⟩=ψ_j²/(√(d+1)|ψ_j|²) for every j≠0.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Records the posing paper’s exact normalized convention.",
+    "basis": "existing_admitted_target",
+    "contribution": "Reuse the inspected unnormalized theorem, prove ψⱼ is nonzero for j≠0, and carry the exact norm factor through the complex quotient. Preserve the negative even shift and the conjugate-linear-first convention.",
+    "credit": "Bengtsson and Grassl posed the almost-flat SIC overlap conjecture in arXiv:2512.13201v1. The complete written proof and extensions used here are by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI), in their published version-2 note. Appleby–Dang–Fuchs supplied the quartic Fourier criterion; all existing Lean authors retain credit. These are formalization tasks for written results.",
+    "gaps": [],
+    "known_evidence": "The full immutable version-2 note gives all definitions, the selected clause and its complete proof. The posing arXiv reference is preserved as original attribution, not mistaken for proof of the later derived result. The original posing article was not independently fetched in this authoring pass; its correspondence and citation priority must be checked by the separate source auditor. No excerpt or Lean link alone is represented as complete audit evidence.\n\nOriginal author dependency reading: Inspected upstream result supplies the exact unnormalized equation. squared_norm, coordinate_norm_sq and overlap_sum supply the normalization/shift identities. Remaining work is the precise quotient transport and character-convention bridge; no new SIC conjecture proof is requested.",
+    "motivation": "The normalized quotient is the convention used to compare SIC phases; an unnormalized equation with a different first-coordinate phase can change the displayed sign.",
     "references": [
       "https://arxiv.org/abs/2512.13201v1"
     ],
     "request": 843,
     "request_kind": "formalization",
     "source_digest": "04db15178e6790d78a9b4fcd68bbbe429a324e8e4d81384b51611a32a0170c9e",
-    "state": "preparing",
-    "statement": "In odd dimension, for a vector v satisfying the almost-flat and SIC hypotheses, ψ=v/√L satisfies ⟨ψ,X^(−2j)ψ⟩=ψ_j²/(√(d+1)|ψ_j|²) for every j≠0.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "In every odd d≥3, if v has the specified almost-flat reflection coordinates and ψ=v/√L is a Weyl–Heisenberg SIC fiducial, then for each nonzero j, ⟨ψ,X⁻²ʲψ⟩=ψⱼ²/(√(d+1)|ψⱼ|²).",
+    "target": "request-843",
     "title": "[Formalization] In odd dimension, for a vector v satisfying the almost-flat and SIC hypotheses, ψ=v/√L satisfies ⟨ψ,X^(−2j)ψ⟩=ψ_j²/(√(d+1)|ψ_j|²) for every j≠0. | No DOI | §1, equation (7)",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "复用已检查的非归一化定理，证明非零坐标 ψⱼ 不为零，并把准确的范数因子传入复数除法；保留首变量共轭线性和负偶数移位。",
+        "credit": "原始几乎平坦 SIC 重叠猜想由 Bengtsson 与 Grassl 在 arXiv:2512.13201v1 提出。这里采用 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）第二版论文中的完整书面证明及推广，并保留 Appleby–Dang–Fuchs 的四次 Fourier 判据和已有 Lean 作者署名。这些任务不宣称新的数学发现。",
+        "motivation": "归一化商式是比较 SIC 坐标相位所需的准确约定。若忽略首坐标相位、归一化因子或负偶数移位，显示出来的符号就可能错误。",
+        "statement": "对每个奇数维 d≥3，若 v 满足指定的几乎平坦反射坐标条件，且 ψ=v/√L 是 Weyl–Heisenberg SIC fiducial，则每个非零 j 都满足 ⟨ψ,X⁻²ʲψ⟩=ψⱼ²/(√(d+1)|ψⱼ|²)。"
+      }
+    }
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2512.13201v1\n- Public source: https://arxiv.org/abs/2512.13201v1\n- Source location: §1, equation (6)\n- Note location: Section 2, first paragraph",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Section 2, first paragraph, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For an almost-flat vector v in cyclic dimension d≥2, ψ=v/√L satisfies ⟨ψ,Z^bψ⟩=1/√(d+1) for every b≠0, without a SIC hypothesis.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Separates the clock overlaps fixed by the coordinate magnitudes from the shift-overlap conclusion.",
+    "basis": "existing_admitted_target",
+    "contribution": "Sum the nontrivial cyclic character over the flat coordinates and retain the distinguished zero coordinate. Prove the exact normalization yields a positive real overlap, beyond a modulus-only assertion.",
+    "credit": "Bengtsson and Grassl posed the almost-flat SIC overlap conjecture in arXiv:2512.13201v1. The complete written proof and extensions used here are by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI), in their published version-2 note. Appleby–Dang–Fuchs supplied the quartic Fourier criterion; all existing Lean authors retain credit. These are formalization tasks for written results.",
+    "gaps": [],
+    "known_evidence": "The full immutable version-2 note gives all definitions, the selected clause and its complete proof. The posing arXiv reference is preserved as original attribution, not mistaken for proof of the later derived result. The original posing article was not independently fetched in this authoring pass; its correspondence and citation priority must be checked by the separate source auditor. No excerpt or Lean link alone is represented as complete audit evidence.\n\nOriginal author dependency reading: The complete manuscript gives the full character-sum proof in Section 2. Inspected coordinate_norm_sq and squared_norm are reusable exact suppliers, but the public result has a SIC premise and is not this statement.",
+    "motivation": "This separates the clock equations determined purely by coordinate magnitudes from the shift phase equations that need the stronger SIC structure.",
     "references": [
       "https://arxiv.org/abs/2512.13201v1"
     ],
     "request": 844,
     "request_kind": "formalization",
     "source_digest": "9e61bdda16980765319ac39c2b26ba551b6171349388fe314307af2ff66a5161",
-    "state": "preparing",
-    "statement": "For an almost-flat vector v in cyclic dimension d≥2, ψ=v/√L satisfies ⟨ψ,Z^bψ⟩=1/√(d+1) for every b≠0, without a SIC hypothesis.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For every cyclic dimension d≥2 and every vector satisfying the almost-flat ansatz, ψ=v/√L has ⟨ψ,Zᵇψ⟩=1/√(d+1) for all nonzero b, with no SIC assumption and no parity restriction.",
+    "target": "request-844",
     "title": "[Formalization] For an almost-flat vector v in cyclic dimension d≥2, ψ=v/√L satisfies ⟨ψ,Z^bψ⟩=1/√(d+1) for every b≠0, without a SIC hypothesis. | No DOI | §1, equation (6)",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要对非平凡循环特征求和，并准确保留零坐标的特殊幅值；经过归一化证明重叠本身是正实数，而不仅是其模长。",
+        "credit": "原始几乎平坦 SIC 重叠猜想由 Bengtsson 与 Grassl 在 arXiv:2512.13201v1 提出。这里采用 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）第二版论文中的完整书面证明及推广，并保留 Appleby–Dang–Fuchs 的四次 Fourier 判据和已有 Lean 作者署名。这些任务不宣称新的数学发现。",
+        "motivation": "这一区分说明时钟算子的重叠由坐标绝对值就能确定，而移位算子的相位方程需要更强的 SIC 结构。",
+        "statement": "对每个循环维数 d≥2 以及满足几乎平坦条件的向量，ψ=v/√L 在所有非零 b 上满足 ⟨ψ,Zᵇψ⟩=1/√(d+1)。这里不需要 SIC 假设，也不要求维数为奇数。"
+      }
+    }
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2512.13201v1\n- Public source: https://arxiv.org/abs/2512.13201v1\n- Source location: §2, Proposition 1 and equations (10)–(12)\n- Note location: Section 2, displayed displacement sum",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Section 2, displayed displacement sum, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For odd d, a≠0 and a normalized almost-flat SIC vector ψ, with D_(a,b)=ω^(ab/2)X^aZ^b, the sum over b≠0 of ⟨ψ,D_(a,b)ψ⟩ equals −√(d+1)⟨ψ,X^aψ⟩.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Captures the exact normalized symmetric Weyl phase convention.",
+    "basis": "existing_admitted_target",
+    "contribution": "Use character orthogonality to select r=−a/2, apply reflection and the exact normalized shift equation, and subtract the b=0 term. Cover composite odd d where division by two remains valid.",
+    "credit": "Bengtsson and Grassl posed the almost-flat SIC overlap conjecture in arXiv:2512.13201v1. The complete written proof and extensions used here are by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI), in their published version-2 note. Appleby–Dang–Fuchs supplied the quartic Fourier criterion; all existing Lean authors retain credit. These are formalization tasks for written results.",
+    "gaps": [],
+    "known_evidence": "The full immutable version-2 note gives all definitions, the selected clause and its complete proof. The posing arXiv reference is preserved as original attribution, not mistaken for proof of the later derived result. The original posing article was not independently fetched in this authoring pass; its correspondence and citation priority must be checked by the separate source auditor. No excerpt or Lean link alone is represented as complete audit evidence.\n\nOriginal author dependency reading: Character orthogonality, modular invertibility of two, reflection, and the unnormalized/normalized overlap theorem. The full note gives the complete derivation in Section 2; no external result is needed for this consequence.",
+    "motivation": "Summing phase-sensitive Weyl overlaps is a stronger convention check than comparing SIC magnitudes. The sign and modular half are necessary for subsequent identities.",
     "references": [
       "https://arxiv.org/abs/2512.13201v1"
     ],
     "request": 845,
     "request_kind": "formalization",
     "source_digest": "a281d8c9be704ffc6d19acf180c3220ca8ff67f621e996b020d16013b5a0c9f7",
-    "state": "preparing",
-    "statement": "For odd d, a≠0 and a normalized almost-flat SIC vector ψ, with D_(a,b)=ω^(ab/2)X^aZ^b, the sum over b≠0 of ⟨ψ,D_(a,b)ψ⟩ equals −√(d+1)⟨ψ,X^aψ⟩.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "In odd cyclic dimension, for every normalized almost-flat SIC vector and every nonzero a, with Dₐᵦ=ω^(ab/2)XᵃZᵇ and division by two in Z/dZ, the sum over b≠0 of ⟨ψ,Dₐᵦψ⟩ is −√(d+1)⟨ψ,Xᵃψ⟩.",
+    "target": "request-845",
     "title": "[Formalization] For odd d, a≠0 and a normalized almost-flat SIC vector ψ, with D_(a,b)=ω^(ab/2)X^aZ^b, the sum over b≠0 of ⟨ψ,D_(a,b)ψ⟩ equals −√(d+1)⟨ψ,X^aψ⟩. | No DOI | §2, Proposition 1 and equations (10)–(12)",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "利用特征正交性选出 r=−a/2，应用反射关系与准确的归一化移位方程，再减去 b=0 项。必须包括所有奇合数维数。",
+        "credit": "原始几乎平坦 SIC 重叠猜想由 Bengtsson 与 Grassl 在 arXiv:2512.13201v1 提出。这里采用 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）第二版论文中的完整书面证明及推广，并保留 Appleby–Dang–Fuchs 的四次 Fourier 判据和已有 Lean 作者署名。这些任务不宣称新的数学发现。",
+        "motivation": "对含相位的 Weyl 重叠求和，比只验证 SIC 模长更严格；负号和模意义下的二分之一都是后续恒等式必需的约定。",
+        "statement": "在奇数循环维数下，对归一化的几乎平坦 SIC 向量和每个非零 a，取 Dₐᵦ=ω^(ab/2)XᵃZᵇ，其中除以 2 在 Z/dZ 内进行，则对所有 b≠0 的重叠求和等于 −√(d+1)⟨ψ,Xᵃψ⟩。"
+      }
+    }
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.22331/q-2022-11-03-851\n- Public source: https://quantum-journal.org/papers/q-2022-11-03-851/\n- Source location: Proposition 7, via the Fourier transform of a conjugate-reflected vector\n- Note location: Corollary 2",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For even d≥2, no cyclic vector satisfying the almost-flat ansatz in equation (1) normalizes to a standard Weyl–Heisenberg SIC fiduci…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Distinguishes the even-dimensional cyclic obstruction from the tensor-product ansatz.",
+    "basis": "existing_admitted_target",
+    "contribution": "Carry the same aggregate Fourier identity into even dimension. The unique nonzero half-period has Aₕ=L and a negative squared phase; compare its contribution with the other d−2 terms to obtain the strict contradiction.",
+    "credit": "Fabián Caro Pérez, Victor Gonzalez Avella and Dardo Goyeneche proved that real fiducial states covariant under the standard Weyl–Heisenberg group do not exist in any even dimension (Mutually unbiased frames, Quantum 6 (2022), 851, Proposition 7; DOI:10.22331/q-2022-11-03-851). The present cyclic almost-flat obstruction is a consequence: −iv has conjugate-reflected coordinates, its unitary discrete Fourier transform is real, and the Fourier transform permutes standard Weyl displacements up to scalar phases, preserving SIC. Haobo Ma (Chrono AI, Singapore) and Wenlin Zhang (NUS and Chrono AI, Singapore) also give the direct aggregate proof in their version-2 note. Bengtsson and Grassl posed the distinct odd-dimensional overlap conjecture; Appleby–Dang–Fuchs supplied the quartic Fourier criterion. Existing Lean authors retain their credit. This target formalizes a known consequence and claims no new mathematical discovery.",
+    "gaps": [],
+    "known_evidence": "The complete immutable version-2 note supplies the ansatz, normalization and direct aggregate proof of Corollary 2, then explicitly derives the same cyclic obstruction from Caro Pérez–Gonzalez Avella–Goyeneche Proposition 7 through Fourier transformation of −iv. In this credit correction, the preparer checked the preserved Quantum journal record and arXiv:2110.08293v2 primary text, including the authors, the standard X/Z convention in equation (2), and the complete Proposition 7 statement and proof. Its exact scope is real fiducials covariant under the standard Weyl–Heisenberg group in even dimension; the Fourier bridge applies that theorem to this cyclic ansatz. Bengtsson–Grassl arXiv:2512.13201v1 is the distinct odd-overlap posing source, not the original attribution for the even real-fiducial obstruction. This author-side metadata correction leaves the mathematical target unchanged and still requires a fresh independent audit of the current proposal bytes.\n\nOriginal author dependency reading: The note gives a complete direct aggregate proof without oddness, using the dimension-free quartic Fourier identity and the unique nonzero half-period. The mathematical even-dimensional obstruction is also an existing consequence of Fabián Caro Pérez, Victor Gonzalez Avella and Dardo Goyeneche, Mutually unbiased frames, Quantum 6 (2022), 851, Proposition 7, DOI:10.22331/q-2022-11-03-851: real fiducials for the standard Weyl–Heisenberg group cannot exist in even dimension. To apply it here, u=−iv satisfies u(−r)=conj(u(r)); its normalized positive-sign discrete Fourier transform is real. Fourier conjugation sends X to Z and Z to X⁻¹, so it permutes all nonidentity X^aZ^b labels up to scalar phases and preserves SIC magnitudes. A hypothetical SIC in the cyclic ansatz would therefore give the prohibited real fiducial. The selected direct aggregate proof is a separate proof route in the note, not new mathematical priority for the known obstruction.",
+    "motivation": "This makes the parity boundary of the overlap argument explicit. It restricts this cyclic ansatz and does not rule out the different tensor-product constructions in dimensions 4p.",
     "references": [
       "https://doi.org/10.22331/q-2022-11-03-851",
       "https://quantum-journal.org/papers/q-2022-11-03-851/"
@@ -5220,11 +4951,18 @@
     "request": 846,
     "request_kind": "formalization",
     "source_digest": "2c4352868e1188613bee7579b6aa703933befeb393c39656ef8ce22165c003ad",
-    "state": "preparing",
-    "statement": "For even d≥2, no cyclic vector satisfying the almost-flat ansatz in equation (1) normalizes to a standard Weyl–Heisenberg SIC fiducial.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For every even cyclic dimension d≥2, no vector with the stated almost-flat reflection ansatz becomes a Weyl–Heisenberg SIC fiducial on normalization.",
+    "target": "request-846",
     "title": "[Formalization] For even d≥2, no cyclic vector satisfying the almost-flat ansatz in equation (1) normalizes to a standard Weyl–Heisenberg SIC fiduci… | DOI:10.22331/q-2022-11-03-851 | Proposition 7, via the Fourier transform of a conjugate-reflected vector",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要把同一个 Fourier 聚合恒等式用于偶数维数。非零半周期 h 的 Aₕ=L 且平方相位为负；将其与其余 d−2 项的上界比较，得到严格矛盾。",
+        "credit": "Fabián Caro Pérez、Victor Gonzalez Avella 与 Dardo Goyeneche 在 Mutually unbiased frames（Quantum 6，2022，851）命题 7（DOI:10.22331/q-2022-11-03-851）证明：标准 Weyl–Heisenberg 群协变的实 fiducial 在任何偶数维都不存在。这里的循环几乎平坦障碍是该既有定理的推论：−iv 满足共轭反射关系，其酉离散 Fourier 变换为实向量；Fourier 变换将标准 Weyl 位移按标量相位置换，因而保留 SIC 条件。Haobo Ma（Chrono AI，新加坡）与 Wenlin Zhang（NUS 与 Chrono AI，新加坡）还在第二版 note 中给出直接聚合证明。Bengtsson 与 Grassl 提出的是另一项奇数维重叠猜想；Appleby–Dang–Fuchs 提供四次 Fourier 判据，已有 Lean 作者保留署名。本任务形式化已有推论，不宣称新的数学发现。",
+        "motivation": "该结论准确说明重叠论证的奇偶边界，限制的是这里的循环坐标 ansatz，不排除维数 4p 中采用另一张量积 ansatz 的构造。",
+        "statement": "对每个偶数循环维数 d≥2，满足指定几乎平坦反射条件的向量，经归一化后都不可能成为 Weyl–Heisenberg SIC fiducial。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -5267,84 +5005,56 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2512.13201v1\n- Public source: https://arxiv.org/abs/2512.13201v1\n- Source location: §1, equations (4)–(5) and (8), and §2, equations (14)–(15), are the source inputs; the strengthened conclusion is Proposition 3 of the note\n- Note location: Proposition 3, equation (6), and the converse paragraph after its proof",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Proposition 3, equation (6), and the converse paragraph after its proof, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “Let d≥3 be odd and v satisfy the cyclic almost-flat reflection ansatz, without assuming SIC. Set C=√(d+1)+1, A_k=⟨v,X^(−2k)v⟩, …”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Formalizes the error identity outside the SIC case and isolates the two aggregate conditions equivalent to the phase equation.",
+    "basis": "existing_admitted_target",
+    "contribution": "Formalize the finite Fourier autocorrelation identity, reflection/midpoint reindexing and the complete square expansion. Prove both directions of the aggregate equivalence, using oddness to permute the nonzero shifts.",
+    "credit": "Bengtsson and Grassl posed the almost-flat SIC overlap conjecture in arXiv:2512.13201v1. The complete written proof and extensions used here are by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI), in their published version-2 note. Appleby–Dang–Fuchs supplied the quartic Fourier criterion; all existing Lean authors retain credit. These are formalization tasks for written results.",
+    "gaps": [],
+    "known_evidence": "The full immutable version-2 note gives all definitions, the selected clause and its complete proof. The posing arXiv reference is preserved as original attribution, not mistaken for proof of the later derived result. The original posing article was not independently fetched in this authoring pass; its correspondence and citation priority must be checked by the separate source auditor. No excerpt or Lean link alone is represented as complete audit evidence.\n\nOriginal author dependency reading: Proposition 3 and its converse paragraph give the whole proof. Existing spectral_autocorrelation, overlap_convolution and midpoint_contraction can supply the reindexing mechanism, but diagonal_quartic assumes exact SIC squares and cannot be substituted directly for the non-SIC identity.",
+    "motivation": "This extends the proof mechanism outside exact SICs and replaces many phase equations by two aggregate conditions. Keeping the converse distinguishes a useful characterization within the ansatz from a sufficient condition alone.",
     "references": [
       "https://arxiv.org/abs/2512.13201v1"
     ],
     "request": 848,
     "request_kind": "formalization",
     "source_digest": "9686209d9730d7919f8a0507295ec52adcc8ed1e5d1adcf15d563241d1daa422",
-    "state": "preparing",
-    "statement": "Let d≥3 be odd and v satisfy the cyclic almost-flat reflection ansatz, without assuming SIC. Set C=√(d+1)+1, A_k=⟨v,X^(−2k)v⟩, E_a(b)=|⟨v,X^aZ^bv⟩|²−C² for a≠0, P=Σ_(a≠0)E_a(0), and Q=d⁻¹Σ_(a≠0,b)cos(2πab/d)E_a(b). Then Σ_(k≠0)|A_k−Cv_k²|²=P+2CQ. Moreover, P≤0 and Q≤0 together hold if and only if A_k=Cv_k² for every k≠0.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For odd d≥3 and the almost-flat reflection ansatz, define the exact squared Weyl intensity errors E, aggregate excess P and cosine coefficient Q. Then Σₖ≠₀|Aₖ−Cvₖ²|²=P+2CQ, and P≤0 together with Q≤0 is equivalent to Aₖ=Cvₖ² for all nonzero k. No SIC premise is used.",
+    "target": "request-848",
     "title": "[Formalization] Let d≥3 be odd and v satisfy the cyclic almost-flat reflection ansatz, without assuming SIC. Set C=√(d+1)+1, A_k=⟨v,X^(−2k)v⟩, … | No DOI | §1, equations (4)–(5) and (8), and §2, equations (14)–(15), are the source inputs; the strengthened ",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要形式化有限 Fourier 自相关恒等式、反射及中点重编号，并完整展开平方误差。利用奇数维数对非零移位的置换，证明聚合等价关系的两个方向。",
+        "credit": "原始几乎平坦 SIC 重叠猜想由 Bengtsson 与 Grassl 在 arXiv:2512.13201v1 提出。这里采用 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）第二版论文中的完整书面证明及推广，并保留 Appleby–Dang–Fuchs 的四次 Fourier 判据和已有 Lean 作者署名。这些任务不宣称新的数学发现。",
+        "motivation": "该恒等式把证明机制推广到非精确 SIC，并用两个聚合条件替代一组相位方程。保留逆向推论，才能得到 ansatz 内的准确等价关系，而不只是充分条件。",
+        "statement": "设 d≥3 为奇数，v 满足几乎平坦反射条件。定义 Weyl 模方误差 E、总移位超额 P 与余弦系数 Q，则 Σₖ≠₀|Aₖ−Cvₖ²|²=P+2CQ，而且 P≤0 且 Q≤0 等价于每个非零 k 都满足 Aₖ=Cvₖ²。不使用 SIC 假设。"
+      }
+    }
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2512.13201v1\n- Public source: https://arxiv.org/abs/2512.13201v1\n- Source location: §1, equations (4)–(5) and (8), give the ansatz and target identity; the bound is Proposition 3 of the note\n- Note location: Proposition 3, equation (7)",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Proposition 3, equation (7), verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “Under the hypotheses and definitions of Proposition 3, if |E_a(b)|≤ε for every a≠0 and every b, then (d−1)⁻¹Σ_(k≠0)|A_k−Cv_k²|²…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Gives a quantitative bound for approximate overlap intensities, outside the scope of the exact SIC theorem.",
+    "basis": "existing_admitted_target",
+    "contribution": "Use the exact error identity, bound |P| and |Q| each by (d−1)ε using |cos|≤1, and divide by the strictly positive d−1. Keep the stated dimension factor and ε=0 endpoint.",
+    "credit": "Bengtsson and Grassl posed the almost-flat SIC overlap conjecture in arXiv:2512.13201v1. The complete written proof and extensions used here are by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI), in their published version-2 note. Appleby–Dang–Fuchs supplied the quartic Fourier criterion; all existing Lean authors retain credit. These are formalization tasks for written results.",
+    "gaps": [],
+    "known_evidence": "The full immutable version-2 note gives all definitions, the selected clause and its complete proof. The posing arXiv reference is preserved as original attribution, not mistaken for proof of the later derived result. The original posing article was not independently fetched in this authoring pass; its correspondence and citation priority must be checked by the separate source auditor. No excerpt or Lean link alone is represented as complete audit evidence.\n\nOriginal author dependency reading: The exact identity in canonical #848 plus |cos|≤1, finite-sum triangle inequality and the d−1 nonzero shift count. The complete source proposition proves these estimates directly; it does not depend on the exact SIC implication.",
+    "motivation": "Approximate overlap intensities give an explicit bound on the average phase-equation defect. This yields a quantitative validation tool for candidate vectors that are not exact SICs.",
     "references": [
       "https://arxiv.org/abs/2512.13201v1"
     ],
     "request": 849,
     "request_kind": "formalization",
     "source_digest": "c224fe8e784dedb40ae985d8011f992bad0e6f362d96ce2c0412294837578357",
-    "state": "preparing",
-    "statement": "Under the hypotheses and definitions of Proposition 3, if |E_a(b)|≤ε for every a≠0 and every b, then (d−1)⁻¹Σ_(k≠0)|A_k−Cv_k²|²≤(1+2C)ε.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For odd d≥3 under the same almost-flat reflection ansatz, if every nonzero-shift Weyl intensity error satisfies |Eₐ(b)|≤ε, then (d−1)⁻¹Σₖ≠₀|Aₖ−Cvₖ²|²≤(1+2C)ε, without a SIC assumption.",
+    "target": "request-849",
     "title": "[Formalization] Under the hypotheses and definitions of Proposition 3, if |E_a(b)|≤ε for every a≠0 and every b, then (d−1)⁻¹Σ_(k≠0)|A_k−Cv_k²|²… | No DOI | §1, equations (4)–(5) and (8), give the ansatz and target identity; the bound is Proposition 3 of th",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "从准确的误差恒等式出发，利用 |cos|≤1 分别证明 |P|、|Q|≤(d−1)ε，再除以严格为正的 d−1。保留原有维数因子和 ε=0 边界。",
+        "credit": "原始几乎平坦 SIC 重叠猜想由 Bengtsson 与 Grassl 在 arXiv:2512.13201v1 提出。这里采用 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）第二版论文中的完整书面证明及推广，并保留 Appleby–Dang–Fuchs 的四次 Fourier 判据和已有 Lean 作者署名。这些任务不宣称新的数学发现。",
+        "motivation": "近似的重叠模方条件可以明确控制相位方程的平均误差，因此能用于检验并非精确 SIC 的候选向量。",
+        "statement": "对奇数 d≥3，在同样的几乎平坦反射条件下，若所有非零移位的 Weyl 模方误差满足 |Eₐ(b)|≤ε，则 (d−1)⁻¹Σₖ≠₀|Aₖ−Cvₖ²|²≤(1+2C)ε；不假设 SIC。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -7339,6 +7049,46 @@
     "statement": "The generating functions of the row sums and antidiagonal sums of T have radii exp(−d) and exp(−3d/4), respectively. Both Q_{2n}^(1/n) and Q_{2n+1}^(1/n) tend to exp(2d).",
     "target": null,
     "title": "[Formalization] The generating functions of the row sums and antidiagonal sums of T have radii exp(−d) and exp(−3d/4), respectively. Both Q_{2n… | No DOI | Formula linking the row sums, antidiagonal sums and right borders; A207644 Name gives the antidiagon",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A075887/internal\n- Source location: First Comment and Formula\n- Note location: §2, Ceilings: root growth, not ratio convergence, equation (6) and final paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For §2, Ceilings: root growth, not ratio convergence, equation (6) and final paragraph, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the root-growth statement that replaces the asserted asymptotic equivalence.",
+    "references": [
+      "https://oeis.org/A075887/internal"
+    ],
+    "request": 902,
+    "request_kind": "formalization",
+    "source_digest": "bf23735832704d7d0c05ceaaaddc2e220985a6dc82b5925302c5401561daddc5",
+    "state": "preparing",
+    "statement": "For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3.",
+    "target": null,
+    "title": "[Formalization] For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3. | No DOI | First Comment and Formula",
     "translations": {}
   }
 ]

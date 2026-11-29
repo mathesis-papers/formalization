@@ -2,46 +2,6 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
-    "credit": "- No DOI\n- Public source: https://oeis.org/A075887/internal\n- Source location: First Comment and Formula\n- Note location: §2, Ceilings: root growth, not ratio convergence, equation (6) and final paragraph",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For §2, Ceilings: root growth, not ratio convergence, equation (6) and final paragraph, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Formalizes the root-growth statement that replaces the asserted asymptotic equivalence.",
-    "references": [
-      "https://oeis.org/A075887/internal"
-    ],
-    "request": 902,
-    "request_kind": "formalization",
-    "source_digest": "bf23735832704d7d0c05ceaaaddc2e220985a6dc82b5925302c5401561daddc5",
-    "state": "preparing",
-    "statement": "For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3.",
-    "target": null,
-    "title": "[Formalization] For C_n=∏_{i=1}^n ceil(n/i) and B_n the sum of its prefixes including the empty prefix, both nth roots tend to Λ=exp(∑_{j≥1} log(j+1)/(j(j+1))), and B_n/C_n→3. | No DOI | First Comment and Formula",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
     "credit": "- No DOI\n- Public source: https://oeis.org/A131385/internal\n- Source location: Hanna’s November 26, 2012 Formula block beginning Limits; related first Comment in A075887\n- Note location: §2, Ceilings: root growth, not ratio convergence, equation (7) and its consequences",
     "gaps": [
       {
@@ -1048,6 +1008,170 @@
     "statement": "For the cyclic system H above, the coordinatewise product with STS(3), with pair completion (x,i)*(y,j)=(x*y,−i−j) where the second coordinate is modulo 3, has ordinary burning number 6.",
     "target": null,
     "title": "[Formalization] For the cyclic system H above, the coordinatewise product with STS(3), with pair completion (x,i)*(y,j)=(x*y,−i−j) where the second coordinate is modulo 3, has ordinary burni… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p4.1\n- Source location: Section 5, paragraph on tripling and lazy burning\n- Note location: Theorem 2 and Section 4, order-39 lazy seeds",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 2 and Section 4, order-39 lazy seeds, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For the cyclic system H above, its Bose tripling with vertical blocks and blocks {(x,i),(y,i),(x*y,i+1)} for x≠y, and its direct product with STS(3), both have lazy burning numbe…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies that the ordinary increase in these examples does not coincide with a lazy increase.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S5.p4.1"
+    ],
+    "request": 929,
+    "request_kind": "formalization",
+    "source_digest": "865506bcd6170fb3d5210f88b2ad9a197b4666c7480c4d79e5c4c7a2969ec066",
+    "state": "preparing",
+    "statement": "For the cyclic system H above, its Bose tripling with vertical blocks and blocks {(x,i),(y,i),(x*y,i+1)} for x≠y, and its direct product with STS(3), both have lazy burning number 3.",
+    "target": null,
+    "title": "[Formalization] For the cyclic system H above, its Bose tripling with vertical blocks and blocks {(x,i),(y,i),(x*y,i+1)} for x≠y, and its direct product with STS(3), both have lazy burning numbe… | No DOI | Section 5, paragraph on tripling and lazy burning",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p2.1\n- Source location: Section 5, paragraph beginning “Theorem 2.9”\n- Note location: Proposition 1 and Section 4, equality certificate",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Proposition 1 and Section 4, equality certificate, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “The Steiner triple system of translates of {0,2,24}, {0,7,21}, {0,5,17}, and {0,6,15} modulo 25 burns completely in five ordinary rounds and has ordinary burning number 5.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies full-system attainment at the largest order that can burn in five rounds.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S5.p2.1"
+    ],
+    "request": 930,
+    "request_kind": "formalization",
+    "source_digest": "3f2f1f67cef7a1422cc819b66a896f635e5fe265e62c7f28a5b0b44306f341ec",
+    "state": "preparing",
+    "statement": "The Steiner triple system of translates of {0,2,24}, {0,7,21}, {0,5,17}, and {0,6,15} modulo 25 burns completely in five ordinary rounds and has ordinary burning number 5.",
+    "target": null,
+    "title": "[Formalization] The Steiner triple system of translates of {0,2,24}, {0,7,21}, {0,5,17}, and {0,6,15} modulo 25 burns completely in five ordinary rounds and has ordinary burning number 5. | No DOI | Section 5, paragraph beginning “Theorem 2.9”",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06780v1\n- Public source: https://arxiv.org/html/2611.06780v1#S5.Thmtheorem2\n- Source location: §5, Question 5.2, p. 21; Eq. (2.2), p. 5\n- Note location: Theorem 1",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Theorem 1, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “Let heights be the independent sets of a finite graph partitioned into independent sets L and M, with ordered seam S and x ∈ L such that (L × {x}) ∩ S is empty. On a nonempty connected op…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned declaration covers a single straight common-support family, not the graph criterion or global entry-vanishing conclusion for three families.",
+    "references": [
+      "https://arxiv.org/abs/2611.06780v1",
+      "https://arxiv.org/html/2611.06780v1#S5.Thmtheorem2"
+    ],
+    "request": 931,
+    "request_kind": "formalization",
+    "source_digest": "b14cefeb1d7348008315de744a6ff7c63517fd81d32b1350442f69aa48ca87e9",
+    "state": "preparing",
+    "statement": "Let heights be the independent sets of a finite graph partitioned into independent sets L and M, with ordered seam S and x ∈ L such that (L × {x}) ∩ S is empty. On a nonempty connected open complex domain, let P, Q and R be separately holomorphic face families satisfying the ordered face identity with one nonzero scalar per parameter triple, independent of the boundary. If P and Q vanish whenever either column has intersecting heights, with no support restriction on R, then at least one of P[L,∅;∅,M], Q[∅,L;L,∅], and R[L,{x};∅,M] vanishes identically on the parameter-pair domain.",
+    "target": null,
+    "title": "[Formalization] Let heights be the independent sets of a finite graph partitioned into independent sets L and M, with ordered seam S and x ∈ L such that (L × {x}) ∩ S is empty. On a nonempty connected op… | No DOI | §5, Question 5.2, p. 21; Eq. (2.2), p. 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2611.06780v1\n- Public source: https://arxiv.org/html/2611.06780v1#S4.SS1\n- Source location: §4.1, remark after Corollary 4.2; §5, Question 5.2\n- Note location: Paragraph after Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Paragraph after Corollary 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every straight horizontal width k ≥ 2 and nonzero complex corner factors A, B, C and D, no separately holomorphic single family on a nonempty connected open complex domain s…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This extends the enlarged-support obstruction uniformly in width; the pinned declaration requires horizontal seam compatibility for the entire family.",
+    "references": [
+      "https://arxiv.org/abs/2611.06780v1",
+      "https://arxiv.org/html/2611.06780v1#S4.SS1"
+    ],
+    "request": 932,
+    "request_kind": "formalization",
+    "source_digest": "0a04675e24c24ad817507eef9f52014c689e5a5477d2fb64edb1ae7f90b1794e",
+    "state": "preparing",
+    "statement": "For every straight horizontal width k ≥ 2 and nonzero complex corner factors A, B, C and D, no separately holomorphic single family on a nonempty connected open complex domain satisfies the ordered scalar face identity and contains the blocked weight A^|a| B^|b| C^|c| D^|d| on standard admissible faces, zero elsewhere, at a parameter pair, even when the family is allowed to be nonzero on any face with disjoint vertical columns.",
+    "target": null,
+    "title": "[Formalization] For every straight horizontal width k ≥ 2 and nonzero complex corner factors A, B, C and D, no separately holomorphic single family on a nonempty connected open complex domain s… | No DOI | §4.1, remark after Corollary 4.2; §5, Question 5.2",
     "translations": {}
   }
 ]

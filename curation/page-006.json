@@ -21,83 +21,6 @@
         "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
       }
     ],
-    "known_evidence": "Book pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; checked the manuscript-linked revision `de81f09d1b5868b1ef5f62c9c8cab94962481c39` and byte-identical Lean sources and Golden/Frozen/state records at the book pin. Inspected relevant Recurrence/Invariants and Recurrence/Parity names. The private low_prime_coeff supplies divisibility for each prime and j below it; reuse it or its public generalization. HannaPrimeIndexLogDivisibility.result does not expose the quotient family together with the exponential reconstruction. Do not duplicate the prime logarithmic divisibility result.\n\nScanned the canonical request repository's 561 open/closed entries by source, sequence identifiers and mathematical scope. The older Hanna Laurent and XOR requests concern other constructions. This is a formalization task for a proved result, not an open mathematical conjecture.\n\n### Source registered through Mathesis\n\n- Paper: *Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\n- Exact source: https://doi.org/10.5281/zenodo.24406600, Corollary 4, Section 3.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2\n- Paper repository: https://github.com/mathesis-papers/hanna-a381355\n- Attribution: Paul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
-    "motivation": "Distinguish the exact written proof from related frozen Lean results in both editions.",
-    "references": [
-      "https://doi.org/10.5281/zenodo.24406600",
-      "https://github.com/mathesis-papers/hanna-a381355",
-      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2",
-      "https://papers.trureturing.org/hanna-a381355/en/README.html"
-    ],
-    "request": 567,
-    "request_kind": "formalization",
-    "source_digest": "23e7646c940cdc81be1a6e2cddab31e4662204e4404b04cc83374b727ed87893",
-    "state": "preparing",
-    "statement": "Let F be the normalized integral Hanna source (f_0=f_1=1, [x^n]F^(p_n)=0 for n>=2) and a_n=[x^(n-1)]F'/F for n>=1. For every n>=2 and 1<=j<p_n, [x^j]F^(p_n)/p_n is integral, including b_n at j=n-1. In Q[[x]], F=exp(sum_(n>=1) (a_n/n)x^n).",
-    "target": null,
-    "title": "[Formalization] Companion quotients and exponential reconstruction | DOI:10.5281/zenodo.24406600 | Corollary 4, Section 3",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Haobo Ma and Wenlin Zhang, *Proof of Hanna's conjecture in OEIS A181080, COMMENTS, first line: integrality and binomial-power companions*, version 2, Corollary 7: https://doi.org/10.5281/zenodo.24407818\n- Original question and companion entries: P. D. Hanna, https://oeis.org/A181080 and the entries in Table 1.\n- Dold congruences and the Euler-product criterion: Byszewski, Graff and Ward (DOI:10.1112/blms.12531); related Witt transform: Moree (DOI:10.1016/j.disc.2005.03.004).",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "trureturing pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`, `D5/S1/Recurrence/Algebraic`, including the Hanna A181080, A181070 and A181074 modules and Dold exponential criterion. Reuse HannaA181080Integrality.result, HannaA181070Integrality.result and HannaA181074Integrality.result for the three already verified integrality statements. The remaining work is five exponentials and the explicit identification, integrality and Dold consequences of all eight logarithmic entries.",
-    "motivation": "Turns the family table into precise formal statements without requesting duplicate proofs of the already covered exponential cases.",
-    "references": [
-      "https://doi.org/10.5281/zenodo.24407818",
-      "https://oeis.org/A181080",
-      "https://papers.trureturing.org/10.5281-zenodo.24407817/hanna-a181080-integrality/en/03-companions.html#companions"
-    ],
-    "request": 568,
-    "request_kind": "formalization",
-    "source_digest": "4d5e979dfdaffa274c2e22c1f0e28d1f889ed2e0f8a0f66ba5d30399025a709a",
-    "state": "preparing",
-    "statement": "In each pair below let A(x)=exp(∑ B(n,k)^e x^(n+k)/n), n≥1, and c_m=m[x^m]log A for m≥1. With B=choose(n,k), 0≤k≤n, the pairs (A,c; e) are (A181080,A181081; n−k+1), (A181070,A181071; k+1), (A166894,A166895; n), (A181082,A181083; n+k), (A181084,A181085; n+k+1). With B=choose(n+k−1,k), k≥0, they are (A181074,A181075; k+1), (A181076,A181077; n), (A181078,A181079; n+k−1). Prove the seven companion exponentials integral and prove that in all eight rows c_m is an integer, equals ∑_k m/(m−k) B(m−k,k)^e(m−k,k) (k through floor(m/2) in bounded rows and m−1 in the unbounded rows), and obeys c_(pm) ≡ c_m modulo p^(v_p(m)+1) for every prime p and m≥1. A181079 is paired with A181078, not A181076. The A166895 asymptotic is outside scope.",
-    "target": null,
-    "title": "[Formalization] Hanna companion exponentials and their Dold sequences | DOI:10.5281/zenodo.24407818 | Corollary 7",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "*Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\nPaul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
     "known_evidence": "Book pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; checked the manuscript-linked revision `de81f09d1b5868b1ef5f62c9c8cab94962481c39` and byte-identical Lean sources and Golden/Frozen/state records at the book pin. Inspected relevant Recurrence/Invariants and Recurrence/Parity names. The nearby HannaPrimeIndexLogDivisibility.result is homogeneous in the prime case; its proof has no freely prescribed d_n or inhomogeneous residue assertion. Reuse the triangular and low-coefficient infrastructure.\n\nScanned the canonical request repository's 561 open/closed entries by source, sequence identifiers and mathematical scope. The older Hanna Laurent and XOR requests concern other constructions. This is a formalization task for a proved result, not an open mathematical conjecture.\n\n### Source registered through Mathesis\n\n- Paper: *Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\n- Exact source: https://doi.org/10.5281/zenodo.24406600, Corollary 5, Section 3.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2\n- Paper repository: https://github.com/mathesis-papers/hanna-a381355\n- Attribution: Paul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
     "motivation": "Distinguish the exact written proof from related frozen Lean results in both editions.",
     "references": [
@@ -116,29 +39,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "*Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\nPaul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "Book pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; checked the manuscript-linked revision `de81f09d1b5868b1ef5f62c9c8cab94962481c39` and byte-identical Lean sources and Golden/Frozen/state records at the book pin. Inspected relevant Recurrence/Invariants and Recurrence/Parity names. PrimePowerShiftLogDerivative.generating_equation, generating_unique and hanna_conjecture cover the fixed prime sequence over Z and its divisibility. Reuse them: the remaining scope is the rational uniqueness of the fixed source and the variable c, t_n and coprime exponent schedule. printed_formula_false is already frozen and not requested.\n\nScanned the canonical request repository's 561 open/closed entries by source, sequence identifiers and mathematical scope. The older Hanna Laurent and XOR requests concern other constructions. This is a formalization task for a proved result, not an open mathematical conjecture.\n\n### Source registered through Mathesis\n\n- Paper: *Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\n- Exact source: https://doi.org/10.5281/zenodo.24406600, Corollary 6, Section 4.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2\n- Paper repository: https://github.com/mathesis-papers/hanna-a381355\n- Attribution: Paul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
-    "motivation": "Distinguish the exact written proof from related frozen Lean results in both editions.",
+    "basis": "existing_admitted_target",
+    "contribution": "Generalize the fixed-prime integer construction to arbitrary slopes, integer shifts and coprime schedules, then identify the rational fixed source with its integral lift. Existing fixed-prime divisibility should be reused rather than credited again.",
+    "credit": "Corollary 6 and its written proof are by Haobo Ma and Wenlin Zhang, for sequence questions posed by Paul D. Hanna. The fixed-prime integral construction and divisibility already have trureturing code; their original contributors retain credit.",
+    "gaps": [],
+    "known_evidence": "The complete immutable source is preserved and its requested clauses map to the Lean fragments below. m_n=1 is admissible for all n and makes the recursion v_n=t_n v_(n−1), with v_1=c, providing explicit integer solutions for arbitrary shifts. For c=t_n=1 and the nth prime, the first coefficients are 1,1,2,10 and the logarithmic coefficients are 1,3,25; the degree shift is observable.",
+    "motivation": "A feedback term in the recursion need not destroy integrality: its right side depends only on earlier coefficients. Formalizing this avoids conflating uniqueness over integers with the stronger rational uniqueness needed by the generating-function definition.",
     "references": [
       "https://doi.org/10.5281/zenodo.24406600",
       "https://github.com/mathesis-papers/hanna-a381355",
@@ -148,11 +54,18 @@
     "request": 570,
     "request_kind": "formalization",
     "source_digest": "87939e54676a9883a8cf7b391a5a6c1d2178853e462c15193504716d4e37c6a7",
-    "state": "preparing",
-    "statement": "For every integer c and integer sequence t_n (n>=2), and positive m_n with gcd(m_n,n!)=1, the equations V_0=1, V_1=c, [x^n]V^(m_n)=m_n t_n [x^(n-1)]V^(m_n) determine a unique integral series V, and m_n divides [x^(n-1)]V'/V for n>=2. For m_n=p_n and c=t_n=1, the shifted Hanna source is also unique over Q and p_n divides alpha_n=[x^(n-1)]V'/V for n>1.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For arbitrary integers c and t_n and a positive schedule m_n coprime to n!, the shifted diagonal equations coefficient_n(V^(m_n))=m_n t_n coefficient_(n−1)(V^(m_n)), n≥2, with V_0=1,V_1=c have one rational solution, which is integral and has logarithmic coefficient_(n−1) divisible by m_n. In particular the one-based nth-prime source with c=t_n=1 is uniquely determined over Q and has the asserted prime divisibility.",
+    "target": "request-570",
     "title": "[Formalization] Variable shifts of coprime powers | DOI:10.5281/zenodo.24406600 | Corollary 6, Section 4",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "将固定素数指数的整系数构造推广到任意初始斜率、整数移位和互素指数序列，并将固定源的有理解与整数提升对应。已有固定素数整除性应复用并保留原贡献署名。",
+        "credit": "书面推论 6 及证明由 Haobo Ma 与 Wenlin Zhang 给出，数列问题由 Paul D. Hanna 提出。固定素数的整系数构造和整除性已有 trureturing 代码，保留其原贡献者署名。",
+        "motivation": "递推右端仅使用已经确定的系数，因此这种反馈移位仍保持整性。形式化可明确区分整数解唯一与生成函数定义所需的有理解唯一，并揭示任意整数移位都可适用的机制。",
+        "statement": "任取整数 c、整数序列 t_n 及满足 m_n>0、gcd(m_n,n!)=1 的指数序列，条件 V_0=1、V_1=c 与对 n≥2 的等式 [x^n]V^(m_n)=m_n t_n[x^(n−1)]V^(m_n) 唯一确定有理系数解，该解为整系数，且其对数导数 n−1 次项被 m_n 整除。特别地，c=t_n=1、m_n 为第 n 个素数时，原始移位级数在有理系数范围内唯一，并满足素数整除性。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -556,29 +469,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "Exact counts and sharp growth for OEIS A222759, first comment (12 March 2013): extending Glaisher (1900), by Haobo Ma and Wenlin Zhang.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "pinned `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; searched module paths and frozen evidence for A222759, prime remainders, Glaisher/Ljunggren/Wolstenholme, binomial congruences and prime counting. [Pinned growth theorem](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/PrimeRemainders/OeisA222759Growth.lean#L25). The inspected A222759 declaration uses only the remainder range. Mathlib's Lucas congruence modulo p is not the p^3 statement.",
-    "motivation": "Rules out larger-prime exceptions when n fits inside the remainder range.\nRules out larger-prime exceptions when n fits inside the remainder range.",
+    "basis": "existing_admitted_target",
+    "contribution": "Formalize the all-n prime-cube congruence, retaining nonunit n. Reuse existing binomial and modular arithmetic infrastructure; a proof only modulo p or one dividing by n would leave the requested statement incomplete.",
+    "credit": "This is Glaisher’s 1900 theorem, reproved self-containedly by Haobo Ma and Wenlin Zhang in Lemma 2. Straub’s 2011 account records the attribution and stronger Ljunggren context. T. D. Noe posed the later sequence growth observation; no new theorem priority is claimed.",
+    "gaps": [],
+    "known_evidence": "For n=1 the binomial is exactly one, and for n=p the theorem remains in scope although n is not a unit modulo p. At p=5,n=2 the binomial is 252≡2 mod125, which visibly differs from literal integer equality.",
+    "motivation": "The remainder-range observation produces many exceptional primes but cannot exclude larger ones. Glaisher’s congruence supplies exactly that exclusion and is the arithmetic input for exact counts and sharp prime-cube thresholds.",
     "references": [
       "https://doi.org/10.5281/zenodo.24405795",
       "https://github.com/mathesis-papers/noe-2013-a222759-prime-cube-growth",
@@ -589,11 +485,18 @@
     "request": 581,
     "request_kind": "formalization",
     "source_digest": "2971ae0c01d34148dcfe1379a5a449b76180f143298310004c706a4952892ff9",
-    "state": "preparing",
-    "statement": "For every positive integer n and prime p >= 5, binom(n*p,p) is congruent to n modulo p^3. Include p dividing n; do not replace the congruence by literal equality to n outside the remainder range.\n\n**Prior work.** This is Glaisher's 1900 congruence, reproved by Ma and Zhang; see Straub (2011), §2, DOI 10.46298/dmtcs.2962, also for stronger Ljunggren context.\n\n### Source registered through Mathesis\n\n- Paper: Exact counts and sharp growth for OEIS A222759, first comment (12 March 2013): extending Glaisher (1900), by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24405795, Lemma 2, Section 2 (version 2, CC BY 4.0).\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/noe-2013-a222759-prime-cube-growth?version=2\n- Paper repository: https://github.com/mathesis-papers/noe-2013-a222759-prime-cube-growth\n- Use: Rules out larger-prime exceptions when n fits inside the remainder range.\n\n\nDOI:10.5281/zenodo.24405795 | Lemma 2, Section 2\n\n- Book and chapter: https://papers.trureturing.org/noe-2013-a222759-prime-cube-growth/noe-2013-a222759-prime-cube-growth/en/results.html, environment `lem-glaisher`.\n- Use: Rules out larger-prime exceptions when n fits inside the remainder range.\n- Exact statement to formalize: For every positive integer n and prime p >= 5, binom(n*p,p) is congruent to n modulo p^3. Include p dividing n; do not replace the congruence by literal equality to n outside the remainder range.\n- Lean search: pinned `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; searched module paths and frozen evidence for A222759, prime remainders, Glaisher/Ljunggren/Wolstenholme, binomial congruences and prime counting. [Pinned growth theorem](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/PrimeRemainders/OeisA222759Growth.lean#L25). The inspected A222759 declaration uses only the remainder range. Mathlib's Lucas congruence modulo p is not the p^3 statement.\n\nThe source gives a written proof. This issue tracks formalization, not an open mathematical conjecture. Coordinate work here; follow the upstream contributor-fork PR route to `the-omega-institute/trureturing:dev`.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For every positive integer n and prime p≥5, binom(np,p)≡n modulo p³, including p dividing n. This is a congruence, so equality of the least nonnegative remainder with the integer n needs the additional range n<p³.",
+    "target": "request-581",
     "title": "[Formalization] Glaisher binomial congruence modulo a prime cube | DOI:10.5281/zenodo.24405795 | Lemma 2, Section 2",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "形式化对全部正整数 n 成立的素数立方同余，保留 n 在模 p 下不可逆的情形。可复用二项式和模运算库；只证明模 p 版本或在证明中除以 n 均不足以覆盖目标。",
+        "credit": "这是 Glaisher 于 1900 年已证明的定理，Haobo Ma 与 Wenlin Zhang 在引理 2 中给出自足重证；Straub 的 2011 年文章记录其归属和 Ljunggren 推广背景。后来的数列增长观察由 T. D. Noe 提出，不主张新的定理优先权。",
+        "motivation": "仅用余数范围能构造许多异常素数，却无法排除更大的素数。Glaisher 同余恰好提供这种排除，是精确计数与尖锐素数立方阈值的核心算术输入。",
+        "statement": "对每个正整数 n 和素数 p≥5，均有 binom(np,p)≡n（模 p³），其中包含 p 整除 n 的情形。这是同余断言；若要最小非负余数与整数 n 本身相等，还必须要求 n<p³。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -920,29 +823,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: Sharp quotients and column polynomials: alternative proofs for OEIS A355257, revision 37, Comments, after Benyattou-Mihoubi (2017) and Fried (2025), by Haobo Ma and Wenlin Zhang, version 2, CC BY 4.0.\n- Exact source: https://doi.org/10.5281/zenodo.24406609, Corollary 8.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/tebni355257-logcoef?version=2\n- Paper repository: https://github.com/mathesis-papers/tebni355257-logcoef\n- Prior sources: Peter Luschny and Mélika Tebni, OEIS A355257 revision 37; the manuscript credits Benyattou–Mihoubi (online 2017, Prop. 8) and Fried (2025, Thm. 1) for antecedents to the prime congruence.\n- Use: Build on the existing natural-row b=2 results. The new work is the signed coefficient model, general modular formula and sharp classification; reuse, do not reprove separately, the already available natural-row/prime tests. The special case b=2 also supplies the uncovered k=4 and odd-row quotient clauses of Theorem 1.\n\nNotation: For $n,k\\in\\mathbb{Z}_{\\ge0}$, $A(n,k)=k![x^k](1-x)^{-n}\\log((1-x)/(1-2x))$ in formal power series over $\\mathbb Q$, with $A(n,0)=0$. For $t\\ge0$, $z^{\\overline t}=\\prod_{i=0}^{t-1}(z+i)$, with empty product $1$. For signed $b,n$ and natural $k$, $C_b(n,k)=k![x^k](1-x)^{-n}\\log((1-x)/(1-bx))$.\n\n\nDOI:10.5281/zenodo.24406609 | Corollary 8\n\n- Book and chapter: https://github.com/mathesis-papers/tebni355257-logcoef/blob/main/books/tebni355257-logcoef/en/results.md#signed-parameters, environment `signed-parameters` (authored source handoff).\n- Use: Build on the existing natural-row b=2 results. The new work is the signed coefficient model, general modular formula and sharp classification; reuse, do not reprove separately, the already available natural-row/prime tests. The special case b=2 also supplies the uncovered k=4 and odd-row quotient clauses of Theorem 1.\n- Exact statement to formalize: For integers $b,n$, let\n$C_b(n,k)=k![x^k](1-x)^{-n}\\log((1-x)/(1-bx))$.\nThese are integers, and for $k\\geq1$ and every prime $p$,\n\\[\n C_b(n,k)\\equiv(k-1)!(b^k-1)\\pmod k,\\qquad\n C_b(n,p)\\equiv1-b\\pmod p.\n\\]\nEvery composite $k\\ne4$ divides $C_b(n,k)$; a prime $p$ divides\n$C_b(n,p)$ exactly when $p\\mid b-1$; and $4\\mid C_b(n,4)$\nexactly when $b$ is odd.\nThe quotient $C_b(n,p)/(p-1)$ is integral for every $n$ if\n$p=2$, $p\\geq7$ or $b$ is odd. For even $b$ and $p=3,5$ it is\nintegral exactly when $n$ is even. Each integral quotient has\nresidue $b-1$ modulo $p$.\n- Lean search: `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; Existing modules set b=2 and use only natural rows. On that slice, public declarations cover the integer witness, prime residue, divisibility away from 4 and even-row quotient, not the full modular formula, k=4 or sharp parity cases. They do not treat negative rows, any b other than 2, or the b-dependent divisor and residue tests. Inspected [divisibility](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/Congruence/TebniA355257Divisibility.lean) and [quotient](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/Congruence/TebniA355257Quotient.lean) source and frozen declarations; searched available pinned tree by OEIS IDs, author, and coefficient, interpolation, factorial, log/Lah, recurrence and asymptotic terms. Open and closed canonical issues checked by mathematical scope.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "`8a24ea4e79de962725aab9d9b49cc605fcc211d8`; Existing modules set b=2 and use only natural rows. On that slice, public declarations cover the integer witness, prime residue, divisibility away from 4 and even-row quotient, not the full modular formula, k=4 or sharp parity cases. They do not treat negative rows, any b other than 2, or the b-dependent divisor and residue tests. Inspected [divisibility](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/Congruence/TebniA355257Divisibility.lean) and [quotient](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/Congruence/TebniA355257Quotient.lean) source and frozen declarations; searched available pinned tree by OEIS IDs, author, and coefficient, interpolation, factorial, log/Lah, recurrence and asymptotic terms. Open and closed canonical issues checked by mathematical scope.\n`8a24ea4e79de962725aab9d9b49cc605fcc211d8`; A_eq_Z gives an integer witness for all natural n,k including k=0. prime_residue handles all natural rows and prime p, including 2. Divisibility.result gives the iff for k≥1, k≠4, including k=1. Quotient.result requires Even n and gives an integer q with the stated rational quotient and residue; even_pred_divides supplies the witness factorization. Missing from those public statements: residue at k=4 and the full odd-row quotient classification (failure at 3 and 5, existence and residue for 2 and p≥7). The signed-parameter task subsumes this residual arithmetic. Inspected [divisibility](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/Congruence/TebniA355257Divisibility.lean) and [quotient](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Arith/Congruence/TebniA355257Quotient.lean) source and frozen declarations; searched available pinned tree by OEIS IDs, author, and coefficient, interpolation, factorial, log/Lah, recurrence and asymptotic terms. Open and closed canonical issues checked by mathematical scope.",
-    "motivation": "Build on the existing natural-row b=2 results. The new work is the signed coefficient model, general modular formula and sharp classification; reuse, do not reprove separately, the already available natural-row/prime tests. The special case b=2 also supplies the uncovered k=4 and odd-row quotient clauses of Theorem 1.\nBuild on the existing natural-row b=2 results. The new work is the signed coefficient model, general modular formula and sharp classification; reuse, do not reprove separately, the already available natural-row/prime tests. The special case b=2 also supplies the uncovered k=4 and odd-row quotient clauses of Theorem 1.\nSpecialize the signed theorem to b=2 and natural rows; formalize only the remaining arithmetic, not the already frozen clauses.",
+    "basis": "existing_admitted_target",
+    "contribution": "Prove the bridge from the original series to the finite integer model, then the full modular formula and sharp divisor/quotient classifications. Reuse natural b=2 residue and even-row quotient results where applicable; do not omit the logarithmic model or the exceptional small primes.",
+    "credit": "The signed extension and written proof are Corollary 8 of Haobo Ma and Wenlin Zhang’s note. Peter Luschny and Mélika Tebni authored the OEIS source; Benyattou–Mihoubi and Fried are credited antecedents for the prime-residue slice. Existing natural-row Lean authors retain their credit; this task does not reassign earlier results.",
+    "gaps": [],
+    "known_evidence": "b=2,n=1 gives C(3)=29 and C(5)=1774, so quotient integrality fails at p=3,5; at p=7 it is 218868=6·36478. Negative n=−1 gives a polynomial factor (1−X). b=1 gives zero coefficients and confirms the prime-divisibility equivalence without excluding a degenerate but valid parameter.",
+    "motivation": "The existing natural-row b=2 tests leave negative rows, other bases and the exact exceptional parity cases uncovered. A signed coefficient model ties all arithmetic assertions to the actual formal logarithm and exposes where the quotient integrality really fails.",
     "references": [
       "https://doi.org/10.5281/zenodo.24406609",
       "https://github.com/mathesis-papers/tebni355257-logcoef",
@@ -955,11 +841,18 @@
     "request": 590,
     "request_kind": "formalization",
     "source_digest": "865bcc70619cbafb2eba6c6cbc81a85eb30fe1e48045f250c5701c73fbaf32b5",
-    "state": "preparing",
-    "statement": "For integers $b,n$, let\nFor natural n, A(n,4) ≡ 2 modulo 4. For odd natural n and prime p, A(n,p)/(p−1) is not integral for p=3 or 5, is integral for p=2 and primes p≥7, and whenever integral its residue modulo p is 1.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For signed integers b,n, the factorial-scaled coefficients C_b(n,k) of (1−X)^(−n) log((1−X)/(1−bX)) are integers. For k≥1 their residue modulo k is (k−1)!(b^k−1), and for prime p their residue is 1−b. Every composite k≠4 divides C; p divides C_b(n,p) exactly when p divides b−1, while 4 divides C_b(n,4) exactly when b is odd. The quotient by p−1 is integral precisely when p=2, p≥7, b odd or n even, and every integral quotient has residue b−1 modulo p. The b=2 natural-row column-four and odd-row consequences are included.",
+    "target": "request-590",
     "title": "[Formalization] Signed logarithmic coefficients and sharp prime quotients | DOI:10.5281/zenodo.24406609 | Corollary 8",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "先证明原始级数与有限整数和的对应，再证明完整同余公式和尖锐的整除、商整性分类。已有自然数行 b=2 的余数和偶数行商结果可复用，但不能略去形式对数模型或小素数例外。",
+        "credit": "带符号推广及书面证明是 Haobo Ma 与 Wenlin Zhang 的推论 8。OEIS 原条目由 Peter Luschny、Mélika Tebni 创作，素数余数切片的先行结果归于 Benyattou–Mihoubi 与 Fried；保留已有 Lean 作者署名，不重新分配既有成果。",
+        "motivation": "已有 b=2 自然数行的检验没有覆盖负行、其他底数及精确的异常奇偶情形。带符号系数模型将所有算术断言联系到真正的形式对数，并准确说明商整性何时失败。",
+        "statement": "对整数 b、n，(1−X)^(−n)log((1−X)/(1−bX)) 的阶乘缩放系数 C_b(n,k) 均为整数。对 k≥1，其模 k 余数为 (k−1)!(b^k−1)；在素数列 p 上余数为 1−b。每个非 4 合数 k 都整除对应系数；p 整除 C_b(n,p) 当且仅当 p 整除 b−1；4 整除第四列当且仅当 b 为奇数。除以 p−1 的商为整数当且仅当 p=2、p≥7、b 为奇数或 n 为偶数，且所有整数商模 p 的余数为 b−1。目标还显式包含 b=2 自然数行的第四列与奇数行后果。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -2198,44 +2091,30 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A229/A229532.seq#L8\n- Source location: A229532 revision 8, Formula field, line 8, is the application; the general rational-series argument is stated in Proposition 3 proof.\n- Note location: Proposition 3 proof, final paragraph; note.tex:247",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Proposition 3 proof, final paragraph; note.tex:247, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “Let F=N/D be a rational formal power series over Q, with N,D coprime and D(0)=1. If a homogeneous constant-coefficient recurren…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Provides the reusable eventual-order principle used for all three width-six generating functions.",
+    "basis": "existing_admitted_target",
+    "contribution": "Connect the explicit coefficient recurrence with eventual polynomiality of R·F, apply coprimality to force D|R, and prove the denominator recurrence itself. This reusable algebraic theorem should replace repeated minimality arguments for individual enumerations.",
+    "credit": "The general argument is written in the final paragraph of Proposition 3’s proof in Haobo Ma and Wenlin Zhang’s note. R. H. Hardin authored the motivating OEIS recurrence. The rational-function recurrence principle is standard algebra; this preparation claims no new mathematical priority.",
+    "gaps": [],
+    "known_evidence": "D=1−2X,N=1,F=Σ2^nX^n is reduced and has minimal eventual order one. D=1 gives every polynomial series and minimum zero. D=1−X,N=1−X is deliberately excluded by coprimality: its series is one and its unreduced denominator would give a false lower bound.",
+    "motivation": "An annihilating recurrence from a transfer matrix need not have the least order. Reducing the generating function identifies that order exactly, while allowing arbitrary finite exceptional prefixes and nonproper rational expressions.",
     "references": [
       "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A229/A229532.seq#L8"
     ],
     "request": 622,
     "request_kind": "formalization",
     "source_digest": "37011fa75f32cfd54f41d110a7cd3d896601107e8b3af135e075671b127213f1",
-    "state": "preparing",
-    "statement": "Let F=N/D be a rational formal power series over Q, with N,D coprime and D(0)=1. If a homogeneous constant-coefficient recurrence of order r holds eventually for its coefficients, then D divides its recurrence polynomial R(z) with R(0)=1 and degree at most r; hence r>=degree(D). The denominator recurrence attains degree(D).",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "Let F=N/D in Q[[X]], with coprime rational polynomials N,D and D(0)=1. Every eventual homogeneous constant-coefficient recurrence of order at most r gives a normalized polynomial R of degree at most r, and D divides R. Therefore r≥degree D. The recurrence from D holds eventually and attains the minimum degree D, including degree zero for polynomial series.",
+    "target": "request-622",
     "title": "[Formalization] Let F=N/D be a rational formal power series over Q, with N,D coprime and D(0)=1. If a homogeneous constant-coefficient recurren… | No DOI | A229532 revision 8, Formula field, line 8, is the application; the general rational-series argument ",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "将显式系数递推与 R·F 最终成为多项式联系起来，再由互素性推出 D 整除 R，并证明分母递推本身成立。该可复用代数定理能替代各个枚举问题中重复的最小性论证。",
+        "credit": "一般论证写于 Haobo Ma 与 Wenlin Zhang 论文命题 3 证明的末段，动机中的 OEIS 递推由 R. H. Hardin 提出。该有理函数递推原理属于标准代数，不主张新的数学优先权。",
+        "motivation": "转移矩阵给出的消去递推未必阶数最小。约分后的生成函数分母精确确定最终递推的最小阶数，同时允许任意有限前缀例外和分子次数不小于分母的情形。",
+        "statement": "设 F=N/D 为有理系数形式幂级数，N、D 为互素多项式且 D(0)=1。任意最终成立、阶数至多 r 的齐次常系数递推，都给出常数项为 1、次数至多 r 的递推多项式 R，而 D 必整除 R。因此 r≥deg D；D 本身给出的递推最终成立并达到最小阶数 deg D，其中多项式级数的最小阶数为零。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -6132,6 +6011,170 @@
     "statement": "At n=5 the reciprocal-supernorm perimeter sum is exactly 93846563/174636000 and exceeds the largest-part sum 7/16.",
     "target": null,
     "title": "[Formalization] At n=5 the reciprocal-supernorm perimeter sum is exactly 93846563/174636000 and exceeds the largest-part sum 7/16. | DOI:10.1007/s11139-024-00893-8 | v1 §3.3 p. 10, question before Conjecture 3.5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal Conjecture 3.8, (3.19)\n- Note location: §5, paragraph before Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For §5, paragraph before Corollary 4, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “The product of the size-n reciprocal-norm and reciprocal-supernorm sums tends to 1.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Connects the formal size limit to Lehmer's separate reciprocal-norm asymptotic.",
+    "references": [
+      "https://arxiv.org/abs/2308.15303v1",
+      "https://doi.org/10.1007/s11139-024-00893-8"
+    ],
+    "request": 720,
+    "request_kind": "formalization",
+    "source_digest": "92591b13abd2d4dd7f61552f0d29d8b444830840ddc487d8c08861f600e57be0",
+    "state": "preparing",
+    "statement": "The product of the size-n reciprocal-norm and reciprocal-supernorm sums tends to 1.",
+    "target": null,
+    "title": "[Formalization] The product of the size-n reciprocal-norm and reciprocal-supernorm sums tends to 1. | DOI:10.1007/s11139-024-00893-8 | v1 and journal Conjecture 3.8, (3.19)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §6.2 for distinct parts at fixed size; the other cases extend it\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every fixed integer M≥1, the reciprocal-supernorm sum over partitions with all multiplicities ≤M is asymptotic to exp(γ)…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the signed-kernel argument and the residual capacity at the deleted largest part.",
+    "references": [
+      "https://arxiv.org/abs/2308.15303v1",
+      "https://doi.org/10.1007/s11139-024-00893-8"
+    ],
+    "request": 721,
+    "request_kind": "formalization",
+    "source_digest": "bf12fd524a2d491d8353ff0100f081315b75268273efca2ea468e30d8017cb27",
+    "state": "preparing",
+    "statement": "For every fixed integer M≥1, the reciprocal-supernorm sum over partitions with all multiplicities ≤M is asymptotic to exp(γ)/(ζ(M+1)n) in each of the size, perimeter and largest-part ensembles.",
+    "target": null,
+    "title": "[Formalization] For every fixed integer M≥1, the reciprocal-supernorm sum over partitions with all multiplicities ≤M is asymptotic to exp(γ)… | DOI:10.1007/s11139-024-00893-8 | v1 and journal §6.2 for distinct parts at fixed size; the other cases extend it",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §6.1, (6.2), restricted to β>1\n- Note location: Corollary 3, supernorm case",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 3, supernorm case, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every fixed real β>1, the sum weighted by ∏_d p_d^(−βm_d) is asymptotic to p_n^(−β)∏_{d≥1}(1−p_d^(−β))⁻¹ in each of the size, perimeter and largest-part e…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the summable-kernel regime in all three ensembles.",
+    "references": [
+      "https://arxiv.org/abs/2308.15303v1",
+      "https://doi.org/10.1007/s11139-024-00893-8"
+    ],
+    "request": 722,
+    "request_kind": "formalization",
+    "source_digest": "51e16a91bbf3751a396bc0a2d24b39ed22f001d6afeed9c2bf04594f74697291",
+    "state": "preparing",
+    "statement": "For every fixed real β>1, the sum weighted by ∏_d p_d^(−βm_d) is asymptotic to p_n^(−β)∏_{d≥1}(1−p_d^(−β))⁻¹ in each of the size, perimeter and largest-part ensembles.",
+    "target": null,
+    "title": "[Formalization] For every fixed real β>1, the sum weighted by ∏_d p_d^(−βm_d) is asymptotic to p_n^(−β)∏_{d≥1}(1−p_d^(−β))⁻¹ in each of the size, perimeter and largest-part e… | DOI:10.1007/s11139-024-00893-8 | v1 and journal §6.1, (6.2), restricted to β>1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1007/s11139-024-00893-8\n- arXiv: https://arxiv.org/abs/2308.15303v1\n- Public source: https://arxiv.org/abs/2308.15303v1\n- Source location: v1 and journal §6.1, (6.1), restricted to β>1; modified largest-part ensemble in Appendix A\n- Note location: Corollary 3, norm case",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Corollary 3, norm case, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every fixed real β>1, the sum weighted by ∏_d d^(−βm_d) tends to D_β=∏_{d≥2}(1−d^(−β))⁻¹ in the size and per…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the role of unit parts and the telescoping perimeter identity.",
+    "references": [
+      "https://arxiv.org/abs/2308.15303v1",
+      "https://doi.org/10.1007/s11139-024-00893-8"
+    ],
+    "request": 723,
+    "request_kind": "formalization",
+    "source_digest": "1b969360fe1ad80da622c938e53df877014607feb8a2166926d8dc1fbb06394d",
+    "state": "preparing",
+    "statement": "For every fixed real β>1, the sum weighted by ∏_d d^(−βm_d) tends to D_β=∏_{d≥2}(1−d^(−β))⁻¹ in the size and perimeter ensembles; the largest-part sum restricted to partitions without ones is asymptotic to D_β n^(−β).",
+    "target": null,
+    "title": "[Formalization] For every fixed real β>1, the sum weighted by ∏_d d^(−βm_d) tends to D_β=∏_{d≥2}(1−d^(−β))⁻¹ in the size and per… | DOI:10.1007/s11139-024-00893-8 | v1 and journal §6.1, (6.1), restricted to β>1; modified largest-part ensemble in Appendix A",
     "translations": {}
   }
 ]

@@ -2,88 +2,6 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1103/physreva.107.052405\n- arXiv: https://arxiv.org/abs/2211.05563v1\n- Public source: https://arxiv.org/abs/2211.05563v1\n- Source location: Section 4.2, Eqs. (21)-(26), printed page 12\n- Note location: Lemma 1; deliverables/note.tex:124; PDF page 2",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Lemma 1; deliverables/note.tex:124; PDF page 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For integers n,d>=3, let G be the normalized n-party d-dimensional GHZ projector and P the computational projector onto words using at most two symbols. Every…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Generalizes the selected Lean module's three-qutrit overlap lemma to every party count and local dimension.",
-    "references": [
-      "https://arxiv.org/abs/2211.05563v1",
-      "https://doi.org/10.1103/physreva.107.052405"
-    ],
-    "request": 425,
-    "request_kind": "formalization",
-    "source_digest": "fcd0f5394bff690105d1641e5db971ab8c97510d850239c3f80d666f9d607b36",
-    "state": "preparing",
-    "statement": "For integers n,d>=3, let G be the normalized n-party d-dimensional GHZ projector and P the computational projector onto words using at most two symbols. Every biseparable unit vector phi satisfies d<phi,G phi> <= <phi,P phi>.",
-    "target": null,
-    "title": "[Formalization] For integers n,d>=3, let G be the normalized n-party d-dimensional GHZ projector and P the computational projector onto words using at most two symbols. Every… | DOI:10.1103/physreva.107.052405 | Section 4.2, Eqs. (21)-(26), printed page 12",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- DOI: https://doi.org/10.1103/physreva.107.052405\n- arXiv: https://arxiv.org/abs/2211.05563v1\n- Public source: https://arxiv.org/abs/2211.05563v1\n- Source location: Section 4.2, Eqs. (21)-(26), printed page 12\n- Note location: Section 2, Eq. (6); deliverables/note.tex:173; PDF page 3",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Section 2, Eq. (6); deliverables/note.tex:173; PDF page 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "No reusable declaration comparison is recorded for “For every n,d>=3 and density operator sigma, with G,P as above, W=P/d-G, Q=I-P, s=(d-1)/(d(d-2)) and h=1/(d^2(d-2)), E_G(sigma)>=-s Tr(sigma W)+h Tr(sigma Q)-…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Formalizes the general two-observable affine certificate, rather than only its selected three-qutrit specialization.",
-    "references": [
-      "https://arxiv.org/abs/2211.05563v1",
-      "https://doi.org/10.1103/physreva.107.052405"
-    ],
-    "request": 426,
-    "request_kind": "formalization",
-    "source_digest": "5218f8ec3abc7fedb7613451b7716088de0f094e2145e43cd603d27402e58128",
-    "state": "preparing",
-    "statement": "For every n,d>=3 and density operator sigma, with G,P as above, W=P/d-G, Q=I-P, s=(d-1)/(d(d-2)) and h=1/(d^2(d-2)), E_G(sigma)>=-s Tr(sigma W)+h Tr(sigma Q)-h, where E_G is the biseparable geometric convex roof.",
-    "target": null,
-    "title": "[Formalization] For every n,d>=3 and density operator sigma, with G,P as above, W=P/d-G, Q=I-P, s=(d-1)/(d(d-2)) and h=1/(d^2(d-2)), E_G(sigma)>=-s Tr(sigma W)+h Tr(sigma Q)-… | DOI:10.1103/physreva.107.052405 | Section 4.2, Eqs. (21)-(26), printed page 12",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
     "credit": "- DOI: https://doi.org/10.1103/physreva.107.052405\n- arXiv: https://arxiv.org/abs/2211.05563v1\n- Public source: https://arxiv.org/abs/2211.05563v1\n- Source location: Section 4.2, Eqs. (21)-(26), printed page 12\n- Note location: Theorem 1 and Eq. (2); deliverables/note.tex:100; PDF pages 1-3",
     "gaps": [
       {
@@ -5185,29 +5103,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: Flat averages refute Zhan–Gupta–Hillery, Section 5, Conjecture 2 (2024, p. 10:11): an extension of Skotiniotis et al. (2018), by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24405810, Lemma 1 (lem:gram); [pinned TeX source](https://github.com/mathesis-papers/zhan-gupta-hillery-detector-sensor-flat-averaging/blob/548dd69218d6d2ce2ff80c06e5891eb4435c62d6/manuscript/note.tex).\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhan-gupta-hillery-detector-sensor-flat-averaging?version=3\n- Paper repository: https://github.com/mathesis-papers/zhan-gupta-hillery-detector-sensor-flat-averaging\n- Use: Transfer the flat Gram family and the direct-sum construction back to sensor probes.\n- Historical context: Zhan–Gupta–Hillery, 2024 (DOI:10.1145/3655028); Skotiniotis–Hotz–Calsamiglia–Muñoz-Tapia, arXiv:1808.02729v1 (2018), and the expanded 2024 article (DOI:10.1103/PhysRevResearch.6.033329). See the manuscript for statement-specific attribution and earlier relevant work.\n\n\nDOI:10.5281/zenodo.24405810 | Lemma 1 (lem:gram)\n\n- Book and chapter: https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/en/01-flat.html#gram-transfer (source handoff; page may not yet be published), environment `gram-transfer`.\n- Use: Transfer the flat Gram family and the direct-sum construction back to sensor probes.\n- Exact statement to formalize: the complete target above, not the frozen comparison.\n- Lean search: `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; inspected Quantum paths and declaration evidence for equal Gram/isometry, Dicke optimisation, strict averaging, measurement, unambiguous discrimination and auxiliary reductions. Closest public declaration: `D5/S3/Quantum/Algebra/GramUnitaryExtension.exists_unitary_mul_eq_of_conjTranspose_mul_eq`. The frozen matrix theorem gives only a unitary on the same codomain. The requested statement directly compares all POVM statistics, in both directions, also for ensembles in different ambient spaces, and gives equal optima for fixed priors.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "`8a24ea4e79de962725aab9d9b49cc605fcc211d8`; inspected Quantum paths and declaration evidence for equal Gram/isometry, Dicke optimisation, strict averaging, measurement, unambiguous discrimination and auxiliary reductions. Closest public declaration: `D5/S3/Quantum/Algebra/GramUnitaryExtension.exists_unitary_mul_eq_of_conjTranspose_mul_eq`. The frozen matrix theorem gives only a unitary on the same codomain. The requested statement directly compares all POVM statistics, in both directions, also for ensembles in different ambient spaces, and gives equal optima for fixed priors.",
-    "motivation": "Transfer the flat Gram family and the direct-sum construction back to sensor probes.\nTransfer the flat Gram family and the direct-sum construction back to sensor probes.",
+    "basis": "existing_admitted_target",
+    "contribution": "Construct the isometry between ensemble spans, compress each POVM, transport it and extend over the orthogonal complement; prove both directions. The fixed-prior optimum is then a consequence of equality of attainable statistics.",
+    "credit": "The written Lemma 1 is by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI). The manuscript identifies earlier detector-sensor and square-root measurement work separately. Sirui Lu and the QICLean/TNLean contributors retain credit for the inspected same-codomain unitary theorem.",
+    "gaps": [],
+    "known_evidence": "Every requested probability and fixed-prior clause is represented. sSup is used only after the source guarantees a genuine nonempty bounded feasible score set. The source proof is self-contained for this lemma. This is preparer reasoning, not a separate semantic audit.\n\nOriginal author dependency reading: Finite-dimensional span isometry from equal Gram matrices, compression and orthogonal complement extension of positive operators, finite sums and compactness of the finite POVM set for attainment. No sensor-model optimizer or global symmetry theorem is assumed.",
+    "motivation": "A discrimination experiment depends only on the ensemble Gram matrix. This lets a direct-sum or flat-family construction transfer back to a physical sensor probe, while preserving every outcome probability rather than just one score.",
     "references": [
       "https://doi.org/10.5281/zenodo.24405810",
       "https://github.com/mathesis-papers/zhan-gupta-hillery-detector-sensor-flat-averaging",
@@ -5218,11 +5119,18 @@
     "request": 552,
     "request_kind": "formalization",
     "source_digest": "6353b199ad813cee9e13945899cdffe81688bdec61bda1671147615ee74c392a",
-    "state": "preparing",
-    "statement": "The target is finite labelled ensembles of normalized complex pure states, including non-spanning and linearly dependent families in possibly different finite-dimensional ambient spaces. Use the same finite outcome labels on both sides.\n\nTwo labelled pure-state ensembles with identical Gram matrices have\nthe same attainable measurement probabilities, including the same optimal\nminimum-error success for any fixed priors.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "Every finite labelled ensemble of normalized complex vectors has exactly the same attainable labelled POVM probability tables as any ensemble with the same Gram matrix, even in another ambient dimension. Consequently every fixed probability distribution on the labels has the same optimal minimum-error success.",
+    "target": "request-552",
     "title": "[Formalization] Equal Gram matrices preserve all labelled measurement probabilities | DOI:10.5281/zenodo.24405810 | Lemma 1 (lem:gram)",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要在两个向量张成空间之间构造等距映射，压缩并传递 POVM，再把测量延拓到正交补；两个方向都必须证明。最优成功率相同应从全部可达概率表相同推出。",
+        "credit": "书面引理由 Haobo Ma（Chrono AI）和 Wenlin Zhang（NUS 与 Chrono AI）给出。保留原文对探测器传感器模型及平方根测量的既有工作署名，也保留 Sirui Lu、QICLean 和 TNLean 对同环境维数酉延拓定理的贡献。",
+        "motivation": "这个结果使判别实验只依赖 Gram 矩阵，从而把直和构造或平坦族的测量结果传回真实传感器探针。保留每个标签的概率也能用于无歧义判别。",
+        "statement": "对有限个有标签的归一化复向量，只要两个系综的 Gram 矩阵相同，即使环境维数不同，其全部有限标签 POVM 概率表也完全相同。因此，任意固定先验分布下的最小错误判别最优成功率相同。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -5264,29 +5172,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: Flat averages refute Zhan–Gupta–Hillery, Section 5, Conjecture 2 (2024, p. 10:11): an extension of Skotiniotis et al. (2018), by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24405810, Lemma 3 (lem:symmetric); [pinned TeX source](https://github.com/mathesis-papers/zhan-gupta-hillery-detector-sensor-flat-averaging/blob/548dd69218d6d2ce2ff80c06e5891eb4435c62d6/manuscript/note.tex).\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/zhan-gupta-hillery-detector-sensor-flat-averaging?version=3\n- Paper repository: https://github.com/mathesis-papers/zhan-gupta-hillery-detector-sensor-flat-averaging\n- Use: Compute the exact three-sensor value and optimize over symmetric probes.\n- Historical context: Zhan–Gupta–Hillery, 2024 (DOI:10.1145/3655028); Skotiniotis–Hotz–Calsamiglia–Muñoz-Tapia, arXiv:1808.02729v1 (2018), and the expanded 2024 article (DOI:10.1103/PhysRevResearch.6.033329). See the manuscript for statement-specific attribution and earlier relevant work.\n\n\nDOI:10.5281/zenodo.24405810 | Lemma 3 (lem:symmetric)\n\n- Book and chapter: https://papers.trureturing.org/zhan-gupta-hillery-detector-sensor-flat-averaging/en/01-flat.html#equal-overlap (source handoff; page may not yet be published), environment `equal-overlap`.\n- Use: Compute the exact three-sensor value and optimize over symmetric probes.\n- Exact statement to formalize: the complete target above, not the frozen comparison.\n- Lean search: `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; inspected Quantum paths and declaration evidence for equal Gram/isometry, Dicke optimisation, strict averaging, measurement, unambiguous discrimination and auxiliary reductions. Closest public declaration: `D5/S3/Quantum/Measurement/DetectorSensorDickeOptimality.global_success_upper_bound`. The frozen sensor bound applies to a single-firing model in the Conjecture 1 angular domain. It does not state the optimal value and attainment for every positive semidefinite constant-overlap Gram matrix, including negative overlap and singular endpoints, or monotonicity on [0,1].",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "`8a24ea4e79de962725aab9d9b49cc605fcc211d8`; inspected Quantum paths and declaration evidence for equal Gram/isometry, Dicke optimisation, strict averaging, measurement, unambiguous discrimination and auxiliary reductions. Closest public declaration: `D5/S3/Quantum/Measurement/DetectorSensorDickeOptimality.global_success_upper_bound`. The frozen sensor bound applies to a single-firing model in the Conjecture 1 angular domain. It does not state the optimal value and attainment for every positive semidefinite constant-overlap Gram matrix, including negative overlap and singular endpoints, or monotonicity on [0,1].",
-    "motivation": "Compute the exact three-sensor value and optimize over symmetric probes.\nCompute the exact three-sensor value and optimize over symmetric probes.",
+    "basis": "existing_admitted_target",
+    "contribution": "Construct the square-root measurement on the Gram ensemble, establish the matching positive-semidefinite dual certificate, transfer it to any equal-Gram ensemble, and prove monotonicity with continuous endpoints.",
+    "credit": "The note proof is by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI). It explicitly credits Eldar–Forney for square-root measurement theory and Zhan–Gupta–Hillery for the equal-overlap formula; the sensor Gram/optimization context is credited to Skotiniotis and collaborators. No novelty claim is attached to this formalization.",
+    "gaps": [],
+    "known_evidence": "Full manuscript read and full 984-line DetectorSensorDickeOptimality module read. Exact success, attainment, negative c and singular endpoints remain distinct; source proof does not require G invertible. This is author-side reasoning only.\n\nOriginal author dependency reading: Canonical #552 supplies Gram/POVM transfer. The complete note proves the measurement construction and dual certificate through PSD Cauchy–Schwarz. The scalar derivative and continuity establish monotonicity. No external optimum assertion is substituted for the proof.",
+    "motivation": "This exact measurement value evaluates the flat three-sensor counterexample and supplies the scalar optimization after the symmetry reduction. The negative-overlap and singular cases are needed for the full Gram statement.",
     "references": [
       "https://doi.org/10.5281/zenodo.24405810",
       "https://github.com/mathesis-papers/zhan-gupta-hillery-detector-sensor-flat-averaging",
@@ -5297,11 +5188,18 @@
     "request": 554,
     "request_kind": "formalization",
     "source_digest": "a668e4c43ccab8dd61953a6c596de29331a9bbdd9a6be23595cbfb6ddac27208",
-    "state": "preparing",
-    "statement": "For n≥3 and real −1/(n−1)≤c≤1; allow singular G. J is the all-ones matrix.\n\nFor $n$ equiprobable normalized pure states with Gram matrix\n$G=(1-c)I+cJ\\succeq0$, their optimal success equals\n\\begin{equation}\n F_n(c)=\\frac{\\bigl(\\sqrt{1+(n-1)c}+(n-1)\\sqrt{1-c}\\bigr)^2}{n^2}.\n\\end{equation}\nOn $0\\leq c\\leq1$, this function is nonincreasing.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For n≥3 equiprobable normalized pure states with constant real overlap c in [−1/(n−1),1], the optimal success is Fₙ(c)=(√(1+(n−1)c)+(n−1)√(1−c))²/n² and some POVM attains it. On [0,1], Fₙ is nonincreasing. Singular endpoint Gram matrices and arbitrary finite ambient dimensions are included.",
+    "target": "request-554",
     "title": "[Formalization] Optimal success for equiprobable equal-overlap pure states | DOI:10.5281/zenodo.24405810 | Lemma 3 (lem:symmetric)",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要在 Gram 系综上构造平方根测量，证明匹配的半正定对偶证书，再传回任意同 Gram 系综，并利用连续性保留单调性的端点。",
+        "credit": "论文中的证明由 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）给出，并明确保留 Eldar–Forney 的平方根测量理论、Zhan–Gupta–Hillery 的等重叠公式以及 Skotiniotis 等人的传感器工作署名。形式化不宣称新数学发现。",
+        "motivation": "该精确测量值用于计算三传感器平坦反例，并在对称化以后把全局优化化为标量问题。负重叠和奇异端点是完整 Gram 结论的一部分。",
+        "statement": "对 n≥3 个等先验归一化纯态，若实数公共重叠 c 属于 [−1/(n−1),1]，最优成功率就是 Fₙ(c)=(√(1+(n−1)c)+(n−1)√(1−c))²/n²，并且存在达到此值的 POVM。Fₙ 在 [0,1] 上单调不增，包含奇异端点和任意有限环境维数。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -5689,29 +5587,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "*Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\nPaul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "Book pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; checked the manuscript-linked revision `de81f09d1b5868b1ef5f62c9c8cab94962481c39` and byte-identical Lean sources and Golden/Frozen/state records at the book pin. Inspected relevant Recurrence/Invariants and Recurrence/Parity names. HannaPrimeIndexLogDivisibility.result states rational existence and integer multiple witnesses for the prime schedule and c=1; its private generating_uniqueQ identifies any such F with a constructed integer cast. Reuse this work in the prime case; do not reprove the already exposed divisibility theorem. The arbitrary c, coprime composite schedule, and combined public statement are not covered by that declaration.\n\nScanned the canonical request repository's 561 open/closed entries by source, sequence identifiers and mathematical scope. The older Hanna Laurent and XOR requests concern other constructions. This is a formalization task for a proved result, not an open mathematical conjecture.\n\n### Source registered through Mathesis\n\n- Paper: *Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\n- Exact source: https://doi.org/10.5281/zenodo.24406600, Theorem 2, Section 3.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2\n- Paper repository: https://github.com/mathesis-papers/hanna-a381355\n- Attribution: Paul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
-    "motivation": "Distinguish the exact written proof from related frozen Lean results in both editions.\nDistinguish the exact written proof from related frozen Lean results in both editions.",
+    "basis": "existing_admitted_target",
+    "contribution": "Extend the existing prime-schedule construction to arbitrary integer slopes and all coprime schedules; prove coefficient stability, rational uniqueness and the integral logarithmic derivative uniformly. Reuse #563 and the known prime case when possible.",
+    "credit": "Theorem 2 is a written result of Haobo Ma and Wenlin Zhang; Paul D. Hanna posed the original OEIS questions. Existing Mathlib and trureturing contributors retain credit; this request does not claim a new mathematical discovery.",
+    "gaps": [],
+    "known_evidence": "The complete immutable source is preserved and its requested clauses map to the Lean fragments below. For every integer c the constant schedule m_n=1 is admissible and the solution is 1+cx. Prime schedules and their squares supply genuinely nonlinear examples; e.g. m_2=25 is permitted. Dropping coprimality allows c=1,m_2=2 to force −1/2.",
+    "motivation": "This identifies precisely why Hanna’s recursive division stays integral and exposes the general lifting mechanism beyond prime exponents. Rational uniqueness is part of the theorem, rather than an assumption about a preselected integer solution.",
     "references": [
       "https://doi.org/10.5281/zenodo.24406600",
       "https://github.com/mathesis-papers/hanna-a381355",
@@ -5721,11 +5602,18 @@
     "request": 565,
     "request_kind": "formalization",
     "source_digest": "e3715b1c598eabd621bec353fead3f9fe32ea9140257c28b8e9f09305ecec835",
-    "state": "preparing",
-    "statement": "For every integer c and schedule of positive integers m_n, n >= 2, with gcd(m_n,n!) = 1, there exists exactly one F in Q[[x]] with constant coefficient 1, linear coefficient c, and [x^n]F^(m_n)=0 for every n >= 2. F is the coefficientwise image of an integer series; the coefficients of F'/F are integers and m_n divides [x^(n-1)]F'/F for every n >= 2.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For every integer c and positive schedule m_n for n≥2 with gcd(m_n,n!)=1, exactly one rational formal series has constant term 1, coefficient of x equal to c, and coefficient of x^n in F^(m_n) zero for every n≥2. It lifts from Z[[x]], all coefficients of F′/F are integers, and m_n divides its coefficient of x^(n−1).",
+    "target": "request-565",
     "title": "[Formalization] Coprime exponent schedules and logarithmic divisibility | DOI:10.5281/zenodo.24406600 | Theorem 2, Section 3",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "贡献者需要统一证明任意整数初始斜率、互素指数序列下的系数稳定性、有理唯一性及对数导数整除性；可复用 #563 的低次系数同余及已有素数情形。",
+        "credit": "这是 Haobo Ma 与 Wenlin Zhang 的书面定理 2；原始 OEIS 问题由 Paul D. Hanna 提出。保留 Mathlib 与 trureturing 既有贡献者署名，不将形式化工作表述为新的数学发现。",
+        "motivation": "该结果准确说明 Hanna 递推中的除法为何始终整除，并将有效机制从素数指数推广到任意与阶乘互素的指数。定理还给出有理系数范围内的唯一性，而不是预先假设某个整系数解。",
+        "statement": "任取整数 c 及对 n≥2 满足 m_n>0、gcd(m_n,n!)=1 的指数序列，恰有一个有理系数形式幂级数 F 满足常数项为 1、一次项为 c，且 F 的 m_n 次幂的 n 次项为零。该级数来自整系数级数，F′/F 的所有系数为整数，并且其 n−1 次项被 m_n 整除。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -5763,6 +5651,83 @@
     "statement": "Let U(t) ∈ ℤ≥0[[t]] with U(0)=1 and B(n,k)=[t^k]U(t)^n. Prove that exp(∑_{n≥1,k≥0} B(n,k)^(rn+sk+δ) x^(n+k)/n) has integer coefficients for all integer parameters in these three ranges: δ≥1 with r,s≥0; δ=0 with r≥1,s≥0; δ=−1 with r,s≥1. The only zero exponent occurs when δ=−1, n=1, k=0, r=1, where B(n,0)=1. There is no support restriction in k.",
     "target": null,
     "title": "[Formalization] Integrality for the linear-exponent family | DOI:10.5281/zenodo.24407818 | Corollary 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "*Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\nPaul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      }
+    ],
+    "known_evidence": "Book pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`; checked the manuscript-linked revision `de81f09d1b5868b1ef5f62c9c8cab94962481c39` and byte-identical Lean sources and Golden/Frozen/state records at the book pin. Inspected relevant Recurrence/Invariants and Recurrence/Parity names. The private low_prime_coeff supplies divisibility for each prime and j below it; reuse it or its public generalization. HannaPrimeIndexLogDivisibility.result does not expose the quotient family together with the exponential reconstruction. Do not duplicate the prime logarithmic divisibility result.\n\nScanned the canonical request repository's 561 open/closed entries by source, sequence identifiers and mathematical scope. The older Hanna Laurent and XOR requests concern other constructions. This is a formalization task for a proved result, not an open mathematical conjecture.\n\n### Source registered through Mathesis\n\n- Paper: *Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings*, by Haobo Ma and Wenlin Zhang, version 2.\n- Exact source: https://doi.org/10.5281/zenodo.24406600, Corollary 4, Section 3.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2\n- Paper repository: https://github.com/mathesis-papers/hanna-a381355\n- Attribution: Paul D. Hanna authored the OEIS sequence questions; credit for the written proofs belongs to the paper authors and existing Lean proofs to their contributors.",
+    "motivation": "Distinguish the exact written proof from related frozen Lean results in both editions.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24406600",
+      "https://github.com/mathesis-papers/hanna-a381355",
+      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a381355?version=2",
+      "https://papers.trureturing.org/hanna-a381355/en/README.html"
+    ],
+    "request": 567,
+    "request_kind": "formalization",
+    "source_digest": "23e7646c940cdc81be1a6e2cddab31e4662204e4404b04cc83374b727ed87893",
+    "state": "preparing",
+    "statement": "Let F be the normalized integral Hanna source (f_0=f_1=1, [x^n]F^(p_n)=0 for n>=2) and a_n=[x^(n-1)]F'/F for n>=1. For every n>=2 and 1<=j<p_n, [x^j]F^(p_n)/p_n is integral, including b_n at j=n-1. In Q[[x]], F=exp(sum_(n>=1) (a_n/n)x^n).",
+    "target": null,
+    "title": "[Formalization] Companion quotients and exponential reconstruction | DOI:10.5281/zenodo.24406600 | Corollary 4, Section 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Haobo Ma and Wenlin Zhang, *Proof of Hanna's conjecture in OEIS A181080, COMMENTS, first line: integrality and binomial-power companions*, version 2, Corollary 7: https://doi.org/10.5281/zenodo.24407818\n- Original question and companion entries: P. D. Hanna, https://oeis.org/A181080 and the entries in Table 1.\n- Dold congruences and the Euler-product criterion: Byszewski, Graff and Ward (DOI:10.1112/blms.12531); related Witt transform: Moree (DOI:10.1016/j.disc.2005.03.004).",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      }
+    ],
+    "known_evidence": "trureturing pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`, `D5/S1/Recurrence/Algebraic`, including the Hanna A181080, A181070 and A181074 modules and Dold exponential criterion. Reuse HannaA181080Integrality.result, HannaA181070Integrality.result and HannaA181074Integrality.result for the three already verified integrality statements. The remaining work is five exponentials and the explicit identification, integrality and Dold consequences of all eight logarithmic entries.",
+    "motivation": "Turns the family table into precise formal statements without requesting duplicate proofs of the already covered exponential cases.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24407818",
+      "https://oeis.org/A181080",
+      "https://papers.trureturing.org/10.5281-zenodo.24407817/hanna-a181080-integrality/en/03-companions.html#companions"
+    ],
+    "request": 568,
+    "request_kind": "formalization",
+    "source_digest": "4d5e979dfdaffa274c2e22c1f0e28d1f889ed2e0f8a0f66ba5d30399025a709a",
+    "state": "preparing",
+    "statement": "In each pair below let A(x)=exp(∑ B(n,k)^e x^(n+k)/n), n≥1, and c_m=m[x^m]log A for m≥1. With B=choose(n,k), 0≤k≤n, the pairs (A,c; e) are (A181080,A181081; n−k+1), (A181070,A181071; k+1), (A166894,A166895; n), (A181082,A181083; n+k), (A181084,A181085; n+k+1). With B=choose(n+k−1,k), k≥0, they are (A181074,A181075; k+1), (A181076,A181077; n), (A181078,A181079; n+k−1). Prove the seven companion exponentials integral and prove that in all eight rows c_m is an integer, equals ∑_k m/(m−k) B(m−k,k)^e(m−k,k) (k through floor(m/2) in bounded rows and m−1 in the unbounded rows), and obeys c_(pm) ≡ c_m modulo p^(v_p(m)+1) for every prime p and m≥1. A181079 is paired with A181078, not A181076. The A166895 asymptotic is outside scope.",
+    "target": null,
+    "title": "[Formalization] Hanna companion exponentials and their Dold sequences | DOI:10.5281/zenodo.24407818 | Corollary 7",
     "translations": {}
   }
 ]

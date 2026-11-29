@@ -2810,29 +2810,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Haobo Ma and Wenlin Zhang, *Refuting the trace-distance case of axiom (T4) of Denis, Lacaille, Martin and Serrano-Ensástiga*, version 4, https://doi.org/10.5281/zenodo.23884885, Lemma 1.\n- Verified public source archive: https://zenodo.org/api/records/23884885/files/source-v4.zip/content (note.tex); PDF: https://zenodo.org/api/records/23884885/files/note-v4.pdf/content.\n- The original question is J. Denis, T. Lacaille, J. Martin and E. Serrano-Ensástiga, arXiv:2605.29436v1, Sections II.B and III.A.2–3. The witness is reconstructed from the pre-existing upstream Lean proof; this registration does not attribute that witness anew.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "Inspected full commit `8a24ea4e79de962725aab9d9b49cc605fcc211d8`, actual source https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Measurement/AnticoherenceTraceDistanceRefutation.lean, its frozen state and the related AnticoherenceSpinCovariance module. Searched the commit's D5 source for anticoherence, quadrupole, normalization and related conclusion forms. The public `result : ¬ claim` covers the universal refutation, while private declarations already establish the fixed witness properties listed above. The selected local lock is not a full inventory. All 249 currently returned open/closed shared issues were inspected for matching mathematical scope; DOI, anticoherence, quadrupole and trace-distance searches found no existing match.\n\n### Source registered through Mathesis\n\n- Paper: the title above, by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.23884885, Lemma 1.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/denis-lacaille-martin-serrano-ensastiga-2026-anticoherence-trace-distance?version=4\n- Paper repository: https://github.com/mathesis-papers/10.5281-zenodo.23884884 (local authored preview; reading chapters are unpublished).\n- Use: precise statement and proof in both reading editions and the seminar deck.\n\n\nDOI:10.5281/zenodo.23884885 | Lemma 1\n\n- Book and chapter: public manuscript source archive linked above, note.tex, Lemma 1; consuming environment `quadrupole-normalization` in the authored statements chapter.\n- Use: General spin quadrupole normalization identity.\n- Exact statement to formalize: the mathematical scope above, retaining already checked prerequisites.\n- Lean search: full pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`, actual source and frozen declarations as described above.\n\nContributors should coordinate here and submit a focused contributor-fork PR directly to upstream trureturing dev under its existing admission and review rules. This request records mathematical scope, not a verification receipt or platform credit.",
-    "motivation": "precise statement and proof in both reading editions and the seminar deck.\nGeneral spin quadrupole normalization identity.",
+    "basis": "existing_admitted_target",
+    "contribution": "Derive the double-commutator identity, reduce ΣₐJₐJᵦJₐ to (C−1)Jᵦ, expand the symmetric products and subtract the scalar trace part. Keep the zero cases without a hidden positivity or invertibility assumption.",
+    "credit": "The written Cartesian proof is Lemma 1 of the version-4 note by Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI). The spin-four counterexample was reconstructed from pre-existing upstream Lean work; this algebraic target does not reassign its authorship or claim a new counterexample.",
+    "gaps": [],
+    "known_evidence": "The full raw TeX is byte-identical to anticoherence-note/note.tex in the downloaded exact DOI version-4 source archive. Explicit zero clauses are algebraic specializations of the same source formula and resolve the canonical request boundary; they are not separate unsupported assertions.\n\nOriginal author dependency reading: The complete source proves the double commutator Σₐ[Jₐ,[Jₐ,Jᵦ]]=2Jᵦ directly from the spin relations. Expanding yields ΣₐJₐJᵦJₐ=(C−1)Jᵦ; four symmetric-product sums give (C²−C/2)I and removing C²I/3 gives the target. Only finite noncommutative algebra and scalar arithmetic are needed.",
+    "motivation": "This identity gives an exact trace-preserving normalization for quadrupole Kraus channels in every spin representation. It separates general algebra from the particular spin-four counterexample.",
     "references": [
       "https://doi.org/10.5281/zenodo.23884885",
       "https://github.com/mathesis-papers/10.5281-zenodo.23884884",
@@ -2844,11 +2827,18 @@
     "request": 251,
     "request_kind": "formalization",
     "source_digest": "74ba57ad89c36db1f7d0f832b5d5d5f24dd36237b289eda2cda28ce2e0131372",
-    "state": "preparing",
-    "statement": "For a finite-dimensional Hermitian spin representation J_x,J_y,J_z with [J_a,J_b]=i sum_c epsilon_abc J_c and sum_a J_a^2=C I (C=j(j+1)), define S_ab=(J_a J_b+J_b J_a)/2 and Q_ab=S_ab-(C/3) delta_ab I. Prove sum_ab Q_ab^2=C(4C-3) I/6. Include spin zero and spin one-half; the expression is zero there, so do not divide by it without a positivity hypothesis. The source argument uses sum_a[J_a,[J_a,J_b]]=2J_b, hence sum_a J_a J_b J_a=(C-1)J_b. Existing fixed-spin Cartesian/covariance and Kraus completeness lemmas do not state the general-C identity. This algebraic identity is independent of the exact-decrement task and does not require the existence of a counterexample.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For any finite-dimensional Hermitian spin representation with cyclic su(2) commutators and Casimir C=j(j+1), the symmetric traceless quadrupoles Qₐᵦ=(JₐJᵦ+JᵦJₐ)/2−(C/3)δₐᵦI satisfy ΣₐᵦQₐᵦ²=C(4C−3)I/6. At spin zero and one-half the sum is zero, so no normalization divides by that scalar.",
+    "target": "request-251",
     "title": "[Formalization] General spin quadrupole normalization identity | DOI:10.5281/zenodo.23884885 | Lemma 1",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要推出双重对易子恒等式，把 ΣₐJₐJᵦJₐ 化为 (C−1)Jᵦ，展开对称乘积，再减去标量迹部分。必须保留零值边界而不添加隐藏的正性或可逆性假设。",
+        "credit": "笛卡尔坐标证明见 Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）第四版论文的引理 1。自旋四反例来自已有上游 Lean 工作的重构；本任务不重新分配该见证的署名，也不宣称新的反例。",
+        "motivation": "该恒等式为任意自旋表示中的四极矩 Kraus 信道给出精确的保迹归一化，并把通用代数与具体自旋四反例分开。",
+        "statement": "对满足循环 su(2) 对易关系、Casimir 为 C=j(j+1) 的任意有限维 Hermitian 自旋表示，定义对称无迹四极矩 Qₐᵦ=(JₐJᵦ+JᵦJₐ)/2−(C/3)δₐᵦI，则 ΣₐᵦQₐᵦ²=C(4C−3)I/6。自旋零和二分之一时该和为零，不允许暗中除以此归一化标量。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -3815,29 +3805,12 @@
     "translations": {}
   },
   {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: Extending Sun–Luo–Ye bounds to refute Abbott et al.'s pointer-product conjecture, by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24212412, Theorem 1.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/abbott-2019-sequential-weak-pointer-bound?version=2\n- Paper repository: https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound\n- Use: The sharp lower endpoint drives the comparison with the ordered value and supplies the one-step estimate for the Gaussian corollary.\n\nAbbott, Silva, Wechs, Brunner and Branciard posed the original question in §4 after (26), https://doi.org/10.22331/q-2019-10-14-194. The spectral recursion and asymptotic rate are due to Sun, Luo and Ye, https://doi.org/10.1287/moor.2019.0990 (arXiv:1503.06387v3, equations (78), (80), (118)), with the Jordan-product estimate attributed to Strang, https://doi.org/10.2307/2312733.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "At pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`, searched the complete frozen-state path index for sequential weak pointers, Abbott, Strang, Sun–Luo–Ye, nested anticommutators, Jordan products and bounds, positive contractions, commuting projections and Gaussian measurements. Inspected [the frozen refutation source](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Measurement/Weak/SequentialWeakPointerRefutation.lean) and related algebra statements. The nearest frozen result refutes the universal -1/8 inequality at length three by a pure-state example. The sharp recurrence, all-state bounds, attainment and asymptotic are absent from that declaration.",
-    "motivation": "The sharp lower endpoint drives the comparison with the ordered value and supplies the one-step estimate for the Gaussian corollary.\nThe sharp lower endpoint drives the comparison with the ordered value and supplies the one-step estimate for the Gaussian corollary.",
+    "basis": "existing_admitted_target",
+    "contribution": "Prove the one-step spectral quadratic bound, iterate it for mixed states, build the real codimension-one extremizer at every length, and justify both the increasing-limit and reciprocal-increment asymptotic passages.",
+    "credit": "Abbott, Silva, Wechs, Brunner and Branciard posed the pointer-product conjecture. The spectral recursion, invariant interval and asymptotic rate are credited in the note to Sun–Luo–Ye, with the Jordan-product estimate attributed to Strang. Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI) give this complete pointer adaptation, finite-length construction and corollaries. Existing fixed-witness Lean credit is preserved.",
+    "gaps": [],
+    "known_evidence": "Read the complete pinned manuscript, including the explicit construction, scalar proof, limiting argument and three corollaries; the source fully reproduces the necessary spectral proof rather than relying on a named prior theorem. Canonical source length n is Target index r+1, so the stored c(0) is source c₁ and all listed values/limits are shifted consistently. The trace imaginary-part equality prevents silently replacing a complex claim by a real-part inequality.\n\nOriginal author dependency reading: Complete source proof: bounded Hermitian X=aI+bH, Cauchy–Schwarz, minimization at y=(1+c)/(2(1−c)), spectral order iteration and density expectation, explicit reducing two-dimensional attainment construction, scalar identities F(c)−c and 1/3−F(c), monotone bounded convergence, reciprocal increments and Cesàro averaging. The last step gives n(1/3−cₙ)→16/27, equivalent to the stated asymptotic since the comparison is positive.",
+    "motivation": "This replaces the refuted all-length −1/8 conjecture with its exact finite-length answer, and explains why symmetrized pointer products remain separated from ordered weak values approaching −1.",
     "references": [
       "https://doi.org/10.1287/moor.2019.0990",
       "https://doi.org/10.22331/q-2019-10-14-194",
@@ -3851,10 +3824,50 @@
     "request": 274,
     "request_kind": "formalization",
     "source_digest": "9ac25bc6f10b2e3f919a56fc061b74f84ff0d914228a1ac972bad31ed7537929",
-    "state": "preparing",
-    "statement": "Work on $\\mathbb C^d$ with $d\\ge1$ and $\\rho\\succeq0$, $\\operatorname{Tr}\\rho=1$. For $n\\ge1$ set $X_n=A_n$, $X_j=(A_jX_{j+1}+X_{j+1}A_j)/2$, and $\\mu_n=\\operatorname{Tr}(\\rho X_1)$. Put $c_1=0$ and $c_{r+1}=(1+c_r)^2/[8(1-c_r)]$. For every length, dimension, density matrix and family of orthogonal projections $A_j=P_j=P_j^*=P_j^2$, $-c_n\\le\\mu_n\\le1$. Both endpoints are attained in unrestricted finite dimension. The lower endpoint is attained in dimension $n$ by real codimension-one projections and a pure state, with $P_1=0$ at $n=1$. The upper endpoint is attained with identity projections. The constants satisfy $0\\le c_n<1/3$, $c_n\\uparrow 1/3$, $c_2=1/8$, $c_3=81/448$, $c_4=279841/1315328$, and $1/3-c_n\\sim16/(27n)$. Thus $-1/3$ is the infimum over lengths and dimensions and is unattained at every finite length.",
-    "target": null,
+    "state": "fixed_target",
+    "statement": "For every positive length n, every finite positive dimension and every density state, the right-nested Jordan expectation of n orthogonal projections lies in [−cₙ,1]. Both endpoints are attained; the minimum is attained in dimension n by real codimension-one projections and a pure state. The constants increase strictly to 1/3, have the three listed rational values and gap asymptotic 16/(27n). The uniform infimum is −1/3 and is never attained at finite length.",
+    "target": "request-274",
     "title": "[Formalization] Sharp finite-length bounds | DOI:10.5281/zenodo.24212412 | Theorem 1",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "需要证明单步谱二次式界并推广到混态，构造每个长度的实余维一达到例，再完整证明单调极限及倒数增量的渐近推导。",
+        "credit": "指针乘积猜想由 Abbott、Silva、Wechs、Brunner 与 Branciard 提出。论文把谱递推、不变区间和渐近速率归于 Sun–Luo–Ye，并把 Jordan 乘积估计归于 Strang。Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）给出完整的指针问题改写、各有限长度的达到构造及推论；已有固定反例 Lean 代码的署名保留。",
+        "motivation": "该结果把已被反驳的全长度 −1/8 猜想替换为每个有限长度的准确答案，并说明对称化指针乘积为何与能够逼近 −1 的有序弱值相隔。",
+        "statement": "对每个正长度 n、有限正维数及密度矩阵，n 个正交投影的右嵌套 Jordan 期望落在 [−cₙ,1]。上下端点都可达到，且下端点由 n 维实余维一投影及纯态达到。常数严格增加至 1/3，具有所列三个有理数值，且差为 16/(27n) 的渐近等价；全局下确界 −1/3 在有限长度从不达到。"
+      }
+    }
+  },
+  {
+    "basis": "existing_admitted_target",
+    "contribution": "Give the finite spectral-threshold convex decomposition, including the zero projection, and use multilinearity in every observable. Reuse projection endpoint witnesses to prove sharpness instead of merely obtaining a bound.",
+    "credit": "Abbott, Silva, Wechs, Brunner and Branciard posed the pointer-product conjecture. The spectral recursion, invariant interval and asymptotic rate are credited in the note to Sun–Luo–Ye, with the Jordan-product estimate attributed to Strang. Haobo Ma (Chrono AI) and Wenlin Zhang (NUS and Chrono AI) give this complete pointer adaptation, finite-length construction and corollaries. Existing fixed-witness Lean credit is preserved.",
+    "gaps": [],
+    "known_evidence": "Read the complete pinned manuscript, including the explicit construction, scalar proof, limiting argument and three corollaries; the source fully reproduces the necessary spectral proof rather than relying on a named prior theorem. Canonical source length n is Target index r+1, so the stored c(0) is source c₁ and all listed values/limits are shifted consistently. The trace imaginary-part equality prevents silently replacing a complex claim by a real-part inequality.\n\nOriginal author dependency reading: Full #274 projection interval and attaining witnesses; finite Hermitian spectral theorem; threshold projections for ordered distinct positive eigenvalues; adding zero-projection weight 1−λmax; multilinearity of the nested Jordan expression and linearity in the density state. No Gaussian measurement identity or additional limiting argument is needed.",
+    "motivation": "Intermediate eigenvalues between zero and one do not enlarge the exact interval. This makes the projection result usable for general measurement effects rather than just ideal yes/no projections.",
+    "references": [
+      "https://doi.org/10.1287/moor.2019.0990",
+      "https://doi.org/10.22331/q-2019-10-14-194",
+      "https://doi.org/10.2307/2312733",
+      "https://doi.org/10.5281/zenodo.24212412",
+      "https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound",
+      "https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound/blob/main/books/abbott-2019-sequential-weak-pointer-bound/en/extensions.md#positive-contractions",
+      "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Measurement/Weak/SequentialWeakPointerRefutation.lean",
+      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/abbott-2019-sequential-weak-pointer-bound?version=2"
+    ],
+    "request": 275,
+    "request_kind": "formalization",
+    "source_digest": "3a3b77c282fe065958566f74e31ce2ccaa8647954be85f3dac5a11541f00b471",
+    "state": "fixed_target",
+    "statement": "For every positive finite length and every finite-dimensional density state, replace the projections in the same right-nested Jordan expectation by arbitrary Hermitian positive contractions 0≤Aⱼ≤I. The exact interval remains [−cₙ,1], and both endpoints are attained over such families, states and finite dimensions at every length.",
+    "target": "request-275",
+    "title": "[Formalization] Positive contractions | DOI:10.5281/zenodo.24212412 | Corollary 2",
+    "translations": {
+      "zh": {
+        "contribution": "需要给出有限的谱阈值凸分解并包含零投影，再利用对每个可观测量的多线性。应复用投影端点见证证明尖锐性，而不只给出一个有效界。",
+        "credit": "指针乘积猜想由 Abbott、Silva、Wechs、Brunner 与 Branciard 提出。论文把谱递推、不变区间和渐近速率归于 Sun–Luo–Ye，并把 Jordan 乘积估计归于 Strang。Haobo Ma（Chrono AI）与 Wenlin Zhang（NUS 与 Chrono AI）给出完整的指针问题改写、各有限长度的达到构造及推论；已有固定反例 Lean 代码的署名保留。",
+        "motivation": "介于零和一之间的中间特征值不会扩大准确区间，从而可将投影结论用于一般测量效应，而不只用于理想的是非投影。",
+        "statement": "对每个正有限长度与有限维密度矩阵，在同一个右嵌套 Jordan 期望中用任意 Hermitian 正收缩 0≤Aⱼ≤I 代替投影，准确区间仍为 [−cₙ,1]，且对每个长度，在这些族、状态及有限维数中两个端点都可达到。"
+      }
+    }
   }
 ]

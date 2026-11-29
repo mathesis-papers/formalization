@@ -2,49 +2,6 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
-    "credit": "- Paper: Extending Sun–Luo–Ye bounds to refute Abbott et al.'s pointer-product conjecture, by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24212412, Corollary 2.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/abbott-2019-sequential-weak-pointer-bound?version=2\n- Paper repository: https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound\n- Use: The corollary shows that intermediate eigenvalues in [0,1] cannot widen the exact interval.\n\nAbbott, Silva, Wechs, Brunner and Branciard posed the original question in §4 after (26), https://doi.org/10.22331/q-2019-10-14-194. The spectral recursion and asymptotic rate are due to Sun, Luo and Ye, https://doi.org/10.1287/moor.2019.0990 (arXiv:1503.06387v3, equations (78), (80), (118)), with the Jordan-product estimate attributed to Strang, https://doi.org/10.2307/2312733.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
-      }
-    ],
-    "known_evidence": "At pin `8a24ea4e79de962725aab9d9b49cc605fcc211d8`, searched the complete frozen-state path index for sequential weak pointers, Abbott, Strang, Sun–Luo–Ye, nested anticommutators, Jordan products and bounds, positive contractions, commuting projections and Gaussian measurements. Inspected [the frozen refutation source](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Measurement/Weak/SequentialWeakPointerRefutation.lean) and related algebra statements. The refutation declaration uses only orthogonal projections and a pure state to disprove a universal lower bound. It has neither the positive-contraction transfer nor the two sharp endpoints.",
-    "motivation": "The corollary shows that intermediate eigenvalues in [0,1] cannot widen the exact interval.\nThe corollary shows that intermediate eigenvalues in [0,1] cannot widen the exact interval.",
-    "references": [
-      "https://doi.org/10.1287/moor.2019.0990",
-      "https://doi.org/10.22331/q-2019-10-14-194",
-      "https://doi.org/10.2307/2312733",
-      "https://doi.org/10.5281/zenodo.24212412",
-      "https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound",
-      "https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound/blob/main/books/abbott-2019-sequential-weak-pointer-bound/en/extensions.md#positive-contractions",
-      "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Measurement/Weak/SequentialWeakPointerRefutation.lean",
-      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/abbott-2019-sequential-weak-pointer-bound?version=2"
-    ],
-    "request": 275,
-    "request_kind": "formalization",
-    "source_digest": "3a3b77c282fe065958566f74e31ce2ccaa8647954be85f3dac5a11541f00b471",
-    "state": "preparing",
-    "statement": "Work on $\\mathbb C^d$ with $d\\ge1$ and $\\rho\\succeq0$, $\\operatorname{Tr}\\rho=1$. For $n\\ge1$ set $X_n=A_n$, $X_j=(A_jX_{j+1}+X_{j+1}A_j)/2$, and $\\mu_n=\\operatorname{Tr}(\\rho X_1)$. Put $c_1=0$ and $c_{r+1}=(1+c_r)^2/[8(1-c_r)]$. For every $n$, $d$, and density matrix as above, take arbitrary Hermitian positive contractions $0\\preceq A_j\\preceq I$. Then $-c_n\\le\\mu_n\\le1$, with both endpoints attained over all such families, states and finite dimensions at each length. The spectral-threshold decomposition into a convex combination of projections (including the zero operator) and multilinearity give the transfer from projections, which remain endpoint witnesses.",
-    "target": null,
-    "title": "[Formalization] Positive contractions | DOI:10.5281/zenodo.24212412 | Corollary 2",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
     "credit": "- Paper: Extending Sun–Luo–Ye bounds to refute Abbott et al.'s pointer-product conjecture, by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24212412, Corollary 3.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/abbott-2019-sequential-weak-pointer-bound?version=2\n- Paper repository: https://github.com/mathesis-papers/abbott-2019-sequential-weak-pointer-bound\n- Use: The corollary explains which bounds survive at finite coupling and which pointer parameters drop out.\n\nAbbott, Silva, Wechs, Brunner and Branciard posed the original question in §4 after (26), https://doi.org/10.22331/q-2019-10-14-194. The spectral recursion and asymptotic rate are due to Sun, Luo and Ye, https://doi.org/10.1287/moor.2019.0990 (arXiv:1503.06387v3, equations (78), (80), (118)), with the Jordan-product estimate attributed to Strang, https://doi.org/10.2307/2312733.",
     "gaps": [
       {
@@ -6087,6 +6044,88 @@
     "statement": "For canonical Hermitian Pauli representatives, all 63 three-qubit perps have 75 lines, but their negative-line counts depend on the pole: the IIZ perp has 12 and the YYY perp has 24, while both contextuality degrees are 12.",
     "target": null,
     "title": "[Formalization] For canonical Hermitian Pauli representatives, all 63 three-qubit perps have 75 lines, but their negative-line counts depend on the pole: … | DOI:10.22331/q-2025-01-20-1601 | Sections 2 and 4.4 give the Pauli geometry and conjecture context",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/physreva.107.052405\n- arXiv: https://arxiv.org/abs/2211.05563v1\n- Public source: https://arxiv.org/abs/2211.05563v1\n- Source location: Section 4.2, Eqs. (21)-(26), printed page 12\n- Note location: Lemma 1; deliverables/note.tex:124; PDF page 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Lemma 1; deliverables/note.tex:124; PDF page 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For integers n,d>=3, let G be the normalized n-party d-dimensional GHZ projector and P the computational projector onto words using at most two symbols. Every…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Generalizes the selected Lean module's three-qutrit overlap lemma to every party count and local dimension.",
+    "references": [
+      "https://arxiv.org/abs/2211.05563v1",
+      "https://doi.org/10.1103/physreva.107.052405"
+    ],
+    "request": 425,
+    "request_kind": "formalization",
+    "source_digest": "fcd0f5394bff690105d1641e5db971ab8c97510d850239c3f80d666f9d607b36",
+    "state": "preparing",
+    "statement": "For integers n,d>=3, let G be the normalized n-party d-dimensional GHZ projector and P the computational projector onto words using at most two symbols. Every biseparable unit vector phi satisfies d<phi,G phi> <= <phi,P phi>.",
+    "target": null,
+    "title": "[Formalization] For integers n,d>=3, let G be the normalized n-party d-dimensional GHZ projector and P the computational projector onto words using at most two symbols. Every… | DOI:10.1103/physreva.107.052405 | Section 4.2, Eqs. (21)-(26), printed page 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1103/physreva.107.052405\n- arXiv: https://arxiv.org/abs/2211.05563v1\n- Public source: https://arxiv.org/abs/2211.05563v1\n- Source location: Section 4.2, Eqs. (21)-(26), printed page 12\n- Note location: Section 2, Eq. (6); deliverables/note.tex:173; PDF page 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For Section 2, Eq. (6); deliverables/note.tex:173; PDF page 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every n,d>=3 and density operator sigma, with G,P as above, W=P/d-G, Q=I-P, s=(d-1)/(d(d-2)) and h=1/(d^2(d-2)), E_G(sigma)>=-s Tr(sigma W)+h Tr(sigma Q)-…”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the general two-observable affine certificate, rather than only its selected three-qutrit specialization.",
+    "references": [
+      "https://arxiv.org/abs/2211.05563v1",
+      "https://doi.org/10.1103/physreva.107.052405"
+    ],
+    "request": 426,
+    "request_kind": "formalization",
+    "source_digest": "5218f8ec3abc7fedb7613451b7716088de0f094e2145e43cd603d27402e58128",
+    "state": "preparing",
+    "statement": "For every n,d>=3 and density operator sigma, with G,P as above, W=P/d-G, Q=I-P, s=(d-1)/(d(d-2)) and h=1/(d^2(d-2)), E_G(sigma)>=-s Tr(sigma W)+h Tr(sigma Q)-h, where E_G is the biseparable geometric convex roof.",
+    "target": null,
+    "title": "[Formalization] For every n,d>=3 and density operator sigma, with G,P as above, W=P/d-G, Q=I-P, s=(d-1)/(d(d-2)) and h=1/(d^2(d-2)), E_G(sigma)>=-s Tr(sigma W)+h Tr(sigma Q)-… | DOI:10.1103/physreva.107.052405 | Section 4.2, Eqs. (21)-(26), printed page 12",
     "translations": {}
   }
 ]
