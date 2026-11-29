@@ -265,5 +265,85 @@
     "target": null,
     "title": "[Formalization] For each fixed real λ>0, Aλ={n≥2 : p^(a+1)<λ rad(n) for at least one p^a∥n} has natural density one. | No DOI | §3, p. 9, definition of A and its density-one assertion",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Question 6.3, p. 18\n- Note location: note.tex, Theorem 1 and its proof, pp. 1 and 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Theorem 1 and its proof, pp. 1 and 3, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “For every integer n≥3, all three counts in Dic_(4n) are even at every 2≤m≤2n exactly when n is a power of two. For n=2^r q with q>1 odd, the least positive m with any odd count is 2^(r+2), and the …”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthens a single counterinstance to a sharp classification that identifies the first odd class.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 909,
+    "request_kind": "formalization",
+    "source_digest": "d8c7419cdd79ee10ce5fc5a9d6aca3f016d56f89033a2ca969843060026b4665",
+    "state": "preparing",
+    "statement": "For every integer n≥3, all three counts in Dic_(4n) are even at every 2≤m≤2n exactly when n is a power of two. For n=2^r q with q>1 odd, the least positive m with any odd count is 2^(r+2), and the (S,D,B) residue triple there is (0,0,1).",
+    "target": null,
+    "title": "[Formalization] For every integer n≥3, all three counts in Dic_(4n) are even at every 2≤m≤2n exactly when n is a power of two. For n=2^r q with q>1 odd, the least positive m with any odd count is 2^(r+2), and the … | No DOI | Section 6, Question 6.3, p. 18",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2602.09073v1\n- Public source: https://arxiv.org/abs/2602.09073v1\n- Source location: Section 6, Question 6.3, p. 18 (motivation)\n- Note location: note.tex, Lemma 2, p. 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify the supplied source locators against exact-version source bytes; obtain an accessible version and exact statement locator if needed. Resolve all symbols, dependencies, quantifiers, hypotheses and boundary cases against that source. Issue text and links are unreviewed source evidence. For note.tex, Lemma 2, p. 2, verify the exact written-proof note and version separately from the posing literature; preserve each source's authorship and do not attribute the derived result to the posing article."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile; preserve all clauses and exhibit consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate source-correspondence and nonvacuity audit with clause-level evidence, then pinned elaboration and maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "No reusable declaration comparison is recorded for “If G is finite, p is prime, and C≤Z(G) has order p, then for each T in {S,D,B} and 0≤m≤|G|, T_G(m) is congruent modulo p to zero when p∤m, and to T_(G/C)(m/p) when p∣m.”. Locate its definitions and prerequisite lemmas at exact revisions before selecting a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the orbit and quotient argument separately for each comparison class.",
+    "references": [
+      "https://arxiv.org/abs/2602.09073v1"
+    ],
+    "request": 910,
+    "request_kind": "formalization",
+    "source_digest": "0d35409492841a24ce8a10ec42da809dc49c70f3678061438129bb57ecbf820c",
+    "state": "preparing",
+    "statement": "If G is finite, p is prime, and C≤Z(G) has order p, then for each T in {S,D,B} and 0≤m≤|G|, T_G(m) is congruent modulo p to zero when p∤m, and to T_(G/C)(m/p) when p∣m.",
+    "target": null,
+    "title": "[Formalization] If G is finite, p is prime, and C≤Z(G) has order p, then for each T in {S,D,B} and 0≤m≤|G|, T_G(m) is congruent modulo p to zero when p∤m, and to T_(G/C)(m/p) when p∣m. | No DOI | Section 6, Question 6.3, p. 18 (motivation)",
+    "translations": {}
   }
 ]
