@@ -31759,36 +31759,83 @@
       "claim": "s1",
       "classification": "no_target_yet",
       "contributor": null,
-      "identity": "collected:hardin-barker-a209723-edge-differences:2:s1",
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s1",
       "kind": "paper",
       "label": "Theorem",
       "lean_source": {
-        "revision": "cdafeab0d44da2b6840cfc802535d2f94a146fad",
-        "url": "https://github.com/the-omega-institute/trureturing/blob/cdafeab0d44da2b6840cfc802535d2f94a146fad/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209723EdgeDifferences.lean"
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
       },
       "lineage": "collected:hardin-barker-a209723-edge-differences:s1",
       "macros": {},
       "next_step": "Formalization work is coordinated through the shared requests.",
       "proof_basis": null,
-      "proof_state": "needs_attention",
+      "proof_state": "preparing",
       "reason": "Formalization work is coordinated through the shared requests.",
       "receipt": null,
       "record": "hardin-barker-a209723-edge-differences",
       "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
       "results": [],
       "scope": "in_scope",
-      "statement": "For all $n,k\\geq1$,\n\\begin{equation}\n T(n,k)=b(n)+b(k)-2.\n\\end{equation}\nConsequently,\n\\begin{equation}\n a(2m+1)=2^{m+1}+4,\\qquad a(2m+2)=3\\cdot2^m+4\\quad(m\\geq0),\n\\end{equation}\nand $\\sum_{n\\geq1}a(n)x^n=x(6+x-11x^2)/((1-x)(1-2x^2))$.",
-      "status": "needs_attention",
+      "statement": "For all $n,k\\geq1$,\n\\begin{equation}\n T(n,k)=b(n)+b(k)-2.\n\\end{equation}\nConsequently,\n\\begin{equation}\n a(2m+1)=2^{m+1}+1,\\qquad a(2m+2)=3\\cdot2^m+1\\quad(m\\geq0),\n\\end{equation}\nand $\\sum_{n\\geq1}a(n)x^n=x(3+x-5x^2)/((1-x)(1-2x^2))$.",
+      "status": "preparing",
       "target_digest": null,
       "target_path": null,
-      "title": "OEIS A209723: Barker's conjectures on distinct clockwise edge differences",
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
       "toolchain": null,
       "trureturing_write_back": {
         "request_url": null,
         "revision": null,
         "state": null
       },
-      "version": 2,
+      "version": 6,
+      "work": "hardin-barker-a209723-edge-differences"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s10",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s10",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+      },
+      "lineage": "collected:hardin-barker-a209723-edge-differences:s10",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hardin-barker-a209723-edge-differences",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For $r\\geq1$, $\\mathrm{A153972}(r)=h(2r-1)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 6,
       "work": "hardin-barker-a209723-edge-differences"
     },
     {
@@ -31806,18 +31853,18 @@
       "claim": "s2",
       "classification": "no_target_yet",
       "contributor": null,
-      "identity": "collected:hardin-barker-a209723-edge-differences:2:s2",
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s2",
       "kind": "paper",
       "label": "Lemma",
       "lean_source": {
-        "revision": "cdafeab0d44da2b6840cfc802535d2f94a146fad",
-        "url": "https://github.com/the-omega-institute/trureturing/blob/cdafeab0d44da2b6840cfc802535d2f94a146fad/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209723EdgeDifferences.lean"
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
       },
       "lineage": "collected:hardin-barker-a209723-edge-differences:s2",
       "macros": {},
       "next_step": "Formalization work is coordinated through the shared requests.",
       "proof_basis": null,
-      "proof_state": "needs_attention",
+      "proof_state": "preparing",
       "reason": "Formalization work is coordinated through the shared requests.",
       "receipt": null,
       "record": "hardin-barker-a209723-edge-differences",
@@ -31825,17 +31872,17 @@
       "results": [],
       "scope": "in_scope",
       "statement": "For every $k\\geq1$, the nonisolated part of $H_k$ consists of two copies\nof $K_{1,2}$ and $2b(k)-4$ copies of $K_2$.",
-      "status": "needs_attention",
+      "status": "preparing",
       "target_digest": null,
       "target_path": null,
-      "title": "OEIS A209723: Barker's conjectures on distinct clockwise edge differences",
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
       "toolchain": null,
       "trureturing_write_back": {
         "request_url": null,
         "revision": null,
         "state": null
       },
-      "version": 2,
+      "version": 6,
       "work": "hardin-barker-a209723-edge-differences"
     },
     {
@@ -31853,18 +31900,18 @@
       "claim": "s3",
       "classification": "no_target_yet",
       "contributor": null,
-      "identity": "collected:hardin-barker-a209723-edge-differences:2:s3",
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s3",
       "kind": "paper",
       "label": "Corollary",
       "lean_source": {
-        "revision": "cdafeab0d44da2b6840cfc802535d2f94a146fad",
-        "url": "https://github.com/the-omega-institute/trureturing/blob/cdafeab0d44da2b6840cfc802535d2f94a146fad/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209723EdgeDifferences.lean"
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
       },
       "lineage": "collected:hardin-barker-a209723-edge-differences:s3",
       "macros": {},
       "next_step": "Formalization work is coordinated through the shared requests.",
       "proof_basis": null,
-      "proof_state": "needs_attention",
+      "proof_state": "preparing",
       "reason": "Formalization work is coordinated through the shared requests.",
       "receipt": null,
       "record": "hardin-barker-a209723-edge-differences",
@@ -31872,17 +31919,17 @@
       "results": [],
       "scope": "in_scope",
       "statement": "For $a(n)=T(n,2)$, the sequence A209721,\n\\[\n a(n)=\\mathrm{A029744}(n+1)+1\\quad(n\\geq1),\\qquad\n a(n)=2a(n-2)-1\\quad(n\\geq3).\n\\]\nFor $n\\geq3$, $a(n)$ also counts integer triangles having two specified\nside lengths $a(n-1)$ and $a(n-2)$.",
-      "status": "needs_attention",
+      "status": "preparing",
       "target_digest": null,
       "target_path": null,
-      "title": "OEIS A209723: Barker's conjectures on distinct clockwise edge differences",
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
       "toolchain": null,
       "trureturing_write_back": {
         "request_url": null,
         "revision": null,
         "state": null
       },
-      "version": 2,
+      "version": 6,
       "work": "hardin-barker-a209723-edge-differences"
     },
     {
@@ -31900,18 +31947,18 @@
       "claim": "s4",
       "classification": "no_target_yet",
       "contributor": null,
-      "identity": "collected:hardin-barker-a209723-edge-differences:2:s4",
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s4",
       "kind": "paper",
       "label": "Corollary",
       "lean_source": {
-        "revision": "cdafeab0d44da2b6840cfc802535d2f94a146fad",
-        "url": "https://github.com/the-omega-institute/trureturing/blob/cdafeab0d44da2b6840cfc802535d2f94a146fad/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209723EdgeDifferences.lean"
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
       },
       "lineage": "collected:hardin-barker-a209723-edge-differences:s4",
       "macros": {},
       "next_step": "Formalization work is coordinated through the shared requests.",
       "proof_basis": null,
-      "proof_state": "needs_attention",
+      "proof_state": "preparing",
       "reason": "Formalization work is coordinated through the shared requests.",
       "receipt": null,
       "record": "hardin-barker-a209723-edge-differences",
@@ -31919,17 +31966,252 @@
       "results": [],
       "scope": "in_scope",
       "statement": "The diagonal of A209727 satisfies\n\\[\n T(n,n)=2b(n)-2=\\mathrm{A027383}(n)\\qquad(n\\geq1).\n\\]",
-      "status": "needs_attention",
+      "status": "preparing",
       "target_digest": null,
       "target_path": null,
-      "title": "OEIS A209723: Barker's conjectures on distinct clockwise edge differences",
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
       "toolchain": null,
       "trureturing_write_back": {
         "request_url": null,
         "revision": null,
         "state": null
       },
-      "version": 2,
+      "version": 6,
+      "work": "hardin-barker-a209723-edge-differences"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+      },
+      "lineage": "collected:hardin-barker-a209723-edge-differences:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hardin-barker-a209723-edge-differences",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For $\\alpha,\\beta,\\gamma\\in\\mathbb Z$, define coefficients $f(t)$ by\n\\[\n F(x)=\\sum_{t\\geq0}f(t)x^t\n =x\\prod_{j\\geq0}(1+\\alpha x^{2^j}+\\beta x^{2^{j+1}}+\n \\gamma x^{2^{j+2}}).\n\\]\nThen $f(0)=0$, $f(1)=1$ and, for $r\\geq1$,\n\\[\n f(2r)=\\alpha f(r),\\qquad\n f(2r+1)=f(r+1)+\\beta f(r)+\\gamma f(r-1).\n\\]\nThe triples $(1,1,1)$, $(1,1,-1)$, $(1,-1,-1)$ and $(-1,-1,-1)$ give\nA309019, A309020, A309021 and A309022, respectively\n\\cite{a309019,a30902x}.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 6,
+      "work": "hardin-barker-a209723-edge-differences"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+      },
+      "lineage": "collected:hardin-barker-a209723-edge-differences:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hardin-barker-a209723-edge-differences",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For all $t\\geq0$, $D(t)\\geq0$, and\n\\[\n \\{t\\geq0:D(t)=1\\}\n =\\{5\\cdot2^j:j\\geq0\\}\\cup\\{7\\cdot2^j:j\\geq0\\}.\n\\]\nThese increasing indices form A070875, starting at its index zero.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 6,
+      "work": "hardin-barker-a209723-edge-differences"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s7",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s7",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+      },
+      "lineage": "collected:hardin-barker-a209723-edge-differences:s7",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hardin-barker-a209723-edge-differences",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "The indices of the values $4$ in $U$ and $3$ in $V$ are both\n$\\{5\\cdot2^j,7\\cdot2^j:j\\geq0\\}$.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 6,
+      "work": "hardin-barker-a209723-edge-differences"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s8",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s8",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+      },
+      "lineage": "collected:hardin-barker-a209723-edge-differences:s8",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hardin-barker-a209723-edge-differences",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "The initial value is $h(1)=8$. For $n>1$, $h(n)$ is the smallest positive\ninteger $m$ for which there is a divisor $d$ with $1<d<m$ such that\n\\[\n m=\\frac{2d\\,h(n-1)}{d+1}-d.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 6,
+      "work": "hardin-barker-a209723-edge-differences"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s9",
+      "classification": "no_target_yet",
+      "contributor": null,
+      "identity": "collected:hardin-barker-a209723-edge-differences:6:s9",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "074df09ddbbef1843ddb383577bfaa827f753e36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+      },
+      "lineage": "collected:hardin-barker-a209723-edge-differences:s9",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "reason": "Formalization work is coordinated through the shared requests.",
+      "receipt": null,
+      "record": "hardin-barker-a209723-edge-differences",
+      "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+      "results": [],
+      "scope": "in_scope",
+      "statement": "For a positive integer $p$, every admissible successor $m$ in the\nA209724 divisor rule is composite and is not a power of two. Writing\n$m=fg$ with $f,g\\geq2$, its factors satisfy $f+g=2p-m-1$.\nIf $p\\geq8$ is composite, an admissible successor exists, and every\nsuch successor exceeds $p$. Thus the maximum-successor sequence A338026,\nstarting at $8$, is infinite and increasing, has no prime terms, and has\nno powers of two after its initial term.\nMore generally, an integer $m\\geq4$ has an integer predecessor in the\ndivisor rule exactly when it is composite and not a power of two.\nThe unique stationary value is $6$.",
+      "status": "preparing",
+      "target_digest": null,
+      "target_path": null,
+      "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+      "toolchain": null,
+      "trureturing_write_back": {
+        "request_url": null,
+        "revision": null,
+        "state": null
+      },
+      "version": 6,
       "work": "hardin-barker-a209723-edge-differences"
     },
     {
