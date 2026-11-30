@@ -1,0 +1,128 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/StatisticalMechanics/KisrhombilleEdgeCoordination.lean#L937"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sloane298040:2:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/StatisticalMechanics/KisrhombilleEdgeCoordination.lean#L937"
+        },
+        "lineage": "collected:sloane298040:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sloane298040",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $a(n)$ be the number of simplices at graph distance $n$ from $E$. Then $a(0)=1$, $a(1)=4$, and $a(n)=(9+(-1)^n)n$ for $n\\ge2$. In $\\mathbb Z[[x]]$ the generating function is\n\\[\n A(x)=\\sum_{n\\ge0}a(n)x^n\n =\\frac{1+4x+18x^2+16x^3+x^4-4x^5}{(1-x^2)^2}.\n\\]",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Colin Barker's coordination conjectures for the kisrhombille tiling",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "sloane298040"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:sloane298040:2:s2",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "5f96fce7d1fb35e25954e40160c2be097126744c",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/5f96fce7d1fb35e25954e40160c2be097126744c/D5/S3/StatisticalMechanics/KisrhombilleEdgeCoordination.lean#L937"
+        },
+        "lineage": "collected:sloane298040:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "sloane298040",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For positive $n$, the shell sizes at a lattice vertex are $6n$ for even $n$ and $12n$ for odd $n$; at a face centre they are $12n$ for even $n$ and $6n$ for odd $n$. Both have initial term $1$. Their respective generating functions are\n\\[\n \\frac{1+12x+10x^2+12x^3+x^4}{(1-x^2)^2},\\qquad\n \\frac{1+6x+22x^2+6x^3+x^4}{(1-x^2)^2}.\n\\]\nThe face-centred shell sizes satisfy Barker's recurrence $a(n)=2a(n-2)-a(n-4)$ for $n>4$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Colin Barker's coordination conjectures for the kisrhombille tiling",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 2,
+        "work": "sloane298040"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Colin Barker's coordination conjectures for the kisrhombille tiling",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 2,
+  "work": "sloane298040"
+}
