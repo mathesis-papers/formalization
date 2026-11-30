@@ -1,0 +1,222 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "6c021d852e0e14e31b0b4e926b8c5f12bc9687c1",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gahramanov-mammadov-2026-pais-odd-poisson:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "6c021d852e0e14e31b0b4e926b8c5f12bc9687c1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+        },
+        "lineage": "collected:gahramanov-mammadov-2026-pais-odd-poisson:s1",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gahramanov-mammadov-2026-pais-odd-poisson",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $n,m\\geq 1$ and $\\Omega\\in\\mathbb R\\setminus\\{0\\}$, the two brackets in \\eqref{eq:table} on $A$ are isomorphic as real Poisson algebras if and only if at least one of $n,m$ is even.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gahramanov-mammadov-2026-pais-odd-poisson"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gahramanov-mammadov-2026-pais-odd-poisson:3:s2",
+        "kind": "paper",
+        "label": "Lemma",
+        "lean_source": {
+          "revision": "6c021d852e0e14e31b0b4e926b8c5f12bc9687c1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+        },
+        "lineage": "collected:gahramanov-mammadov-2026-pais-odd-poisson:s2",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gahramanov-mammadov-2026-pais-odd-poisson",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The Poisson center of the canonical bracket is $\\mathbb R[u-v]$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gahramanov-mammadov-2026-pais-odd-poisson"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gahramanov-mammadov-2026-pais-odd-poisson:3:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "6c021d852e0e14e31b0b4e926b8c5f12bc9687c1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+        },
+        "lineage": "collected:gahramanov-mammadov-2026-pais-odd-poisson:s3",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gahramanov-mammadov-2026-pais-odd-poisson",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $n,m\\ge1$ and $\\Omega\\ne0$, no real Poisson isomorphism between the two brackets on $A$ induces a bijection of the domain $S=\\{(u,v,x,y):u,v\\ge0,\\ x^2+y^2=u^nv^m\\}$ onto itself.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gahramanov-mammadov-2026-pais-odd-poisson"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:gahramanov-mammadov-2026-pais-odd-poisson:3:s4",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "6c021d852e0e14e31b0b4e926b8c5f12bc9687c1",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/6c021d852e0e14e31b0b4e926b8c5f12bc9687c1/D5/S3/Geometry/Poisson/PaisPoissonNonisomorphism.lean#L385"
+        },
+        "lineage": "collected:gahramanov-mammadov-2026-pais-odd-poisson:s4",
+        "macros": {},
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "gahramanov-mammadov-2026-pais-odd-poisson",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "On $S^\\circ=\\{(u,v,x,y)\\in S:u,v>0\\}$, for every $n,m\\ge1$ and $\\Omega\\ne0$, each canonical symplectic leaf has infinite area. Each alternative leaf at $h=u+v>0$ has area $2\\pi h/|\\Omega|$. In particular, there is no smooth Poisson diffeomorphism between the two brackets on $S^\\circ$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "gahramanov-mammadov-2026-pais-odd-poisson"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "The Pais–Uhlenbeck Poisson brackets: the odd-resonance question and a leaf-area obstruction",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "gahramanov-mammadov-2026-pais-odd-poisson"
+}
