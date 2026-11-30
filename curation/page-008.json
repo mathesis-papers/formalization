@@ -3581,7 +3581,6 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
-      "https://arxiv.org/abs/1210.6367v5",
       "https://arxiv.org/abs/2111.03273",
       "https://arxiv.org/abs/2111.05881",
       "https://arxiv.org/abs/2404.19105v2",
@@ -3590,11 +3589,14 @@
       "https://arxiv.org/abs/2608.27217",
       "https://arxiv.org/abs/2609.37781",
       "https://arxiv.org/abs/2609.40248",
-      "https://arxiv.org/abs/2611.36429v1"
+      "https://arxiv.org/abs/2611.36429v1",
+      "https://arxiv.org/html/2608.02590v1#S3.Thmtheorem10",
+      "https://arxiv.org/html/2608.02590v1#S3.Thmtheorem11",
+      "https://arxiv.org/html/2611.36429v1#S5"
     ],
     "request": 1004,
     "request_kind": "formalization",
-    "source_digest": "9bc1ead9d8a9dd450e3bfd3d01e8f6569cf0eac5bf19882c819c5fcd20207ae5",
+    "source_digest": "5ed90d431f3ff1b5f4360f2eafd7b8feb6e495b31d6e881cfabc58ab844e5493",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3747,11 +3749,169 @@
     ],
     "request": 1007,
     "request_kind": "formalization",
-    "source_digest": "d2c548d591cec57c6a33ccbd2bb05116ba22803e79f13c1cc81f97b407cdaec9",
+    "source_digest": "e6c903f6785a436cbf5e6ec5594ba1896db2ef4d9fb3d7f3f1a7964f30fae1c1",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "[Formalization] Kunisky two-anchor necklace character sums beyond degree four",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Separate equal rank-16 torus traces with one order-two charge insertion” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1008,
+    "request_kind": "formalization",
+    "source_digest": "a1b12c98566c6e68e28611124f9bb29dbc3f3cc9cc71be987634080e3222e211",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Separate equal rank-16 torus traces with one order-two charge insertion",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Heisenberg twisted sectors and a minimal Monster anomaly subgroup” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1302.5425",
+      "https://arxiv.org/abs/1707.08388",
+      "https://doi.org/10.1112/blms/11.3.308"
+    ],
+    "request": 1009,
+    "request_kind": "formalization",
+    "source_digest": "15c5fc3556d74aa190c0d3c9d7e14358c37e2165a9834b8352c99af6ebadaae4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Heisenberg twisted sectors and a minimal Monster anomaly subgroup",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude positive winding for the round-core weight-two vacuum block” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1912.00222",
+      "https://arxiv.org/abs/2309.11540",
+      "https://arxiv.org/abs/2405.09325"
+    ],
+    "request": 1010,
+    "request_kind": "formalization",
+    "source_digest": "3297ae6cb6b75e5a0518ea0cb21ccac619d51973d70910ddad7e01c97b2c7c2f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude positive winding for the round-core weight-two vacuum block",
     "translations": {}
   }
 ]
