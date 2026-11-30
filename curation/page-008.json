@@ -1080,5 +1080,285 @@
     "target": null,
     "title": "[Prior work] For finite positive integer p, real k>0 and strictly majorized positive integer tuples a≺b of equal length, let ψ_(p,k)… | Li Yin, Journal of Mathematical Inequalities 16(3) (2022), pp. 915–921, Conjecture 4.1, p. 920; definition (1.5), p. 91…",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, pp. 8–9, Eq. (14) and Question 6\n- Note location: Theorem 1, first part",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, first part, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed c > 0 and 1 < α < 3, a(n) − K_{α,c}(n) ~ c p_n^(3−α)/((α−1) log p_n). | No DOI | §2, pp. 8–9, Eq. (14) and Question 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalize the scale and leading coefficient across the perturbation family.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 954,
+    "request_kind": "formalization",
+    "source_digest": "9499f9fa964d76fcdb014e3cf4c2fe32a8a65ebbb115ccb6037f0c2e6a8c9731",
+    "state": "preparing",
+    "statement": "For each fixed c > 0 and 1 < α < 3, a(n) − K_{α,c}(n) ~ c p_n^(3−α)/((α−1) log p_n).",
+    "target": null,
+    "title": "[Formalization] For each fixed c > 0 and 1 < α < 3, a(n) − K_{α,c}(n) ~ c p_n^(3−α)/((α−1) log p_n). | No DOI | §2, pp. 8–9, Eq. (14) and Question 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, p. 9, Eqs. (13)–(14) and Question 12\n- Note location: Theorem 1, second part",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, second part, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each fixed c > 0 and α ≥ 3, a(n) − K_{α,c}(n) ∈ {0, 1} for all sufficiently large n. | No DOI | §2, p. 9, Eqs. (13)–(14) and Question 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Capture the one-step bound when the perturbation is smaller than a terminal prime's weight.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 955,
+    "request_kind": "formalization",
+    "source_digest": "c37b2b35f0d993495087c89088758c37aa1cbd4fa55d7ee87681335905650a7b",
+    "state": "preparing",
+    "statement": "For each fixed c > 0 and α ≥ 3, a(n) − K_{α,c}(n) ∈ {0, 1} for all sufficiently large n.",
+    "target": null,
+    "title": "[Formalization] For each fixed c > 0 and α ≥ 3, a(n) − K_{α,c}(n) ∈ {0, 1} for all sufficiently large n. | No DOI | §2, p. 9, Eqs. (13)–(14) and Question 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, p. 8, Question 6\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] a(n) − KS(n) ~ p_n/log p_n ~ n as n → ∞. | No DOI | §2, p. 8, Question 6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Strengthen the existing formal divergence theorem to an exact asymptotic.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 956,
+    "request_kind": "formalization",
+    "source_digest": "a68abc806087625df7fb46540970bdfe86b8a580745caff590395e71741957e0",
+    "state": "preparing",
+    "statement": "a(n) − KS(n) ~ p_n/log p_n ~ n as n → ∞.",
+    "target": null,
+    "title": "[Formalization] a(n) − KS(n) ~ p_n/log p_n ~ n as n → ∞. | No DOI | §2, p. 8, Question 6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, p. 8, Question 5\n- Note location: Proposition 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n ≥ 1, a(n) > KS(n). | No DOI | §2, p. 8, Question 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalize the all-index answer, including the finite certificate below p_n = 1,000.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 957,
+    "request_kind": "formalization",
+    "source_digest": "32b9f639a14bca0e64aa98a102a0b254949a4dab877a923d5fc395b7b40fa49c",
+    "state": "preparing",
+    "statement": "For every integer n ≥ 1, a(n) > KS(n).",
+    "target": null,
+    "title": "[Formalization] For every integer n ≥ 1, a(n) > KS(n). | No DOI | §2, p. 8, Question 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, p. 8 before Question 5 and p. 9 Question 12\n- Note location: §3, first two paragraphs",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, first two paragraphs, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] a(3) = 7 and KS(3) = 6; KS₄(n) = a(n) for every integer 2 ≤ n ≤ 168. | No DOI | §2, p. 8 before Question 5 and p. 9 Question 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certify the corrected example and the exact finite range of fourth-power equality.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 958,
+    "request_kind": "formalization",
+    "source_digest": "857d9b37199afef001bfd0033407a748065fe3e9a0ad14803871cba988ce00c7",
+    "state": "preparing",
+    "statement": "a(3) = 7 and KS(3) = 6; KS₄(n) = a(n) for every integer 2 ≤ n ≤ 168.",
+    "target": null,
+    "title": "[Formalization] a(3) = 7 and KS(3) = 6; KS₄(n) = a(n) for every integer 2 ≤ n ≤ 168. | No DOI | §2, p. 8 before Question 5 and p. 9 Question 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, p. 9, Questions 13–14\n- Note location: §3, Questions 13–14 paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, Questions 13–14 paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The exponent sets U and V in Questions 13–14 as printed are both empty and have no real supremum; with the comparison reversed, both sets contain (1, 3). | No DOI | §2, p. 9, Questions 13–14” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Distinguish the printed comparison from the alternative strict comparison.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 959,
+    "request_kind": "formalization",
+    "source_digest": "cec997afa4f6a146146aaa4a8e98ff6d31f5f07714e44ec1f0b14c30918aa700",
+    "state": "preparing",
+    "statement": "The exponent sets U and V in Questions 13–14 as printed are both empty and have no real supremum; with the comparison reversed, both sets contain (1, 3).",
+    "target": null,
+    "title": "[Formalization] The exponent sets U and V in Questions 13–14 as printed are both empty and have no real supremum; with the comparison reversed, both sets contain (1, 3). | No DOI | §2, p. 9, Questions 13–14",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2505.08160v2\n- Public source: https://arxiv.org/abs/2505.08160v2\n- Source location: §2, pp. 5 and 10, Question 19\n- Note location: §3, A boundary case in Question 19",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For §3, A boundary case in Question 19, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] 1 and 2 are consecutive Kalita–Saikia numbers under the definition on p. 4. | No DOI | §2, pp. 5 and 10, Question 19” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Record the boundary case under the exact stated domain.",
+    "references": [
+      "https://arxiv.org/abs/2505.08160v2"
+    ],
+    "request": 960,
+    "request_kind": "formalization",
+    "source_digest": "d557e8478802a6333c33cce46e0f646c61002c4c6dc1f389dfb7890c67952261",
+    "state": "preparing",
+    "statement": "1 and 2 are consecutive Kalita–Saikia numbers under the definition on p. 4.",
+    "target": null,
+    "title": "[Formalization] 1 and 2 are consecutive Kalita–Saikia numbers under the definition on p. 4. | No DOI | §2, pp. 5 and 10, Question 19",
+    "translations": {}
   }
 ]
