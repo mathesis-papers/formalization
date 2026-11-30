@@ -1411,5 +1411,605 @@
     "target": null,
     "title": "[Formalization] RH from one-sided sparse finite Mangoldt samples on cofinal power windows",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24550129\n- Public source: https://doi.org/10.5281/zenodo.24550129\n- Source location: Revision 5, Section 1\n- Note location: Section 1, equations (1)–(2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 1, equations (1)–(2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every proper numerical semigroup S, g(Φ(S))=g(S)−t(S)+1 and F(Φ(S))=F(S)−t(S)+1 under original-label deletion, and the output is symmetric exactly when 2g(S)=F(S)+t(S). | DOI:10.5281/zenodo.24550129 | Revision 5, Section 1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends symmetric-target exclusions to all proper sources.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24550129"
+    ],
+    "request": 962,
+    "request_kind": "formalization",
+    "source_digest": "ecf89d46d7ea314865929d6173542570a52ab9df33af6311964c814dac5f2cf0",
+    "state": "preparing",
+    "statement": "For every proper numerical semigroup S, g(Φ(S))=g(S)−t(S)+1 and F(Φ(S))=F(S)−t(S)+1 under original-label deletion, and the output is symmetric exactly when 2g(S)=F(S)+t(S).",
+    "target": null,
+    "title": "[Formalization] For every proper numerical semigroup S, g(Φ(S))=g(S)−t(S)+1 and F(Φ(S))=F(S)−t(S)+1 under original-label deletion, and the output is symmetric exactly when 2g(S)=F(S)+t(S). | DOI:10.5281/zenodo.24550129 | Revision 5, Section 1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24391331\n- Public source: https://doi.org/10.5281/zenodo.24391331\n- Source location: Revision 2, Corollary 2; total count from Marzuola–Miller, arXiv:0805.3493v1, p. 12\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For h≥2 there are 2^(h−1) symmetric numerical sets of Frobenius 2h−1, exactly 2^(h−2) contain 1, and at least 2^(h−2) are o… | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 2; total count from Marzuola–Miller, arXiv:0805.3493v1, p. 12” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies the exclusion and certifies the boundary cases.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24391331"
+    ],
+    "request": 963,
+    "request_kind": "formalization",
+    "source_digest": "59694b4347af2045ef7b4d08e3415a27b9a7adfdf05cb6c9150dc348c00d929b",
+    "state": "preparing",
+    "statement": "For h≥2 there are 2^(h−1) symmetric numerical sets of Frobenius 2h−1, exactly 2^(h−2) contain 1, and at least 2^(h−2) are outside the image. No proper symmetric target has even Frobenius, and the unique Frobenius-1 target is fixed.",
+    "target": null,
+    "title": "[Formalization] For h≥2 there are 2^(h−1) symmetric numerical sets of Frobenius 2h−1, exactly 2^(h−2) contain 1, and at least 2^(h−2) are o… | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 2; total count from Marzuola–Miller, arXiv:0805.3493v1, p. 12",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24391331\n- Public source: https://doi.org/10.5281/zenodo.24391331\n- Source location: Revision 2, Corollary 3\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a proper numerical semigroup S, Φ(S)=S exactly when S is symmetric; every such S is almost symmetric and attained. | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the full fixed-point class.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24391331"
+    ],
+    "request": 964,
+    "request_kind": "formalization",
+    "source_digest": "12c870fa0650f1aee3e521126c902f2518a8492f9b9bfa3a9d81090735bdcec9",
+    "state": "preparing",
+    "statement": "For a proper numerical semigroup S, Φ(S)=S exactly when S is symmetric; every such S is almost symmetric and attained.",
+    "target": null,
+    "title": "[Formalization] For a proper numerical semigroup S, Φ(S)=S exactly when S is symmetric; every such S is almost symmetric and attained. | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24391331\n- Public source: https://doi.org/10.5281/zenodo.24391331\n- Source location: Revision 2, Corollary 4\n- Note location: Corollary 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For a proper numerical semigroup S, Φ(S)=ℕ₀∖{1} exactly when S={0}∪[m,∞) for an integer m≥2. All such sources are almost symmetric and exactly one has each positive source Frobenius n… | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies an entire infinite fiber.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24391331"
+    ],
+    "request": 965,
+    "request_kind": "formalization",
+    "source_digest": "5823c1c3d022ef16ffe38fb2cd611d35658e545572b2366ac8f96b241f7b3333",
+    "state": "preparing",
+    "statement": "For a proper numerical semigroup S, Φ(S)=ℕ₀∖{1} exactly when S={0}∪[m,∞) for an integer m≥2. All such sources are almost symmetric and exactly one has each positive source Frobenius number.",
+    "target": null,
+    "title": "[Formalization] For a proper numerical semigroup S, Φ(S)=ℕ₀∖{1} exactly when S={0}∪[m,∞) for an integer m≥2. All such sources are almost symmetric and exactly one has each positive source Frobenius n… | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24391331\n- Public source: https://doi.org/10.5281/zenodo.24391331\n- Source location: Revision 2, Corollary 5\n- Note location: Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For F≥1 let AS_F be the almost symmetric sources of Frobenius F, S_F=Φ(AS_F), and NS_F the semigroups in S_F. Then 1≤|NS_F|≤|S_F|≤2^(floor((F+1)/2)−1), and each output has Frobenius 2… | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 5” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Bounds the image at a fixed source Frobenius number.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24391331"
+    ],
+    "request": 966,
+    "request_kind": "formalization",
+    "source_digest": "014075a389730341c583c1622b4ebaccd176852b8bdf805bf6d272605c77f95f",
+    "state": "preparing",
+    "statement": "For F≥1 let AS_F be the almost symmetric sources of Frobenius F, S_F=Φ(AS_F), and NS_F the semigroups in S_F. Then 1≤|NS_F|≤|S_F|≤2^(floor((F+1)/2)−1), and each output has Frobenius 2(F−g(S)+1)−1≤F.",
+    "target": null,
+    "title": "[Formalization] For F≥1 let AS_F be the almost symmetric sources of Frobenius F, S_F=Φ(AS_F), and NS_F the semigroups in S_F. Then 1≤|NS_F|≤|S_F|≤2^(floor((F+1)/2)−1), and each output has Frobenius 2… | DOI:10.5281/zenodo.24391331 | Revision 2, Corollary 5",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24507291\n- Public source: https://doi.org/10.5281/zenodo.24507291\n- Source location: Revision 4, Theorem 6 and proof\n- Note location: Theorem 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an almost symmetric source S of Frobenius F with A={0=a₀<⋯<a_(h−1)}=S∩[0,F], the retained labels are A⊔(F−A). The output has Frobenius 2h−1 and b_i=i+|{a∈A:a+a_i>F}|≥2i fo… | DOI:10.5281/zenodo.24507291 | Revision 4, Theorem 6 and proof” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the compression-rank formula and prefix obstruction.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24507291"
+    ],
+    "request": 967,
+    "request_kind": "formalization",
+    "source_digest": "2cf09f8e75c94113f46311fb2cd9e655f92db5759ccc4825665f78b4d3982f25",
+    "state": "preparing",
+    "statement": "For an almost symmetric source S of Frobenius F with A={0=a₀<⋯<a_(h−1)}=S∩[0,F], the retained labels are A⊔(F−A). The output has Frobenius 2h−1 and b_i=i+|{a∈A:a+a_i>F}|≥2i for 0≤i<h, equivalently |Φ(S)∩[0,q]|≤floor(q/2)+1 for 0≤q≤2h−1.",
+    "target": null,
+    "title": "[Formalization] For an almost symmetric source S of Frobenius F with A={0=a₀<⋯<a_(h−1)}=S∩[0,F], the retained labels are A⊔(F−A). The output has Frobenius 2h−1 and b_i=i+|{a∈A:a+a_i>F}|≥2i fo… | DOI:10.5281/zenodo.24507291 | Revision 4, Theorem 6 and proof",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24507291\n- Public source: https://doi.org/10.5281/zenodo.24507291\n- Source location: Revision 4, Corollary 7\n- Note location: Corollary 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The reduced symmetric set {0,2,3,6}∪[8,∞) is outside the image; Frobenius 7 is minimal for such a reduced nonimage. | DOI:10.5281/zenodo.24507291 | Revision 4, Corollary 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the sharp reduced-target counterexample.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24507291"
+    ],
+    "request": 968,
+    "request_kind": "formalization",
+    "source_digest": "0e9949a6552b152ba9623dce3dd725c4fae0c89845394671eaa7a87ccdd10265",
+    "state": "preparing",
+    "statement": "The reduced symmetric set {0,2,3,6}∪[8,∞) is outside the image; Frobenius 7 is minimal for such a reduced nonimage.",
+    "target": null,
+    "title": "[Formalization] The reduced symmetric set {0,2,3,6}∪[8,∞) is outside the image; Frobenius 7 is minimal for such a reduced nonimage. | DOI:10.5281/zenodo.24507291 | Revision 4, Corollary 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24507291\n- Public source: https://doi.org/10.5281/zenodo.24507291\n- Source location: Revision 4, Section 3 following Corollary 7\n- Note location: Section 3, after Corollary 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 3, after Corollary 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For h≥2 an image target T of Frobenius 2h−1 has k=|T∩[1,h−1]| with 2k+1≤h. At least Σ_{j=ceil(h/2)}^{h−2} binomial(h−2,j) of its 2^(h−2) reduced targets are exclud… | DOI:10.5281/zenodo.24507291 | Revision 4, Section 3 following Corollary 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Quantifies prefix exclusions and gives an exclusion at each prescribed multiplicity.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24507291"
+    ],
+    "request": 969,
+    "request_kind": "formalization",
+    "source_digest": "e6fd0b2ad2466cfa314eab7d42b19582509fcce74ebb4e9c38ce9302f0872850",
+    "state": "preparing",
+    "statement": "For h≥2 an image target T of Frobenius 2h−1 has k=|T∩[1,h−1]| with 2k+1≤h. At least Σ_{j=ceil(h/2)}^{h−2} binomial(h−2,j) of its 2^(h−2) reduced targets are excluded, with empty sums taken as zero. For every m≥2, {0}∪[m,2m−1]∪[3m,4m−2]∪[4m,∞) is an excluded reduced symmetric target of multiplicity m and Frobenius 4m−1.",
+    "target": null,
+    "title": "[Formalization] For h≥2 an image target T of Frobenius 2h−1 has k=|T∩[1,h−1]| with 2k+1≤h. At least Σ_{j=ceil(h/2)}^{h−2} binomial(h−2,j) of its 2^(h−2) reduced targets are exclud… | DOI:10.5281/zenodo.24507291 | Revision 4, Section 3 following Corollary 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24507291\n- Public source: https://doi.org/10.5281/zenodo.24507291\n- Source location: Revision 4, Theorem 8\n- Note location: Theorem 8",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 8, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A reduced symmetric target containing 2 of Frobenius 2h−1 is attained exactly when it is {0,2,…,2h−2}∪[2h,∞)=⟨2,2h+1⟩. | DOI:10.5281/zenodo.24507291 | Revision 4, Theorem 8” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the exact multiplicity-two classification.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24507291"
+    ],
+    "request": 970,
+    "request_kind": "formalization",
+    "source_digest": "5d6e9166eb3b642b3050975764208eac94b552766c53b8590e1ec086d0cd0d39",
+    "state": "preparing",
+    "statement": "A reduced symmetric target containing 2 of Frobenius 2h−1 is attained exactly when it is {0,2,…,2h−2}∪[2h,∞)=⟨2,2h+1⟩.",
+    "target": null,
+    "title": "[Formalization] A reduced symmetric target containing 2 of Frobenius 2h−1 is attained exactly when it is {0,2,…,2h−2}∪[2h,∞)=⟨2,2h+1⟩. | DOI:10.5281/zenodo.24507291 | Revision 4, Theorem 8",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24507291\n- Public source: https://doi.org/10.5281/zenodo.24507291\n- Source location: Revision 4, Sections 5–6\n- Note location: Lemma 9 and Theorem 10",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 9 and Theorem 10, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For symmetric targets of Frobenius 2h−1, no diagram cell has its entire interior below y=x exactly when all b_i≥2i. Bisection is allowed; northwest-corner-only contact from below is … | DOI:10.5281/zenodo.24507291 | Revision 4, Sections 5–6” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the geometric equivalence and its sharp and infinite failures of sufficiency.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24507291"
+    ],
+    "request": 971,
+    "request_kind": "formalization",
+    "source_digest": "29a73ed68b3bdafc1c3a7e7acb2898b34a037edb6f0b339ba3ef61d588b960ad",
+    "state": "preparing",
+    "statement": "For symmetric targets of Frobenius 2h−1, no diagram cell has its entire interior below y=x exactly when all b_i≥2i. Bisection is allowed; northwest-corner-only contact from below is forbidden. The set U={0,2,5,6,8}∪[10,∞) is a nonimage satisfying this condition with minimum Frobenius 9. For each h≥5, U_h={0,2}∪([h,2h−2]∖{2h−3})∪[2h,∞) gives such a nonimage with Frobenius 2h−1 and U_5=U.",
+    "target": null,
+    "title": "[Formalization] For symmetric targets of Frobenius 2h−1, no diagram cell has its entire interior below y=x exactly when all b_i≥2i. Bisection is allowed; northwest-corner-only contact from below is … | DOI:10.5281/zenodo.24507291 | Revision 4, Sections 5–6",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24550129\n- Public source: https://doi.org/10.5281/zenodo.24550129\n- Source location: Revision 5, Section 7.1\n- Note location: Lemma 12",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 12, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an almost symmetric source with h=|A|≥2, where A=S∩[0,F(S)], source multiplicity μ and output multiplicity r, A consists of exactly r−1 nonempty residue chains modulo μ, each with… | DOI:10.5281/zenodo.24550129 | Revision 5, Section 7.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Identifies the exact source structure underlying the cutoff.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24550129"
+    ],
+    "request": 972,
+    "request_kind": "formalization",
+    "source_digest": "9836e2a940b7b3d40f0dcc1778da2965335cb42acf248405b92b530d3a094016",
+    "state": "preparing",
+    "statement": "For an almost symmetric source with h=|A|≥2, where A=S∩[0,F(S)], source multiplicity μ and output multiplicity r, A consists of exactly r−1 nonempty residue chains modulo μ, each with step μ and no internal missing element.",
+    "target": null,
+    "title": "[Formalization] For an almost symmetric source with h=|A|≥2, where A=S∩[0,F(S)], source multiplicity μ and output multiplicity r, A consists of exactly r−1 nonempty residue chains modulo μ, each with… | DOI:10.5281/zenodo.24550129 | Revision 5, Section 7.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24550129\n- Public source: https://doi.org/10.5281/zenodo.24550129\n- Source location: Revision 5, Theorem 13 and following paragraphs\n- Note location: Theorem 13 and following boundary and decision arguments",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 13 and following boundary and decision arguments, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For an almost symmetric source whose image has multiplicity r and Frobenius 2h−1 with h>r, μ(S)≤2r−2 and 2h−1≤F(S)≤2h+2r−5. Symmetric targets with h≥2 have r≤h… | DOI:10.5281/zenodo.24550129 | Revision 5, Theorem 13 and following paragraphs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the finite membership procedure over the unrestricted source domain.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24550129"
+    ],
+    "request": 973,
+    "request_kind": "formalization",
+    "source_digest": "bee3b295ba857ebb90c1398791f7dd3a90ac5ba637fb3bbd0b8889e9899f1a8f",
+    "state": "preparing",
+    "statement": "For an almost symmetric source whose image has multiplicity r and Frobenius 2h−1 with h>r, μ(S)≤2r−2 and 2h−1≤F(S)≤2h+2r−5. Symmetric targets with h≥2 have r≤h. At r=h the left elements are {0}∪[h,2h−2] and the target is fixed; the one-gap target is fixed and multiplicity one is excluded. For 2≤r<h, checking all proper almost symmetric sources within the cutoff decides membership.",
+    "target": null,
+    "title": "[Formalization] For an almost symmetric source whose image has multiplicity r and Frobenius 2h−1 with h>r, μ(S)≤2r−2 and 2h−1≤F(S)≤2h+2r−5. Symmetric targets with h≥2 have r≤h… | DOI:10.5281/zenodo.24550129 | Revision 5, Theorem 13 and following paragraphs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24550129\n- Public source: https://doi.org/10.5281/zenodo.24550129\n- Source location: Revision 5, Section 7\n- Note location: Theorem 11, equations (3)–(5), and Section 7.2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 11, equations (3)–(5), and Section 7.2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A symmetric target of multiplicity three and Frobenius 2h−1 has h≥3 and is attained exactly when its left elements equal E_h={0}∪{3,5,…,2h−3}∪{2h−2} or P_h. For h≡0,1 mod 3, P_h=⟨3,h+1⟩… | DOI:10.5281/zenodo.24550129 | Revision 5, Section 7” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the exact classification with explicit witnesses.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24550129"
+    ],
+    "request": 974,
+    "request_kind": "formalization",
+    "source_digest": "9ac80dc81bb35bf6cefac2f2ed597fbc22e253919b986fcf0754b89d87b9c7bf",
+    "state": "preparing",
+    "statement": "A symmetric target of multiplicity three and Frobenius 2h−1 has h≥3 and is attained exactly when its left elements equal E_h={0}∪{3,5,…,2h−3}∪{2h−2} or P_h. For h≡0,1 mod 3, P_h=⟨3,h+1⟩∩[0,2h−1]. For h=3k+2, k≥1, P_h={3j:0≤j≤k}∪{3k+2+3j:0≤j≤k}∪{3k+4+3j:0≤j≤k−1}. The lists agree exactly for h=3,4,5. Witnesses are {0}∪{4,6,…,2h}∪[2h+2,∞), ⟨3,h+1⟩ and ⟨3,3k+5,6k+7⟩ respectively. For h>3 all sources have multiplicity three or four, and the residue and Apéry cases exhaust their outputs.",
+    "target": null,
+    "title": "[Formalization] A symmetric target of multiplicity three and Frobenius 2h−1 has h≥3 and is attained exactly when its left elements equal E_h={0}∪{3,5,…,2h−3}∪{2h−2} or P_h. For h≡0,1 mod 3, P_h=⟨3,h+1⟩… | DOI:10.5281/zenodo.24550129 | Revision 5, Section 7",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24550129\n- Public source: https://doi.org/10.5281/zenodo.24550129\n- Source location: Revision 5, Section 7.3\n- Note location: Section 7.3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 7.3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] V={0,3,4,7,8}∪[10,∞) is a symmetric multiplicity-three nonimage satisfying all b_i≥2i. Frobenius 9 is minimal for such a nonimage: the only multiplicity-three left lists at Frobenius … | DOI:10.5281/zenodo.24550129 | Revision 5, Section 7.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the first failure of prefix sufficiency at multiplicity three.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24550129"
+    ],
+    "request": 975,
+    "request_kind": "formalization",
+    "source_digest": "e61158d33ed7a0334bb71c34d9d4b3cd5b72be8b8c7383b6012d0045e9852798",
+    "state": "preparing",
+    "statement": "V={0,3,4,7,8}∪[10,∞) is a symmetric multiplicity-three nonimage satisfying all b_i≥2i. Frobenius 9 is minimal for such a nonimage: the only multiplicity-three left lists at Frobenius 5 and 7 are {0,3,4} and {0,3,5,6}, respectively, and both are attained.",
+    "target": null,
+    "title": "[Formalization] V={0,3,4,7,8}∪[10,∞) is a symmetric multiplicity-three nonimage satisfying all b_i≥2i. Frobenius 9 is minimal for such a nonimage: the only multiplicity-three left lists at Frobenius … | DOI:10.5281/zenodo.24550129 | Revision 5, Section 7.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.24550129\n- Public source: https://doi.org/10.5281/zenodo.24550129\n- Source location: Revision 5, Section 8 and scientific archive; additional finite cross-check preserved in revision 7, Section 8 and checks.json\n- Note location: Section 8 and archived checker outputs",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 8 and archived checker outputs, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The generator-deletion tree visits every proper source through Frobenius 35 exactly once: 840,170 sources,… | DOI:10.5281/zenodo.24550129 | Revision 5, Section 8 and scientific archive; additional finite cross-check preserved in revision 7,” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies the bounded computations without extrapolating them to unrestricted image counts.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.24550129"
+    ],
+    "request": 976,
+    "request_kind": "formalization",
+    "source_digest": "7c4f44e8001eeb23fb318f2884a07af6df949a2712986ae18b01645b0e3745b7",
+    "state": "preparing",
+    "statement": "The generator-deletion tree visits every proper source through Frobenius 35 exactly once: 840,170 sources, 17,842 almost symmetric. Attained counts over that bounded source range at target Frobenius 1,3,…,21 are 1,1,2,3,4,7,9,12,18,25,32. There are 95 multiplicity-three source instances and 11,448 cutoff instances in that range. The checker tests 196 constructions for 3≤h≤100 and verifies complete multiplicity-three lists through target Frobenius 33 using the cutoff. Direct subsets through Frobenius 18 give 1,654 sources; the additional checker counts 14,930 proper and 1,504 almost symmetric sources through Frobenius 24 and compares low-multiplicity images through target Frobenius 21.",
+    "target": null,
+    "title": "[Formalization] The generator-deletion tree visits every proper source through Frobenius 35 exactly once: 840,170 sources,… | DOI:10.5281/zenodo.24550129 | Revision 5, Section 8 and scientific archive; additional finite cross-check preserved in revision 7,",
+    "translations": {}
   }
 ]
