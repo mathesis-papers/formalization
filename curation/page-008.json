@@ -444,5 +444,641 @@
     "target": null,
     "title": "[Formalization] If f is convex with M-Lipschitz derivative and 0<f<1 on [0,1], then at every dyadic n≥2 with M/(6n)≤min f, Lₙ=Bₙf−M/(6n) and Uₙ=Bₙf have degree-n coefficients in [0,1], Lₙ≤f≤Uₙ, Uₙ−Lₙ=M/(6n), … | No DOI | Main Question, item 1, lines 46–52.",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235310.seq#L17\n- Source location: The parenthetical extension in line 17 of A235310 and the parallel comments in A235280 and A235319.\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For d∈{3,4,5} and all integers n,k,i≥1, C(d+i,d+2i;n,k)=C(d+1,d+2;n,k). | No DOI | The parenthetical extension in line 17 of A235310 and the parallel comments in A235280 and A235319.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would expose the exact all-increment answer as a declaration rather than leave it as a consequence of count_eq.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235310.seq#L17"
+    ],
+    "request": 938,
+    "request_kind": "formalization",
+    "source_digest": "8f28346626834f760e6105c3d57c5785f460b563bcfc075b1c69a180771e3885",
+    "state": "preparing",
+    "statement": "For d∈{3,4,5} and all integers n,k,i≥1, C(d+i,d+2i;n,k)=C(d+1,d+2;n,k).",
+    "target": null,
+    "title": "[Formalization] For d∈{3,4,5} and all integers n,k,i≥1, C(d+i,d+2i;n,k)=C(d+1,d+2;n,k). | No DOI | The parenthetical extension in line 17 of A235310 and the parallel comments in A235280 and A235319.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235310.seq#L17\n- Source location: The alphabet comparison motivates the deficit bound; this boundary statement is an extension, not a posed OEIS claim.\n- Note location: Example 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Example 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer M≥1, C(M,M;1,2)>2L_M(1,2). | No DOI | The alphabet comparison motivates the deficit bound; this boundary statement is an extension, not a ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It certifies that the strict cutoff d<M cannot be weakened uniformly.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235310.seq#L17"
+    ],
+    "request": 939,
+    "request_kind": "formalization",
+    "source_digest": "b251b68d6a7cd7b3142df7751639fb68a558385e38d8454f64a9786f53b43762",
+    "state": "preparing",
+    "statement": "For every integer M≥1, C(M,M;1,2)>2L_M(1,2).",
+    "target": null,
+    "title": "[Formalization] For every integer M≥1, C(M,M;1,2)>2L_M(1,2). | No DOI | The alphabet comparison motivates the deficit bound; this boundary statement is an extension, not a ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235319.seq#L19\n- Source location: The common-axis and first-column formulas in A235319 and their analogues in A235280 and A235310 motivate the general result.\n- Note location: Theorem 4 and Corollary 5",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4 and Corollary 5, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer d≥0, define P_d(z) as the monic LCM over Q of z−a for positive integers a with 2a≤d+2, and z²−ab for positive… | No DOI | The common-axis and first-column formulas in A235319 and their analogues in A235280 and A235310 moti” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "It would extend particular annihilation results to sharp minimality for every deficit and every fixed width.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235319.seq#L19"
+    ],
+    "request": 940,
+    "request_kind": "formalization",
+    "source_digest": "323b608d78ce0f9353d6ebf8ee83f4af22656d521f60b41e919087b750474d10",
+    "state": "preparing",
+    "statement": "For every integer d≥0, define P_d(z) as the monic LCM over Q of z−a for positive integers a with 2a≤d+2, and z²−ab for positive integers a<b with a+b≤d+2. For every fixed k≥2, P_d is the minimal polynomial of n↦2L_d(n,k) at n≥1 under forward shift. For k=1 the minimal polynomial uses only the pairs with equality in those constraints. The same holds with the axes exchanged, in particular for the explicit wider and narrow factors at d=3,4,5 in Corollary 5.",
+    "target": null,
+    "title": "[Formalization] For every integer d≥0, define P_d(z) as the monic LCM over Q of z−a for positive integers a with 2a≤d+2, and z²−ab for positive… | No DOI | The common-axis and first-column formulas in A235319 and their analogues in A235280 and A235310 moti",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235270.seq#L6\n- Source location: A235270 line 6 gives the recurrence; minimality is the strengthening.\n- Note location: Theorem 6, factor-deletion argument",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 6, factor-deletion argument, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For f(n)=2L_3(n,n), n≥1, the least monic polynomial over Q annihilating f under forward shift is (z−1)(z²−2)(z²−3)(z²−4)(z²−6)(z²−8); no polynomial of degree … | No DOI | A235270 line 6 gives the recurrence; minimality is the strengthening.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned a235270_order11 declaration proves annihilation, but not the exclusion of lower-order recurrences.",
+    "references": [
+      "https://github.com/oeis/oeisdata/blob/571197984aeda7b8b680fe3a1f6a43f9898cd441/seq/A235/A235270.seq#L6"
+    ],
+    "request": 941,
+    "request_kind": "formalization",
+    "source_digest": "7507241a9598a811a3211a2534fceba34467ea83ff348265478a5150ffc3039f",
+    "state": "preparing",
+    "statement": "For f(n)=2L_3(n,n), n≥1, the least monic polynomial over Q annihilating f under forward shift is (z−1)(z²−2)(z²−3)(z²−4)(z²−6)(z²−8); no polynomial of degree below eleven annihilates f.",
+    "target": null,
+    "title": "[Formalization] For f(n)=2L_3(n,n), n≥1, the least monic polynomial over Q annihilating f under forward shift is (z−1)(z²−2)(z²−3)(z²−4)(z²−6)(z²−8); no polynomial of degree … | No DOI | A235270 line 6 gives the recurrence; minimality is the strengthening.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A298040\n- Source location: Revision 36, Crossrefs (`A298040.seq` line 18); the type-resolved, three-root statement is not posed there.\n- Note location: Section 4, pair-reversal identity and proof of Corollary 2.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 4, pair-reversal identity and proof of Corollary 2., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] In the triangular-lattice simplex-inclusion graph, let S_XY(n) count simplices of class Y at distance n from a fixed class-X si… | No DOI | Revision 36, Crossrefs (`A298040.seq` line 18); the type-resolved, three-root statement is not posed” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would formalize the common counting explanation and the refinement by simplex type, not just the edge- and face-root totals.",
+    "references": [
+      "https://oeis.org/A298040"
+    ],
+    "request": 942,
+    "request_kind": "formalization",
+    "source_digest": "a0b5189759956008058936543d0953037bb2f06697d34bd16c96326876c6ec8c",
+    "state": "preparing",
+    "statement": "In the triangular-lattice simplex-inclusion graph, let S_XY(n) count simplices of class Y at distance n from a fixed class-X simplex, where V, E and F denote vertices, edges and faces. For every n ≥ 0, m_X S_XY(n) = m_Y S_YX(n), where (m_V,m_E,m_F) = (1,3,2). For k ≥ 1 the radius-2k shell counts in destination order (V,E,F) are (6k,6k,0), (2k,10k,8k), and (0,12k,12k) for roots V,E,F, respectively. For k ≥ 0 the radius-(2k+1) counts are (0,12k+6,12k+6), (4k+2,8k+4,4k+2), and (6k+3,6k+3,0), respectively, with the middle coordinate of the edge-root vector replaced by 0 at k=0.",
+    "target": null,
+    "title": "[Formalization] In the triangular-lattice simplex-inclusion graph, let S_XY(n) count simplices of class Y at distance n from a fixed class-X si… | No DOI | Revision 36, Crossrefs (`A298040.seq` line 18); the type-resolved, three-root statement is not posed",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://oeis.org/A298036\n- Source location: Revision 44, Comments, Formula and Crossrefs (`A298036.seq` lines 6–7, 13–15 and 17).\n- Note location: Corollary 2 and the following paragraph.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2 and the following paragraph., verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At a lattice-vertex root of the triangular-lattice simplex-inclusion graph, a(0)=1, a(n)=6n for positive even n, and a(n)=12n for positive odd… | No DOI | Revision 44, Comments, Formula and Crossrefs (`A298036.seq` lines 6–7, 13–15 and 17).” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "This would supply the third root identity alongside the two pinned Lean identities.",
+    "references": [
+      "https://oeis.org/A298036"
+    ],
+    "request": 943,
+    "request_kind": "formalization",
+    "source_digest": "811016806cb02bf499f101994e500b6b377913ec4e2a1ddc909d8606f2186dab",
+    "state": "preparing",
+    "statement": "At a lattice-vertex root of the triangular-lattice simplex-inclusion graph, a(0)=1, a(n)=6n for positive even n, and a(n)=12n for positive odd n. The shell series is (1+12x+10x²+12x³+x⁴)/(1−x²)²; the ball series is that fraction divided by 1−x.",
+    "target": null,
+    "title": "[Formalization] At a lattice-vertex root of the triangular-lattice simplex-inclusion graph, a(0)=1, a(n)=6n for positive even n, and a(n)=12n for positive odd… | No DOI | Revision 44, Comments, Formula and Crossrefs (`A298036.seq` lines 6–7, 13–15 and 17).",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- Public source: https://files.ele-math.com/articles/jmi-16-62.pdf\n- Source location: Conjecture 4.1, p. 920; Theorem 1.1, p. 917; Section 4, pp. 919–920.\n- Note location: Theorem 1; Corollaries 4 and 5 (image assertions); equations (5) and (12)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1; Corollaries 4 and 5 (image assertions); equations (5) and (12), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integer p≥1, k>0, n≥2 and strictly majorized positive integer tuples a≺b of length n, put C=∏a_i!/∏b_i! and Q=∏ψ_(p,k)^(a_i)/∏ψ_(p,k)^(… | DOI:10.7153/jmi-2022-16-62 | Conjecture 4.1, p. 920; Theorem 1.1, p. 917; Section 4, pp. 919–920.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Extends the neighboring-order Lean result to arbitrary majorization and gives the attained-minimum image.",
+    "references": [
+      "https://doi.org/10.7153/jmi-2022-16-62",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf"
+    ],
+    "request": 944,
+    "request_kind": "formalization",
+    "source_digest": "9986af86e8d028a999f4df689598478c8ef248b4792ee12292f917280d97b479",
+    "state": "preparing",
+    "statement": "For integer p≥1, k>0, n≥2 and strictly majorized positive integer tuples a≺b of length n, put C=∏a_i!/∏b_i! and Q=∏ψ_(p,k)^(a_i)/∏ψ_(p,k)^(b_i), with ψ_(p,k)(x)=log(pk)/k−Σ_(j=0)^p 1/(x+jk). Then 0<Q(x)<C for x>0, both endpoint limits equal C, Q fails both weak monotonicities, and its image is [M,C) with attained M∈(0,C). Equal rearrangements give Q=1. For a=(m,m,m,m) and b=(m−3,m−1,m+1,m+3), m≥4, C=(m−2)(m−1)m²/((m+1)²(m+2)(m+3)).",
+    "target": null,
+    "title": "[Formalization] For integer p≥1, k>0, n≥2 and strictly majorized positive integer tuples a≺b of length n, put C=∏a_i!/∏b_i! and Q=∏ψ_(p,k)^(a_i)/∏ψ_(p,k)^(… | DOI:10.7153/jmi-2022-16-62 | Conjecture 4.1, p. 920; Theorem 1.1, p. 917; Section 4, pp. 919–920.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2507.10954v1\n- Public source: https://arxiv.org/abs/2507.10954v1\n- Source location: Theorem 2, p. 3, gives the weighted upper bound; the image statement extends the equal-shift posing problem.\n- Note location: Corollary 2, weighted-shift statement",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, weighted-shift statement, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For 0=d_0<⋯<d_q, q≥1, and w_j>0, set T_r(x)=(−1)^(r+1)r!Σ_j w_j(x+d_j)^(−r−1) for positive integer r. For any strictly majorize… | No DOI | Theorem 2, p. 3, gives the weighted upper bound; the image statement extends the equal-shift posing ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned source has no weighted-shift result.",
+    "references": [
+      "https://arxiv.org/abs/2507.10954v1"
+    ],
+    "request": 945,
+    "request_kind": "formalization",
+    "source_digest": "ed134efccf00107f880488a5ba82f36c75563dd24d3ae0d5704a88d07d68c5d5",
+    "state": "preparing",
+    "statement": "For 0=d_0<⋯<d_q, q≥1, and w_j>0, set T_r(x)=(−1)^(r+1)r!Σ_j w_j(x+d_j)^(−r−1) for positive integer r. For any strictly majorized equal-length positive integer pair a≺b, the corresponding quotient is strictly between 0 and C, tends to C at both endpoints, is neither weakly monotone, and has image [M,C) with an attained positive minimum. Equal rearrangements give 1.",
+    "target": null,
+    "title": "[Formalization] For 0=d_0<⋯<d_q, q≥1, and w_j>0, set T_r(x)=(−1)^(r+1)r!Σ_j w_j(x+d_j)^(−r−1) for positive integer r. For any strictly majorize… | No DOI | Theorem 2, p. 3, gives the weighted upper bound; the image statement extends the equal-shift posing ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- Public source: https://files.ele-math.com/articles/jmi-16-62.pdf\n- Source location: Definition (1.5), p. 916, and Conjecture 4.1, p. 920; the tail is a refinement.\n- Note location: Corollary 2, equation (7)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, equation (7), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For finite integer p≥1, k>0 and strictly majorized equal-length positive integer tuples, Q_(a;b,p,k)(x)=Q_(a;b,p,1)(x/k), so M i… | DOI:10.7153/jmi-2022-16-62 | Definition (1.5), p. 916, and Conjecture 4.1, p. 920; the tail is a refinement.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the spacing invariance and positive quadratic approach to the endpoint beyond the Lean endpoint limits.",
+    "references": [
+      "https://doi.org/10.7153/jmi-2022-16-62",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf"
+    ],
+    "request": 946,
+    "request_kind": "formalization",
+    "source_digest": "091d23675840f75d12c3f14467edcd772dee85a1cf2033f80d83797e97f19e0e",
+    "state": "preparing",
+    "statement": "For finite integer p≥1, k>0 and strictly majorized equal-length positive integer tuples, Q_(a;b,p,k)(x)=Q_(a;b,p,1)(x/k), so M is independent of k, and lim_(x→∞) x²(1−Q/C)=k²p(p+2)(Σb_i²−Σa_i²)/24>0.",
+    "target": null,
+    "title": "[Formalization] For finite integer p≥1, k>0 and strictly majorized equal-length positive integer tuples, Q_(a;b,p,k)(x)=Q_(a;b,p,1)(x/k), so M i… | DOI:10.7153/jmi-2022-16-62 | Definition (1.5), p. 916, and Conjecture 4.1, p. 920; the tail is a refinement.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- Public source: https://files.ele-math.com/articles/jmi-16-62.pdf\n- Source location: Remark 1.1, p. 917, and Conjecture 4.1, p. 920.\n- Note location: Corollary 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For k>0 and strictly majorized equal-length positive integer tuples, D=∏(a_i−1)!/∏(b_i−1)!<C, lim_(p→∞)lim_(x→∞)Q=C, and lim_(x→∞)lim_(p→∞)Q=D. | DOI:10.7153/jmi-2022-16-62 | Remark 1.1, p. 917, and Conjecture 4.1, p. 920.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the infinite-cutoff comparison and the order dependence of the limits.",
+    "references": [
+      "https://doi.org/10.7153/jmi-2022-16-62",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf"
+    ],
+    "request": 947,
+    "request_kind": "formalization",
+    "source_digest": "6191b618e5fa76e17527a56ec11dcf58b6c6df683e0650ef2aeb7ba44fc2aa35",
+    "state": "preparing",
+    "statement": "For k>0 and strictly majorized equal-length positive integer tuples, D=∏(a_i−1)!/∏(b_i−1)!<C, lim_(p→∞)lim_(x→∞)Q=C, and lim_(x→∞)lim_(p→∞)Q=D.",
+    "target": null,
+    "title": "[Formalization] For k>0 and strictly majorized equal-length positive integer tuples, D=∏(a_i−1)!/∏(b_i−1)!<C, lim_(p→∞)lim_(x→∞)Q=C, and lim_(x→∞)lim_(p→∞)Q=D. | DOI:10.7153/jmi-2022-16-62 | Remark 1.1, p. 917, and Conjecture 4.1, p. 920.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- Public source: https://files.ele-math.com/articles/jmi-16-62.pdf\n- Source location: Yin (2022), Theorem 1.1 and Conjecture 4.1; for the four-factor witness, Yin et al. (2018), Theorem 1.4, DOI 10.1186/s13660-018-1844-2.\n- Note location: Equations (11) and (13)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Equations (11) and (13), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] At p=k=1, with a=(2,2), b=(1,3), Q(1)=54/85 and Q(2)=2450/3783, with difference 3968/321555>0. At the same … | DOI:10.7153/jmi-2022-16-62 | Yin (2022), Theorem 1.1 and Conjecture 4.1; for the four-factor witness, Yin et al. (2018), Theorem ” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives separately checkable exact rational witnesses; the Lean negation uses an endpoint argument.",
+    "references": [
+      "https://doi.org/10.7153/jmi-2022-16-62",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf"
+    ],
+    "request": 948,
+    "request_kind": "formalization",
+    "source_digest": "fea517e4002160c0b6a08874bfe61da30be1391cd5ac149733ba3dd73e36aca1",
+    "state": "preparing",
+    "statement": "At p=k=1, with a=(2,2), b=(1,3), Q(1)=54/85 and Q(2)=2450/3783, with difference 3968/321555>0. At the same p,k with a=(4,4,4,4), b=(1,3,5,7), Q(1)=18974736/248486875<3660250000/47717711587=Q(2).",
+    "target": null,
+    "title": "[Formalization] At p=k=1, with a=(2,2), b=(1,3), Q(1)=54/85 and Q(2)=2450/3783, with difference 3968/321555>0. At the same … | DOI:10.7153/jmi-2022-16-62 | Yin (2022), Theorem 1.1 and Conjecture 4.1; for the four-factor witness, Yin et al. (2018), Theorem ",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- Public source: https://files.ele-math.com/articles/jmi-16-62.pdf\n- Source location: Lemma 2.2, p. 917; also Yin et al. (2018), Lemma 2.6, p. 6.\n- Note location: Proposition 6",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Proposition 6, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integer p≥1, k>0 and integer r≥1, lim_(x→0+) x^(r+1)ψ_(p,k)^(r)(x)=(−1)^(r+1)r!. | DOI:10.7153/jmi-2022-16-62 | Lemma 2.2, p. 917; also Yin et al. (2018), Lemma 2.6, p. 6.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Combines the derivative formula and normalized limit into the exact correction to the printed endpoint.",
+    "references": [
+      "https://doi.org/10.7153/jmi-2022-16-62",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf"
+    ],
+    "request": 949,
+    "request_kind": "formalization",
+    "source_digest": "949aaf92e289df8e3bbd452b7ba6965ada6a5b6adbe9a2b8eb04f3b7bd28e2b2",
+    "state": "preparing",
+    "statement": "For integer p≥1, k>0 and integer r≥1, lim_(x→0+) x^(r+1)ψ_(p,k)^(r)(x)=(−1)^(r+1)r!.",
+    "target": null,
+    "title": "[Formalization] For integer p≥1, k>0 and integer r≥1, lim_(x→0+) x^(r+1)ψ_(p,k)^(r)(x)=(−1)^(r+1)r!. | DOI:10.7153/jmi-2022-16-62 | Lemma 2.2, p. 917; also Yin et al. (2018), Lemma 2.6, p. 6.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- Public source: https://files.ele-math.com/articles/jmi-16-62.pdf\n- Source location: Theorem 1.1, p. 917, and Conjecture 4.1, p. 920, define the quotient; uniqueness and the sharp minimum are refinements.\n- Note location: Theorem 7 and equation (14)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 7 and equation (14), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For p=1, k>0 and integers R>u≥v>S≥1 with u+v=R+S, the quotient for a=(u,v), b=(R,S) is strictly decreasing … | DOI:10.7153/jmi-2022-16-62 | Theorem 1.1, p. 917, and Conjecture 4.1, p. 920, define the quotient; uniqueness and the sharp minim” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Adds a unique-minimum theorem and an exact optimal value, not implied by the Lean endpoint argument.",
+    "references": [
+      "https://doi.org/10.7153/jmi-2022-16-62",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf"
+    ],
+    "request": 950,
+    "request_kind": "formalization",
+    "source_digest": "836742037b74dad9f392d1f7f9ce86256d5fceebcc090cba4c193c465afbefce",
+    "state": "preparing",
+    "statement": "For p=1, k>0 and integers R>u≥v>S≥1 with u+v=R+S, the quotient for a=(u,v), b=(R,S) is strictly decreasing on (0,x_*) and strictly increasing on (x_*,∞) for a unique x_*>0. For (u,v)=(2,2), (R,S)=(3,1), x_*=k(√(3+2√3)−1)/2 and min Q=(3−√3)/2.",
+    "target": null,
+    "title": "[Formalization] For p=1, k>0 and integers R>u≥v>S≥1 with u+v=R+S, the quotient for a=(u,v), b=(R,S) is strictly decreasing … | DOI:10.7153/jmi-2022-16-62 | Theorem 1.1, p. 917, and Conjecture 4.1, p. 920, define the quotient; uniqueness and the sharp minim",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.1186/s13660-018-1844-2\n- Public source: https://link.springer.com/content/pdf/10.1186/s13660-018-1844-2.pdf\n- Source location: Conjecture 4.1 and Remark 4.1, p. 11; prior correction: Matejíčka (2018), DOI 10.1186/s13660-018-1936-z, Section 3.1, Remark 1.\n- Note location: Corollary 8 and equation (15)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 8 and equation (15), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integer p≥1 and k>0, put G(x)=ψ_(p,k)(x)+log(exp(1/x−1/(x+(p+1)k))−1), and U=ψ_(p,k)(k). Then G(0+)=… | DOI:10.1186/s13660-018-1844-2 | Conjecture 4.1 and Remark 4.1, p. 11; prior correction: Matejíčka (2018), DOI 10.1186/s13660-018-193” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the related digamma correction and its precise image; the pinned declarations do not cover this function.",
+    "references": [
+      "https://doi.org/10.1186/s13660-018-1844-2",
+      "https://link.springer.com/content/pdf/10.1186/s13660-018-1844-2.pdf"
+    ],
+    "request": 951,
+    "request_kind": "formalization",
+    "source_digest": "30856471f9b3b534e0a45c24e6434b4f3ba0e148e0c3b7828cea22b688f1eb72",
+    "state": "preparing",
+    "statement": "For integer p≥1 and k>0, put G(x)=ψ_(p,k)(x)+log(exp(1/x−1/(x+(p+1)k))−1), and U=ψ_(p,k)(k). Then G(0+)=U, G′(0+)=k^(−2)Σ_(j=1)^(p+1)j^(−2)>0, and G(x)→−∞ as x→∞. It is neither weakly monotone and has an attained maximum H>U with image (−∞,H].",
+    "target": null,
+    "title": "[Formalization] For integer p≥1 and k>0, put G(x)=ψ_(p,k)(x)+log(exp(1/x−1/(x+(p+1)k))−1), and U=ψ_(p,k)(k). Then G(0+)=… | DOI:10.1186/s13660-018-1844-2 | Conjecture 4.1 and Remark 4.1, p. 11; prior correction: Matejíčka (2018), DOI 10.1186/s13660-018-193",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.7153/jmi-2022-16-62\n- arXiv: https://arxiv.org/abs/2507.10954v1\n- Public source: https://arxiv.org/abs/2507.10954v1\n- Source location: Yang (2025), Theorem 2, p. 3, with θ=1; Yin (2022), inequality (1.10), p. 917, and Section 4, p. 919.\n- Note location: Section 2, The lower bound survives, equation (8)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, The lower bound survives, equation (8), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For integer p≥1, k>0 and strictly majorized equal-length positive integer tuples a≺b, Q(x)>D=∏(a_i−1)!/∏(b_… | DOI:10.7153/jmi-2022-16-62 | Yang (2025), Theorem 2, p. 3, with θ=1; Yin (2022), inequality (1.10), p. 917, and Section 4, p. 919” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Separates the valid lower bound from the false monotonicity and image assertions; no pinned declaration proves this bound.",
+    "references": [
+      "https://arxiv.org/abs/2507.10954v1",
+      "https://doi.org/10.7153/jmi-2022-16-62"
+    ],
+    "request": 952,
+    "request_kind": "formalization",
+    "source_digest": "1fa36fb0f341b2f585218803c0b3baed756b4ffd7e91ae773bafb596fe3f32bc",
+    "state": "preparing",
+    "statement": "For integer p≥1, k>0 and strictly majorized equal-length positive integer tuples a≺b, Q(x)>D=∏(a_i−1)!/∏(b_i−1)! for every x>0, and its attained minimum M satisfies M>D.",
+    "target": null,
+    "title": "[Formalization] For integer p≥1, k>0 and strictly majorized equal-length positive integer tuples a≺b, Q(x)>D=∏(a_i−1)!/∏(b_… | DOI:10.7153/jmi-2022-16-62 | Yang (2025), Theorem 2, p. 3, with θ=1; Yin (2022), inequality (1.10), p. 917, and Section 4, p. 919",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- Peng Gao · 2010-12-02 · arXiv:1012.0387v1, Theorem 1.2(2)(a), p. 2, and Section 3.. The two-factor divided-difference bound and limit at infinity specialize to the finite quotient. Together with finite strictness and the zero-endpoint limit, they imply the two-factor correction.\n  https://arxiv.org/abs/1012.0387v1\n- Peng Gao · 2019-08-20 · Journal of Inequalities and Applications 2019:218, Theorem 1.1(2)(a), pp. 2–3.. Journal counterpart of the same divided-difference antecedent, not a separate discovery.\n  https://doi.org/10.1186/s13660-019-2172-x\n- Zhen-Hang Yang and Jing-Feng Tian · 2023-04-27 · Applicable Analysis and Discrete Mathematics 17(1), pp. 138–158, Theorem 5(ii), p. 142; Lemma 10 and Remark 11, p. 143.. The arbitrary-product majorization bound, equal endpoint limits and failure of monotonicity specialize at shift p+1, argument x/k and orders a_i+1,b_i+1; finite strictness excludes constant cases.\n  https://doi.org/10.2298/AADM210630007Y",
+    "gaps": [
+      {
+        "code": "credit_review",
+        "detail": "Audit the cited earlier result and credit; this attribution request is not a new proof target."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1012.0387v1",
+      "https://doi.org/10.1186/s13660-019-2172-x",
+      "https://doi.org/10.2298/AADM210630007Y",
+      "https://files.ele-math.com/articles/jmi-16-62.pdf",
+      "https://github.com/the-omega-institute/trureturing/blob/c15bee0e5b7c49861cea51efc810a606dcceadf5/D5/S3/Analytic/SeriesInequalities/YinPolygammaMajorizationRefutation.lean"
+    ],
+    "request": 953,
+    "request_kind": "attribution_review",
+    "source_digest": "4025e1c11b129e2b6dd68aa43e8e5934f7e1f3d9e44062edeedb7f5ddd84700d",
+    "state": "preparing",
+    "statement": "For finite positive integer p, real k>0 and strictly majorized positive integer tuples a≺b of equal length, let ψ_(p,k)(x)=log(pk)/k−Σ_(j=0)^p 1/(x+jk) and Q=∏ψ_(p,k)^(a_i)/∏ψ_(p,k)^(b_i). Conjecture 4.1 asserts that Q decreases on (0,∞) onto (D,C), where D=∏(a_i−1)!/∏(b_i−1)! and C=∏a_i!/∏b_i!.",
+    "target": null,
+    "title": "[Prior work] For finite positive integer p, real k>0 and strictly majorized positive integer tuples a≺b of equal length, let ψ_(p,k)… | Li Yin, Journal of Mathematical Inequalities 16(3) (2022), pp. 915–921, Conjecture 4.1, p. 920; definition (1.5), p. 91…",
+    "translations": {}
   }
 ]
