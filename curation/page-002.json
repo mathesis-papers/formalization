@@ -118,11 +118,11 @@
   },
   {
     "basis": "existing_admitted_target",
-    "contribution": "Formalize the written proof of Corollary 5. This excludes one proposed Pell-prime candidate; it does not settle whether the sequence has infinitely many prime terms. Preserve the paper's attribution to Greathouse (2016) for the stronger prior exclusion and Andrews (2019) for the explicit factor, as well as Haobo Ma and Wenlin Zhang for the note.",
-    "credit": "Formalize the written proof of Corollary 5. This excludes one proposed Pell-prime candidate; it does not settle whether the sequence has infinitely many prime terms. Preserve the paper's attribution to Greathouse (2016) for the stronger prior exclusion and Andrews (2019) for the explicit factor, as well as Haobo Ma and Wenlin Zhang for the note.",
+    "contribution": "Formalize the written Corollary 5: establish positivity and strict increase for the original natural-number recurrence so subtraction agrees with integer subtraction; connect w_e=r_(2^e) to w_0=2 and w_(e+1)=2w_e^2-1; replay the 17 residues modulo 1310719 through e=16; and combine divisibility with 1<1310719<r_16=708158977<r_65536 to prove all four fixed clauses. A contribution needs the independent proof checker; this reading supplies no Lean proof or proof credit.",
+    "credit": "Haobo Ma and Wenlin Zhang present this written result and certificate in version 2, Section 2, Corollary 5 (DOI 10.5281/zenodo.24058057). Greathouse (2016) had already excluded the candidate by a stronger search bound; the explicit factor is due to T. Andrews (2019). Preserve those prior attributions and existing formal authorship. The scope is the single candidate r_65536; existence or infinitude of further Pell primes and Greathouse’s stronger bound are outside this target.",
     "gaps": [],
     "known_evidence": "Compared with shared request #97 and Corollary 5 and its proof at the pinned source. The recurrence, indices, constants, proper-factor inequalities and compositeness match. The conclusion does not merely prove a residue of a separately defined doubling sequence: a proof must connect its certificate to the original recurrence. Rechecked version 2, Section 2, Corollaries 4–5, PDF pp. 3–4, including the proper-factor bound and prior attributions on p. 4. Independent direct recurrence and doubling computations agree at all 17 powers-of-two indices and give residue zero modulo 1310719. The concrete bound 1 < 1310719 < r[16] = 708158977 < r[65536] confirms the strict inequalities. These finite checks support the source reading; the requested Lean proof still must establish all four clauses.",
-    "motivation": "An explicit proper factor rules out this Pell-prime candidate. Connect the modular certificate to the original recurrence and prove the strict factor bound; zero residue alone does not prove compositeness.",
+    "motivation": "The factor excludes one proposed Pell-prime candidate with a short finite certificate. Its reusable mathematical value is the bridge from modular computation back to the original second-order recurrence, together with the strict bounds that make a divisor proper; a residue calculation for a separately defined doubling sequence would leave that bridge unproved.",
     "references": [
       "https://doi.org/10.5281/zenodo.24058057",
       "https://github.com/mathesis-papers/a320043-square-values-refutation",
@@ -136,7 +136,14 @@
     "statement": "Let $r_0=1$, $r_1=2$, and $r_{j+2}=4r_{j+1}-r_j$. Prove $1310719\\mid r_{65536}$ and $1<1310719<r_{65536}$, and hence that $r_{65536}$ is composite.",
     "target": "request-97",
     "title": "[Formalization] Factor excluding the proposed Pell-prime candidate | DOI:10.5281/zenodo.24058057 | Corollary 5, Section 2, PDF page 3",
-    "translations": {}
+    "translations": {
+      "zh": {
+        "contribution": "将已有推论 5 的书面证明形式化：先从原自然数递推证明各项为正且严格递增，说明自然数减法不会截断；再证明 w_e=r_{2^e}（即 r 的下标为 2ᵉ）满足 w₀=2、wₑ₊₁=2wₑ²−1，核对模 1310719 从 e=0 到 e=16 的全部 17 个余数。最后结合 1<1310719<r₁₆=708158977<r₆₅₅₃₆，得到真因子并推出非素，完成固定命题的四项结论。贡献仍需独立证明检查；本阅读材料没有给出 Lean 证明，也不授予证明积分或署名。",
+        "credit": "Haobo Ma 与 Wenlin Zhang 的论文第二版第 2 节推论 5（DOI 10.5281/zenodo.24058057）给出该书面结果及证书。Greathouse 在 2016 年已用更强的搜索界排除了此候选项；显式因子 1310719 归于 T. Andrews（2019）。须保留这些先前贡献及已有形式化作者的署名。本目标只处理 r₆₅₅₃₆ 这一个候选项，不判断是否存在更多或无穷多个 Pell 素数，也不形式化 Greathouse 的更强搜索界。",
+        "motivation": "一个短的有限同余证书就能排除这个拟议的 Pell 素数候选项。形式化的可复用价值在于把模运算准确连接回原来的二阶递推，并用严格界保证所得因子是真因子；只计算另行定义的倍增数列的余数，还没有建立这座递推证明桥梁。",
+        "statement": "定义自然数数列 r₀=1、r₁=2，并对每个自然数 j 令 rⱼ₊₂=4rⱼ₊₁−rⱼ。证明 1310719 整除 r₆₅₅₃₆，且 1<1310719<r₆₅₅₃₆，因此 r₆₅₅₃₆ 不是素数。这四项分别是整除性、因子大于 1、因子严格小于该项，以及该项非素；全部都必须证明。"
+      }
+    }
   },
   {
     "basis": "canonical_issue_text",
@@ -3691,48 +3698,6 @@
     "statement": "For fixed n≥1 let X be a measurable nonnegative-real readiness vector on a probability space, with any joint law. Compare measurable complete policies on the same realization, allowing extra policy randomness on an enlarged probability space. Using the pathwise optimum P from Theorem 1, prove for every α≥0:\nC_greedy(X)=P(X)≤C_H(X) almost surely,\nE[exp(−α C_greedy(X))] ≥ E[exp(−α C_H(X))].\nIf costs are integrable, also E[C_greedy(X)]≤E[C_H(X)]. No independence or identical distribution is assumed; exponential variables lie in [0,1], so their expectations require no cost moment assumption. Include α=0 and n=1. Reuse the real pathwise result requested for Theorem 1; the remaining work is the measurable policy/cost formulation and expectation monotonicity, not a duplicate merge construction. Scope is the deterministic instantaneous fixed-readiness recurrence, not optimized secret-key rates across distribution schemes.\n\n\nDOI:10.5281/zenodo.23904476 | Corollary 2 (Section 3)\n\n- Book and chapter: the public source PDF above, Corollary 2 (Section 3); planned bilingual `statements.md`, environment `cor-attenuation`.\n- Use: explain the exact source result with its complete written proof, distinguish it from the narrower natural-number Lean theorem, and expose the remaining formalization.\n- Exact statement to formalize: the statement in “Exact remaining statement” above.\n- Lean search: full commit, exact declaration scope and all-state shared-issue search recorded above.",
     "target": null,
     "title": "[Formalization] Pathwise swapping and expected exponential attenuation | DOI:10.5281/zenodo.23904476 | Corollary 2 (Section 3)",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: *Earliest swapping for every chain length: Kamin et al. (2023), Section IV D 1, Eq. (41)*, by Haobo Ma and Wenlin Zhang, version 1.\n- Exact public source: https://doi.org/10.5281/zenodo.23904476 ; PDF: https://zenodo.org/api/records/23904476/files/note-v1.pdf/content ; source archive: https://zenodo.org/api/records/23904476/files/source-v1.zip/content . These public file URLs and metadata were verified before registration.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing?version=1\n- Paper repository: https://github.com/mathesis-papers/10.5281-zenodo.23904475 (authored preview is local; no unpublished chapter is offered as evidence).\n- Attribution: Ma and Zhang supply the written proofs. The original question and recurrence are due to L. Kamin, E. Shchukin, F. Schmidt and P. van Loock, Physical Review Research 5, 023086 (2023), DOI:10.1103/PhysRevResearch.5.023086, Section IV D 1, Eqs. (38)–(41). K. Goodenough, T. Coopmans and D. Towsley, Quantum 9, 1744 (2025), DOI:10.22331/q-2025-05-15-1744, Section 3.1, give the related roughness and endpoint exponent; normalization is twice the potential below. This registration does not claim ownership of their mathematics.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      }
-    ],
-    "known_evidence": "Inspected the full source and frozen declaration state at commit `8a24ea4e79de962725aab9d9b49cc605fcc211d8`:\nhttps://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Optimization/SwapEarliestDephasingOptimality.lean\n\nThe public `result` proves that every complete `IsGreedyRun` on `List ℕ` has `runCost = dstar`. Private potential lemmas are also natural-number statements with integer-valued potential. Reuse this construction and proof mechanism; do not re-request natural-number greedy optimality. The module and its frozen state were inspected, together with the pinned public tree for swap/dephasing/attenuation/geometric modules. No matching broader result was identified in that search. All 182 existing open/closed issue summaries were inspected, with additional all-state searches for swapping, dephasing and the exact version DOI; no overlapping request was found.\n\nContributors should use a focused branch in their own fork and submit directly to upstream `dev` under its existing admission and review rules. This issue is the canonical coordination point; GitHub activity does not issue a platform verification receipt or credit.\n\nOnly the potential identity on natural-number readiness vectors is needed. Reuse and expose the existing private `dstar_potential` at the linked pin, or reuse the corresponding identity from https://github.com/the-omega-institute/trureturing-requests/issues/183. The geometric expectation calculation need not wait for the real-domain extension or the exponential attenuation corollary.",
-    "motivation": "explain the exact source result with its complete written proof, distinguish it from the narrower natural-number Lean theorem, and expose the remaining formalization.",
-    "references": [
-      "https://doi.org/10.5281/zenodo.23904476",
-      "https://github.com/mathesis-papers/10.5281-zenodo.23904475",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/183",
-      "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Optimization/SwapEarliestDephasingOptimality.lean",
-      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing?version=1",
-      "https://zenodo.org/api/records/23904476/files/note-v1.pdf/content",
-      "https://zenodo.org/api/records/23904476/files/source-v1.zip/content"
-    ],
-    "request": 185,
-    "request_kind": "formalization",
-    "source_digest": "b843b632ce4cc4e9d79ddfa063d45b2aa157a1e78e9a5200c97ce95645305382",
-    "state": "preparing",
-    "statement": "For n≥1 and independent geometric variables X_1,…,X_n on {1,2,…} with common success probability p∈(0,1], put q=1−p. Prove\nE[D*(X)] = Σ_{j=1}^n ((−1)^(j+1) binom(n,j))/(1−q^j) + (n−2)/p − (n−1)/(p(2−p)).\nReuse Theorem 1's potential identity; this does not depend on the exponential attenuation corollary. Required analytic steps: E[max X]=Σ_{k≥0}[1−(1−q^k)^n], finite binomial expansion and convergent geometric series, E[X_i]=1/p, E[min(X_1,X_2)]=1/[p(2−p)], and E[max(X_1,X_2)]=2/p−1/[p(2−p)]. Specify q^0=1 including q=0; establish integrability using max X≤Σ X_i. Check n=1 and p=1 (zero total cost). The existing natural-number optimum theorem is a prerequisite, not new requested mathematics.\n\n\nDOI:10.5281/zenodo.23904476 | Corollary 3 (Section 3)\n\n- Book and chapter: the public source PDF above, Corollary 3 (Section 3); planned bilingual `statements.md`, environment `cor-mean`.\n- Use: explain the exact source result with its complete written proof, distinguish it from the narrower natural-number Lean theorem, and expose the remaining formalization.\n- Exact statement to formalize: the statement in “Exact remaining statement” above.\n- Lean search: full commit, exact declaration scope and all-state shared-issue search recorded above.",
-    "target": null,
-    "title": "[Formalization] Mean optimal swapping cost for independent geometric times | DOI:10.5281/zenodo.23904476 | Corollary 3 (Section 3)",
     "translations": {}
   }
 ]

@@ -2,6 +2,48 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- Paper: *Earliest swapping for every chain length: Kamin et al. (2023), Section IV D 1, Eq. (41)*, by Haobo Ma and Wenlin Zhang, version 1.\n- Exact public source: https://doi.org/10.5281/zenodo.23904476 ; PDF: https://zenodo.org/api/records/23904476/files/note-v1.pdf/content ; source archive: https://zenodo.org/api/records/23904476/files/source-v1.zip/content . These public file URLs and metadata were verified before registration.\n- Mathesis record: https://mathesis-omega-research.apps.chrono-ai.fun/papers/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing?version=1\n- Paper repository: https://github.com/mathesis-papers/10.5281-zenodo.23904475 (authored preview is local; no unpublished chapter is offered as evidence).\n- Attribution: Ma and Zhang supply the written proofs. The original question and recurrence are due to L. Kamin, E. Shchukin, F. Schmidt and P. van Loock, Physical Review Research 5, 023086 (2023), DOI:10.1103/PhysRevResearch.5.023086, Section IV D 1, Eqs. (38)–(41). K. Goodenough, T. Coopmans and D. Towsley, Quantum 9, 1744 (2025), DOI:10.22331/q-2025-05-15-1744, Section 3.1, give the related roughness and endpoint exponent; normalization is twice the potential below. This registration does not claim ownership of their mathematics.",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      }
+    ],
+    "known_evidence": "Inspected the full source and frozen declaration state at commit `8a24ea4e79de962725aab9d9b49cc605fcc211d8`:\nhttps://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Optimization/SwapEarliestDephasingOptimality.lean\n\nThe public `result` proves that every complete `IsGreedyRun` on `List ℕ` has `runCost = dstar`. Private potential lemmas are also natural-number statements with integer-valued potential. Reuse this construction and proof mechanism; do not re-request natural-number greedy optimality. The module and its frozen state were inspected, together with the pinned public tree for swap/dephasing/attenuation/geometric modules. No matching broader result was identified in that search. All 182 existing open/closed issue summaries were inspected, with additional all-state searches for swapping, dephasing and the exact version DOI; no overlapping request was found.\n\nContributors should use a focused branch in their own fork and submit directly to upstream `dev` under its existing admission and review rules. This issue is the canonical coordination point; GitHub activity does not issue a platform verification receipt or credit.\n\nOnly the potential identity on natural-number readiness vectors is needed. Reuse and expose the existing private `dstar_potential` at the linked pin, or reuse the corresponding identity from https://github.com/the-omega-institute/trureturing-requests/issues/183. The geometric expectation calculation need not wait for the real-domain extension or the exponential attenuation corollary.",
+    "motivation": "explain the exact source result with its complete written proof, distinguish it from the narrower natural-number Lean theorem, and expose the remaining formalization.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.23904476",
+      "https://github.com/mathesis-papers/10.5281-zenodo.23904475",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/183",
+      "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Optimization/SwapEarliestDephasingOptimality.lean",
+      "https://mathesis-omega-research.apps.chrono-ai.fun/papers/kamin-shchukin-schmidt-van-loock-2023-swap-earliest-dephasing?version=1",
+      "https://zenodo.org/api/records/23904476/files/note-v1.pdf/content",
+      "https://zenodo.org/api/records/23904476/files/source-v1.zip/content"
+    ],
+    "request": 185,
+    "request_kind": "formalization",
+    "source_digest": "b843b632ce4cc4e9d79ddfa063d45b2aa157a1e78e9a5200c97ce95645305382",
+    "state": "preparing",
+    "statement": "For n≥1 and independent geometric variables X_1,…,X_n on {1,2,…} with common success probability p∈(0,1], put q=1−p. Prove\nE[D*(X)] = Σ_{j=1}^n ((−1)^(j+1) binom(n,j))/(1−q^j) + (n−2)/p − (n−1)/(p(2−p)).\nReuse Theorem 1's potential identity; this does not depend on the exponential attenuation corollary. Required analytic steps: E[max X]=Σ_{k≥0}[1−(1−q^k)^n], finite binomial expansion and convergent geometric series, E[X_i]=1/p, E[min(X_1,X_2)]=1/[p(2−p)], and E[max(X_1,X_2)]=2/p−1/[p(2−p)]. Specify q^0=1 including q=0; establish integrability using max X≤Σ X_i. Check n=1 and p=1 (zero total cost). The existing natural-number optimum theorem is a prerequisite, not new requested mathematics.\n\n\nDOI:10.5281/zenodo.23904476 | Corollary 3 (Section 3)\n\n- Book and chapter: the public source PDF above, Corollary 3 (Section 3); planned bilingual `statements.md`, environment `cor-mean`.\n- Use: explain the exact source result with its complete written proof, distinguish it from the narrower natural-number Lean theorem, and expose the remaining formalization.\n- Exact statement to formalize: the statement in “Exact remaining statement” above.\n- Lean search: full commit, exact declaration scope and all-state shared-issue search recorded above.",
+    "target": null,
+    "title": "[Formalization] Mean optimal swapping cost for independent geometric times | DOI:10.5281/zenodo.23904476 | Corollary 3 (Section 3)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- Exact source: https://doi.org/10.5281/zenodo.23904464 (version 2), Theorem 1, Sections 2–3.\n- Public source archive: https://zenodo.org/api/records/23904464/files/source-v2.zip/content .\n- Authors: Haobo Ma (Chrono AI, Singapore); Wenlin Zhang (NUS and Chrono AI, Singapore).\n- Posing work: M. Consiglio, T. J. G. Apollaro and M. Wieśniak, Variational approach to the quantum separability problem, DOI:10.1103/PhysRevA.106.062413.\n- Inspected pin: 8a24ea4e79de962725aab9d9b49cc605fcc211d8. Source: https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/Quantum/Entanglement/GeometricMeasure/XMemsClosestSeparableShapeRefutation.lean . The public result proves the negation of the universal low-branch closest-shape conjecture; its private lemmas prove the rational witness and restricted lower bound. It does not state this requested complete result. The pinned quantum-entanglement source inventory, relevant frozen declaration list and blueprint were inspected; searches included X-MEMS, closest separable, corner coherence, PPT, full separability, attainment and limit. The local lock is not treated as a complete library inventory.\n- Deduplication: inspected all 185 current open and closed shared issues, including DOI, author, shape, cutwise-separability and coherence searches; no matching mathematical task found.\n\n### Source registered through Mathesis\n\n- Paper: Refuting the X-MEMS closest-separable-state conjecture in arXiv:2209.01430v2, Appendix A, Eq. (A11), by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.23904464, Theorem 1, Sections 2–3.\n- Mathesis record: https://github.com/mathesis-papers/10.5281-zenodo.23904463/blob/main/paper.json (version 2).\n- Paper repository: https://github.com/mathesis-papers/10.5281-zenodo.23904463 .\n- Use: the bilingual explanation preserves this manuscript-proved result and its precise remaining formalization scope.\n\n\nDOI:10.5281/zenodo.23904464 | Theorem 1, Sections 2–3\n\n- Book and chapter: public version source archive linked above, environment `thm-main` in the authored explanation. The local explanation is not cited as published evidence.\n- Use: explain attainment of the restricted x-mems distance minimum with its complete proof.\n- Exact statement to formalize: the mathematical scope above; reuse the named existing prerequisites.\n- Lean search: full pin 8a24ea4e79de962725aab9d9b49cc605fcc211d8, source linked above; exact public negation differs from this manuscript result as described above.\n\nContributors should coordinate here, work in a focused contributor fork and submit directly to upstream trureturing dev under existing admission and review rules. This registration changes no verification receipt or platform credit.",
     "gaps": [
       {
@@ -3989,86 +4031,6 @@
     "statement": "For j>=1, C_j mod4 is 1, 2 or 0 according as s_2(j+1) is 1, 2 or >=3. Consequently for j>=2, A_j mod20 is respectively 11, 6 or 16; A_1=1.",
     "target": null,
     "title": "[Formalization] For j>=1, C_j mod4 is 1, 2 or 0 according as s_2(j+1) is 1, 2 or >=3. Consequently for j>=2, A_j mod20 is respectively 11… | DOI:10.1016/j.ejc.2007.06.019 | Eu–Liu–Yeh, Theorem 2.3, p.1452; the A_j consequence also uses the note’s Theorem 1",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/abs/2610.29846v1\n- Source location: Proposition 6.1, p.46; earlier BKS 2023 Proposition 5, p.9; the stated modular consequences are deduced in the note\n- Note location: Corollary 4, Section 7",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, Section 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every nonempty prescribed 14325 overlap word in {1,2}, let j_1,...,j_a be the lengths in windows of maximal overlap-two blo… | No DOI | Proposition 6.1, p.46; earlier BKS 2023 Proposition 5, p.9; the stated modular consequences are dedu” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Introduces the variable-overlap event and proves its product bridge and arithmetic criteria, beyond the fixed-stride count.",
-    "references": [
-      "https://arxiv.org/abs/2610.29846v1"
-    ],
-    "request": 282,
-    "request_kind": "formalization",
-    "source_digest": "66464975981ef960fd1b87568ac21f2803c8182874d548120f84ae1d6505c8ef",
-    "state": "preparing",
-    "statement": "For every nonempty prescribed 14325 overlap word in {1,2}, let j_1,...,j_a be the lengths in windows of maximal overlap-two blocks and B its literal permutation count. Then B=product_l A_{j_l}, B=1 mod5, B=6^(sum_l(j_l-1)) mod35, and B is 1 mod10 exactly when every j_l+1 is a power of two and 6 mod10 otherwise; moreover 4 does not divide B iff sum_l(s_2(j_l+1)-1)<=1.",
-    "target": null,
-    "title": "[Formalization] For every nonempty prescribed 14325 overlap word in {1,2}, let j_1,...,j_a be the lengths in windows of maximal overlap-two blo… | No DOI | Proposition 6.1, p.46; earlier BKS 2023 Proposition 5, p.9; the stated modular consequences are dedu",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/abs/2610.29846v1\n- Source location: Section 7, item 5, p.47, general separator question; the precise 14325 specialization is not posed there\n- Note location: Corollary 5, Section 7",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, Section 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A comparison poset of any nonempty prescribed 14325 overlap word in {1,2} has a vertex comparable with every vertex and with no… | No DOI | Section 7, item 5, p.47, general separator question; the precise 14325 specialization is not posed t” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Supplies an exact structural classification for this mixed-overlap family and distinguishes it from the still-uncovered general question.",
-    "references": [
-      "https://arxiv.org/abs/2610.29846v1"
-    ],
-    "request": 283,
-    "request_kind": "formalization",
-    "source_digest": "04c58df8805b641d22d146bffbdb75a8c7915d5ab38871f5e3673cf4fc68e9f3",
-    "state": "preparing",
-    "statement": "A comparison poset of any nonempty prescribed 14325 overlap word in {1,2} has a vertex comparable with every vertex and with nonchain lower and upper subposets if and only if at least two maximal overlap-two blocks contain at least two windows. In particular, a pure overlap-two poset has no such separator for every j>=1.",
-    "target": null,
-    "title": "[Formalization] A comparison poset of any nonempty prescribed 14325 overlap word in {1,2} has a vertex comparable with every vertex and with no… | No DOI | Section 7, item 5, p.47, general separator question; the precise 14325 specialization is not posed t",
     "translations": {}
   }
 ]

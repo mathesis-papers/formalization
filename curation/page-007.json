@@ -2,6 +2,47 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- DOI: https://doi.org/10.5281/zenodo.22082106\n- Public source: https://math.colgate.edu/~integers/aa108/aa108.pdf\n- Source location: Theorem 3.1, Equation (3.4), p. 7 gives the adjacent H identity; the affine formula is the note’s specialization.\n- Note location: Theorem 1, Equation (4)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, Equation (4), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For real a>0, t≥0 and integer j≥1, let x_k=(k+a)(1+q+tq²). Then H_x^{j+2,j+1,j}=j(j+1)²(j+2)(2a+j+2)(4a+j+… | DOI:10.5281/zenodo.22082106 | Theorem 3.1, Equation (3.4), p. 7 gives the adjacent H identity; the affine formula is the note’s sp” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Covers the homogeneous difference, which the existing elementary witness does not address.",
+    "references": [
+      "https://doi.org/10.5281/zenodo.22082106",
+      "https://math.colgate.edu/~integers/aa108/aa108.pdf"
+    ],
+    "request": 742,
+    "request_kind": "formalization",
+    "source_digest": "146aba1057f798888b1a8d8a6411fb40f527924501a58bf35afbed784075fe2e",
+    "state": "preparing",
+    "statement": "For real a>0, t≥0 and integer j≥1, let x_k=(k+a)(1+q+tq²). Then H_x^{j+2,j+1,j}=j(j+1)²(j+2)(2a+j+2)(4a+j+3)(1+q+tq²)^4/48, with a strictly positive scalar factor.",
+    "target": null,
+    "title": "[Formalization] For real a>0, t≥0 and integer j≥1, let x_k=(k+a)(1+q+tq²). Then H_x^{j+2,j+1,j}=j(j+1)²(j+2)(2a+j+2)(4a+j+… | DOI:10.5281/zenodo.22082106 | Theorem 3.1, Equation (3.4), p. 7 gives the adjacent H identity; the affine formula is the note’s sp",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- DOI: https://doi.org/10.5281/zenodo.22082106\n- Public source: https://math.colgate.edu/~integers/aa108/aa108.pdf\n- Source location: §5, p. 16 poses the coefficient question; the exact family threshold is the note’s refinement.\n- Note location: Theorem 1 and §3",
     "gaps": [
       {
@@ -7292,47 +7333,6 @@
     "statement": "Let H be the cyclic Steiner triple system of translates of {0,1,4} and {0,2,7} modulo 13. Every doubling and every tripling of H has ordinary burning number at least 6, strictly greater than b(H)=5.",
     "target": null,
     "title": "[Formalization] Let H be the cyclic Steiner triple system of translates of {0,1,4} and {0,2,7} modulo 13. Every doubling and every tripling of H has ordinary burning number at least 6, stric… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p5.1\n- Source location: Section 5, paragraph beginning “Theorems 4.7 and 4.8”\n- Note location: Theorem 2 and Section 4, D1 and D2 rows",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2 and Section 4, D1 and D2 rows, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),o… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Certifies six-round attainment for the cyclic-midpoint and paired-copy doublings.",
-    "references": [
-      "https://arxiv.org/abs/2608.25627v1",
-      "https://arxiv.org/html/2608.25627v1#S5.p5.1"
-    ],
-    "request": 927,
-    "request_kind": "formalization",
-    "source_digest": "6fc7fe0e16bd728943cba2a3f30f4b848ca2bc49c7fdfca2c7e05721e2c7e10e",
-    "state": "preparing",
-    "statement": "For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),overline(k+d)} for k modulo 13 and 1≤d≤6. D2 retains the base blocks and adds {x,x̄,∞} and the three two-barred lifts of every base block.",
-    "target": null,
-    "title": "[Formalization] For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),o… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
     "translations": {}
   }
 ]

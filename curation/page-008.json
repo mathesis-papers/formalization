@@ -2,6 +2,47 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p5.1\n- Source location: Section 5, paragraph beginning “Theorems 4.7 and 4.8”\n- Note location: Theorem 2 and Section 4, D1 and D2 rows",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 2 and Section 4, D1 and D2 rows, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),o… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Certifies six-round attainment for the cyclic-midpoint and paired-copy doublings.",
+    "references": [
+      "https://arxiv.org/abs/2608.25627v1",
+      "https://arxiv.org/html/2608.25627v1#S5.p5.1"
+    ],
+    "request": 927,
+    "request_kind": "formalization",
+    "source_digest": "6fc7fe0e16bd728943cba2a3f30f4b848ca2bc49c7fdfca2c7e05721e2c7e10e",
+    "state": "preparing",
+    "statement": "For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),overline(k+d)} for k modulo 13 and 1≤d≤6. D2 retains the base blocks and adds {x,x̄,∞} and the three two-barred lifts of every base block.",
+    "target": null,
+    "title": "[Formalization] For the cyclic system H above, each of the two order-27 doublings D1 and D2 has ordinary burning number 6. D1 retains the base blocks and adds {k,∞,k̄} and {k,overline(k−d),o… | No DOI | Section 5, paragraph beginning “Theorems 4.7 and 4.8”",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2608.25627v1\n- Public source: https://arxiv.org/html/2608.25627v1#S5.p5.1\n- Source location: Section 5, paragraph beginning “Theorems 4.7 and 4.8”\n- Note location: Theorem 2 and Section 4, Product row",
     "gaps": [
       {
@@ -282,6 +323,126 @@
     "statement": "For continuous convex f:[0,1]→(0,1], gₙ=Bₙf−max|Bₙf−f| converges uniformly to f from below. For the symmetric convex f(x)=1/2+(x−1/2)⁴, B₂f(1/4)−|B₂f(1/2)−f(1/2)|−f(1/4)=1/256>0.",
     "target": null,
     "title": "[Formalization] For continuous convex f:[0,1]→(0,1], gₙ=Bₙf−max|Bₙf−f| converges uniformly to f from below. For the symmetric convex f(x)=1/2+(x−1/2)⁴, B₂f(1/4)−|B₂… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159\n- Source location: Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.\n- Note location: Theorem 1, equations (1)–(2)",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 1, equations (1)–(2), verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Let f:[0,1]→ℝ be convex with M-Lipschitz derivative, M≥0. For integers 1≤n<m and 0≤j≤m, the degree-m coefficient A of Bₙf−Bₘf at j satisfies 0≤A≤(M/… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Captures the exact coefficient bound, sharp threshold, and uniform approximation error.",
+    "references": [
+      "https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159"
+    ],
+    "request": 935,
+    "request_kind": "formalization",
+    "source_digest": "349baf4f0e8ff8ec9613d8a49aa48b9d3ab1d6927b62aabb84fa8618cbc1e78b",
+    "state": "preparing",
+    "statement": "Let f:[0,1]→ℝ be convex with M-Lipschitz derivative, M≥0. For integers 1≤n<m and 0≤j≤m, the degree-m coefficient A of Bₙf−Bₘf at j satisfies 0≤A≤(M/2)(1/n−1/m)j(m−j)/[m(m−1)], with equality at the upper bound for curvature-M quadratics. The least real c uniform over this class making the degree-m coefficients of (Bₘf−c/m)−(Bₙf−c/n) nonnegative is M⌊m²/4⌋/[2m(m−1)]. For c≥M/8, 0≤f−(Bₙf−c/n)≤c/n on [0,1] for all n≥1.",
+    "target": null,
+    "title": "[Formalization] Let f:[0,1]→ℝ be convex with M-Lipschitz derivative, M≥0. For integers 1≤n<m and 0≤j≤m, the degree-m coefficient A of Bₙf−Bₘf at j satisfies 0≤A≤(M/… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159\n- Source location: Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.\n- Note location: Corollary 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For convex f:[0,1]→ℝ with M-Lipschitz derivative, the least common c in Bₙf−c/n for nonnegative degree-2n increments on dyadic doublings starting at… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Gives the exact common dyadic correction and the range restriction for sharpness.",
+    "references": [
+      "https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L157-L159"
+    ],
+    "request": 936,
+    "request_kind": "formalization",
+    "source_digest": "ac27827555c8d40feab757ddc74a0bcb81a33bcc5959de72add0dfbf7b280d15",
+    "state": "preparing",
+    "statement": "For convex f:[0,1]→ℝ with M-Lipschitz derivative, the least common c in Bₙf−c/n for nonnegative degree-2n increments on dyadic doublings starting at dyadic n₀ is Mn₀/[4(2n₀−1)]. It is sharp even for symmetric f:[0,1]→(0,1] if 0<M<8. For a quadratic with curvature M=2a, the single-doubling threshold is an/[2(2n−1)].",
+    "target": null,
+    "title": "[Formalization] For convex f:[0,1]→ℝ with M-Lipschitz derivative, the least common c in Bₙf−c/n for nonnegative degree-2n increments on dyadic doublings starting at… | No DOI | Other Questions, first item after the final ‘Prove or disprove,’ lines 157–159.",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- Public source: https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L46-L52\n- Source location: Main Question, item 1, lines 46–52.\n- Note location: Section 2, lower-polynomial construction paragraph",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Section 2, lower-polynomial construction paragraph, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] If f is convex with M-Lipschitz derivative and 0<f<1 on [0,1], then at every dyadic n≥2 with M/(6n)≤min f, Lₙ=Bₙf−M/(6n) and Uₙ=Bₙf have degree-n coefficients in [0,1], Lₙ≤f≤Uₙ, Uₙ−Lₙ=M/(6n), … | No DOI | Main Question, item 1, lines 46–52.” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the explicit, coefficient-compatible lower and upper approximants for the stated subclass.",
+    "references": [
+      "https://github.com/peteroupc/peteroupc.github.io/blob/ec9ea9783cd27a7169f0bf3e3e344286f14babe3/bernreq.md#L46-L52"
+    ],
+    "request": 937,
+    "request_kind": "formalization",
+    "source_digest": "ab1416d2941e6b698d3cb5857b43b4539835d0a38e9217673ddbf7cbe5bd37ce",
+    "state": "preparing",
+    "statement": "If f is convex with M-Lipschitz derivative and 0<f<1 on [0,1], then at every dyadic n≥2 with M/(6n)≤min f, Lₙ=Bₙf−M/(6n) and Uₙ=Bₙf have degree-n coefficients in [0,1], Lₙ≤f≤Uₙ, Uₙ−Lₙ=M/(6n), and both L₂ₙ−Lₙ and Uₙ−U₂ₙ have nonnegative degree-2n Bernstein coefficients.",
+    "target": null,
+    "title": "[Formalization] If f is convex with M-Lipschitz derivative and 0<f<1 on [0,1], then at every dyadic n≥2 with M/(6n)≤min f, Lₙ=Bₙf−M/(6n) and Uₙ=Bₙf have degree-n coefficients in [0,1], Lₙ≤f≤Uₙ, Uₙ−Lₙ=M/(6n), … | No DOI | Main Question, item 1, lines 46–52.",
     "translations": {}
   }
 ]

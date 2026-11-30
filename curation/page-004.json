@@ -2,6 +2,86 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/abs/2610.29846v1\n- Source location: Proposition 6.1, p.46; earlier BKS 2023 Proposition 5, p.9; the stated modular consequences are deduced in the note\n- Note location: Corollary 4, Section 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, Section 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every nonempty prescribed 14325 overlap word in {1,2}, let j_1,...,j_a be the lengths in windows of maximal overlap-two blo… | No DOI | Proposition 6.1, p.46; earlier BKS 2023 Proposition 5, p.9; the stated modular consequences are dedu” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Introduces the variable-overlap event and proves its product bridge and arithmetic criteria, beyond the fixed-stride count.",
+    "references": [
+      "https://arxiv.org/abs/2610.29846v1"
+    ],
+    "request": 282,
+    "request_kind": "formalization",
+    "source_digest": "66464975981ef960fd1b87568ac21f2803c8182874d548120f84ae1d6505c8ef",
+    "state": "preparing",
+    "statement": "For every nonempty prescribed 14325 overlap word in {1,2}, let j_1,...,j_a be the lengths in windows of maximal overlap-two blocks and B its literal permutation count. Then B=product_l A_{j_l}, B=1 mod5, B=6^(sum_l(j_l-1)) mod35, and B is 1 mod10 exactly when every j_l+1 is a power of two and 6 mod10 otherwise; moreover 4 does not divide B iff sum_l(s_2(j_l+1)-1)<=1.",
+    "target": null,
+    "title": "[Formalization] For every nonempty prescribed 14325 overlap word in {1,2}, let j_1,...,j_a be the lengths in windows of maximal overlap-two blo… | No DOI | Proposition 6.1, p.46; earlier BKS 2023 Proposition 5, p.9; the stated modular consequences are dedu",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/abs/2610.29846v1\n- Source location: Section 7, item 5, p.47, general separator question; the precise 14325 specialization is not posed there\n- Note location: Corollary 5, Section 7",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 5, Section 7, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A comparison poset of any nonempty prescribed 14325 overlap word in {1,2} has a vertex comparable with every vertex and with no… | No DOI | Section 7, item 5, p.47, general separator question; the precise 14325 specialization is not posed t” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Supplies an exact structural classification for this mixed-overlap family and distinguishes it from the still-uncovered general question.",
+    "references": [
+      "https://arxiv.org/abs/2610.29846v1"
+    ],
+    "request": 283,
+    "request_kind": "formalization",
+    "source_digest": "04c58df8805b641d22d146bffbdb75a8c7915d5ab38871f5e3673cf4fc68e9f3",
+    "state": "preparing",
+    "statement": "A comparison poset of any nonempty prescribed 14325 overlap word in {1,2} has a vertex comparable with every vertex and with nonchain lower and upper subposets if and only if at least two maximal overlap-two blocks contain at least two windows. In particular, a pure overlap-two poset has no such separator for every j>=1.",
+    "target": null,
+    "title": "[Formalization] A comparison poset of any nonempty prescribed 14325 overlap word in {1,2} has a vertex comparable with every vertex and with no… | No DOI | Section 7, item 5, p.47, general separator question; the precise 14325 specialization is not posed t",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.29846v1\n- Public source: https://arxiv.org/abs/2610.29846v1\n- Source location: Section 7, item 6, pp.47–48, the seven displayed Catalan classes\n- Note location: Corollary 6, Section 7",
     "gaps": [
       {
@@ -6207,86 +6287,6 @@
     "statement": "For each integer n>=4, the minimum central-edge count over n-point metrics with |C(X)|=3 is 2ceil(n/2), attained at every such n.",
     "target": null,
     "title": "[Formalization] For each integer n>=4, the minimum central-edge count over n-point metrics with |C(X)|=3 is 2ceil(n/2), attained at every such n. | No DOI | Section 4, p. 13, Conjecture 4.2(ii); the exact replacement minimum is proved in the note.",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.11596v1\n- Public source: https://arxiv.org/abs/2610.11596v1\n- Source location: Section 4, p. 13, Conjecture 4.2 motivates the ultrametric-only variant, which is distinguished from its all-metric comparator in the note.\n- Note location: Theorem 4 (thm:ultra), Section 3",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4 (thm:ultra), Section 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer n>=4, the minimum central-edge count over n-point ultrametrics with |C(X)|=3 is 2n-4+ceil(n/2). Equality holds… | No DOI | Section 4, p. 13, Conjecture 4.2 motivates the ultrametric-only variant, which is distinguished from” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Formalizes the sharp ultrametric comparison and its equality criterion.",
-    "references": [
-      "https://arxiv.org/abs/2610.11596v1"
-    ],
-    "request": 437,
-    "request_kind": "formalization",
-    "source_digest": "0240ffd8fa9760a7d841f058e28cd0a9268e4b3c7643e3d364b88edc2a636226",
-    "state": "historical",
-    "statement": "For each integer n>=4, the minimum central-edge count over n-point ultrametrics with |C(X)|=3 is 2n-4+ceil(n/2). Equality holds exactly when the diametrical graph is complete bipartite with part sizes 2 and n-2, and the other positive central distance has exactly ceil(n/2) edges.",
-    "target": null,
-    "title": "[Formalization] For each integer n>=4, the minimum central-edge count over n-point ultrametrics with |C(X)|=3 is 2n-4+ceil(n/2). Equality holds… | No DOI | Section 4, p. 13, Conjecture 4.2 motivates the ultrametric-only variant, which is distinguished from",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.11596v1\n- Public source: https://arxiv.org/abs/2610.11596v1\n- Source location: Section 4, p. 13 provides the central-edge problem; the four-center extension and its complete proof are in Section 4 of the note, not asserted in the posing source.\n- Note location: Theorem 5 (thm:four-center), Equation (3), Section 4",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5 (thm:four-center), Equation (3), Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n>=8, the minimum number of unordered central edges in an n-point ultrametric with |C(X)|=4 is 6n-16-4floor(n… | No DOI | Section 4, p. 13 provides the central-edge problem; the four-center extension and its complete proof” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "Formalizes the four-center sharp bound, including noncentral intermediate distances and all residue classes.",
-    "references": [
-      "https://arxiv.org/abs/2610.11596v1"
-    ],
-    "request": 438,
-    "request_kind": "formalization",
-    "source_digest": "13bf197d48051fa479be56f3e364065f451543df2449add26a9658181367f479",
-    "state": "historical",
-    "statement": "For every integer n>=8, the minimum number of unordered central edges in an n-point ultrametric with |C(X)|=4 is 6n-16-4floor(n/4)+ceil(n/2), attained at every such n; no such ultrametric exists for n<8.",
-    "target": null,
-    "title": "[Formalization] For every integer n>=8, the minimum number of unordered central edges in an n-point ultrametric with |C(X)|=4 is 6n-16-4floor(n… | No DOI | Section 4, p. 13 provides the central-edge problem; the four-center extension and its complete proof",
     "translations": {}
   }
 ]

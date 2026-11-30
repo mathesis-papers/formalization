@@ -2,6 +2,86 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.11596v1\n- Public source: https://arxiv.org/abs/2610.11596v1\n- Source location: Section 4, p. 13, Conjecture 4.2 motivates the ultrametric-only variant, which is distinguished from its all-metric comparator in the note.\n- Note location: Theorem 4 (thm:ultra), Section 3",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 4 (thm:ultra), Section 3, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For each integer n>=4, the minimum central-edge count over n-point ultrametrics with |C(X)|=3 is 2n-4+ceil(n/2). Equality holds… | No DOI | Section 4, p. 13, Conjecture 4.2 motivates the ultrametric-only variant, which is distinguished from” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the sharp ultrametric comparison and its equality criterion.",
+    "references": [
+      "https://arxiv.org/abs/2610.11596v1"
+    ],
+    "request": 437,
+    "request_kind": "formalization",
+    "source_digest": "0240ffd8fa9760a7d841f058e28cd0a9268e4b3c7643e3d364b88edc2a636226",
+    "state": "historical",
+    "statement": "For each integer n>=4, the minimum central-edge count over n-point ultrametrics with |C(X)|=3 is 2n-4+ceil(n/2). Equality holds exactly when the diametrical graph is complete bipartite with part sizes 2 and n-2, and the other positive central distance has exactly ceil(n/2) edges.",
+    "target": null,
+    "title": "[Formalization] For each integer n>=4, the minimum central-edge count over n-point ultrametrics with |C(X)|=3 is 2n-4+ceil(n/2). Equality holds… | No DOI | Section 4, p. 13, Conjecture 4.2 motivates the ultrametric-only variant, which is distinguished from",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.11596v1\n- Public source: https://arxiv.org/abs/2610.11596v1\n- Source location: Section 4, p. 13 provides the central-edge problem; the four-center extension and its complete proof are in Section 4 of the note, not asserted in the posing source.\n- Note location: Theorem 5 (thm:four-center), Equation (3), Section 4",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Theorem 5 (thm:four-center), Equation (3), Section 4, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every integer n>=8, the minimum number of unordered central edges in an n-point ultrametric with |C(X)|=4 is 6n-16-4floor(n… | No DOI | Section 4, p. 13 provides the central-edge problem; the four-center extension and its complete proof” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "Formalizes the four-center sharp bound, including noncentral intermediate distances and all residue classes.",
+    "references": [
+      "https://arxiv.org/abs/2610.11596v1"
+    ],
+    "request": 438,
+    "request_kind": "formalization",
+    "source_digest": "13bf197d48051fa479be56f3e364065f451543df2449add26a9658181367f479",
+    "state": "historical",
+    "statement": "For every integer n>=8, the minimum number of unordered central edges in an n-point ultrametric with |C(X)|=4 is 6n-16-4floor(n/4)+ceil(n/2), attained at every such n; no such ultrametric exists for n<8.",
+    "target": null,
+    "title": "[Formalization] For every integer n>=8, the minimum number of unordered central edges in an n-point ultrametric with |C(X)|=4 is 6n-16-4floor(n… | No DOI | Section 4, p. 13 provides the central-edge problem; the four-center extension and its complete proof",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
     "credit": "- No DOI\n- arXiv: https://arxiv.org/abs/2610.11596v1\n- Public source: https://arxiv.org/abs/2610.11596v1\n- Source location: Conjecture 4.1, Section 4, p. 13; the note supplies the corrected order classification.\n- Note location: Theorem 6 (thm:companion), Section 5",
     "gaps": [
       {
@@ -5629,47 +5709,6 @@
     "statement": "the statement above.",
     "target": null,
     "title": "[Formalization] Correlation and steering budgets for many qubit receivers | DOI:10.5281/zenodo.24405779 | Corollary 5",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "- Paper: Mixed-state extensions and a proof of the Cheng–Milne–Hall–Wiseman (2016) conjecture in Sec. III C, Eq. (36), by Haobo Ma and Wenlin Zhang.\n- Exact source: https://doi.org/10.5281/zenodo.24405779, Corollary 6.\n- Mathesis v2 PDF: https://mathesis-omega-research.apps.chrono-ai.fun/api/v1/collected-papers/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/files/pdf?version=2\n- Paper repository: https://github.com/mathesis-papers/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy\n- Prior question and volume/noise results: Shuming Cheng, Antony Milne, Michael J. W. Hall and Howard M. Wiseman, Phys. Rev. A 94, 042105 (2016), https://doi.org/10.1103/PhysRevA.94.042105. The manuscript also credits earlier correlation complementarity and partial Eq. (36) results.\n\n\nDOI:10.5281/zenodo.24405779 | Corollary 6\n\n- Book and chapter: https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/, v2 bilingual reading, result `local-noise`.\n- Use: Tracks the stability of the geometric conclusions under local noise.\n- Exact statement to formalize: the statement above.\n- Lean search: see pinned comparison above.",
-    "gaps": [
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      }
-    ],
-    "known_evidence": "Inspected `8a24ea4e79de962725aab9d9b49cc605fcc211d8`: [four-qubit source](https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/QuantumStates/FourQubitCorrelationMonogamy.lean), its frozen declaration inventory, and nearby quantum modules indexed by Pauli correlation, monogamy, steering ellipsoid and complementarity. The comparison is targeted, not a claim that all of Lean has been searched.\n\nThe frozen correlation inequality is not a CPTP monotonicity statement, and the related steering-power refutation concerns a different observable and dimension. Formalize the Heisenberg pullback of effects, the affine qubit contraction, and marginal invariance under channels on other sites. This is the existing local-noise theorem of Cheng et al., Sec. IV A, Eqs. (40)–(41), not a new mathematical result.",
-    "motivation": "Tracks the stability of the geometric conclusions under local noise.",
-    "references": [
-      "https://doi.org/10.1103/PhysRevA.94.042105",
-      "https://doi.org/10.5281/zenodo.24405779",
-      "https://github.com/mathesis-papers/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy",
-      "https://github.com/the-omega-institute/trureturing/blob/8a24ea4e79de962725aab9d9b49cc605fcc211d8/D5/S3/QuantumStates/FourQubitCorrelationMonogamy.lean",
-      "https://mathesis-omega-research.apps.chrono-ai.fun/api/v1/collected-papers/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/files/pdf?version=2",
-      "https://papers.trureturing.org/cheng-milne-hall-wiseman-2016-four-qubit-correlation-monogamy/"
-    ],
-    "request": 579,
-    "request_kind": "formalization",
-    "source_digest": "a7a6eb8f34ec7f8fd04dcd1259796b0d795617edeeacbd04c2fc0b238612655d",
-    "state": "preparing",
-    "statement": "the statement above.",
-    "target": null,
-    "title": "[Formalization] Local channel monotonicity of normalized steering volume | DOI:10.5281/zenodo.24405779 | Corollary 6",
     "translations": {}
   }
 ]
