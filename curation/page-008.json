@@ -1360,5 +1360,56 @@
     "target": null,
     "title": "[Formalization] 1 and 2 are consecutive Kalita–Saikia numbers under the definition on p. 4. | No DOI | §2, pp. 5 and 10, Question 19",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Formalize the positive quadrature continuation with its explicit finite prime-power observations, then feed the box transform into the existing cofinal pole-exclusion theorem. Library search found the actual Ramp theorem and its long-window consequence, the Mangoldt logarithmic derivative, and the RH Chebyshev bound. It did not find a criterion for these finite sparse exponential samples or the positive quadrature transfer. The remaining arithmetic problem for an independent RH proof is to establish the stated cofinal one-sided bounds unconditionally. The criterion is proved on paper and awaits Lean checking.\n\nSession: codex resume 01a1d964-a842-77a1-a2e2-e5c64349ed2a\n\n[Positive quadrature and integer rounding](https://github.com/the-omega-institute/trureturing-requests/issues/879#issuecomment-7273403797) · [Lean long-window theorem](https://github.com/the-omega-institute/trureturing/blob/484700878a6edd7bbe040a44bc837821fd0be47d/D5/S3/Analytic/Laplace/LongWindowPoleExclusion.lean#L465) · [Mathlib logarithmic derivative](https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/Dirichlet.lean#L435) · [Lean RH Chebyshev estimate](https://github.com/the-omega-institute/trureturing/blob/484700878a6edd7bbe040a44bc837821fd0be47d/D5/S3/Weil/Mertens/Cryptids/Schoenfeld.lean#L45)",
+    "motivation": "",
+    "references": [
+      "https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/NumberTheory/LSeries/Dirichlet.lean#L435",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/879#issuecomment-7273403797",
+      "https://github.com/the-omega-institute/trureturing/blob/484700878a6edd7bbe040a44bc837821fd0be47d/D5/S3/Analytic/Laplace/LongWindowPoleExclusion.lean#L465",
+      "https://github.com/the-omega-institute/trureturing/blob/484700878a6edd7bbe040a44bc837821fd0be47d/D5/S3/Weil/Mertens/Cryptids/Schoenfeld.lean#L45"
+    ],
+    "request": 961,
+    "request_kind": "formalization",
+    "source_digest": "bc204132dc666074053bd3d787b8a25c94a4af3e3def78295702adf4bc035c6e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] RH from one-sided sparse finite Mangoldt samples on cofinal power windows",
+    "translations": {}
   }
 ]
