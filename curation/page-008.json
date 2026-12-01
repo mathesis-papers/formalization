@@ -6854,7 +6854,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Quasi-optimal cyclic orbit codes in odd dimension for k=4,5,6” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Quasi-optimal cyclic orbit codes in odd degree and the (7,15) boundary” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -6871,15 +6871,17 @@
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7310776001",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7311202463",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7311348815",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7312531676",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7313198499",
       "https://github.com/the-omega-institute/trureturing/blob/a96a316b849f0dde2f3840c3d6453e05382cee8e/D5/S3/Geometry/FiniteGeometry/SingerTracePlane.lean#L364"
     ],
     "request": 1063,
     "request_kind": "formalization",
-    "source_digest": "679d62489dde6bb6e8f219ddef3c954362d65c841bb6ce62e8c2887ec40dec6a",
+    "source_digest": "8122071e192cd3cb61b3f876c0ab506c3d8ee26f29541919337be59cb95f2a39",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Quasi-optimal cyclic orbit codes in odd dimension for k=4,5,6",
+    "title": "[Formalization] Quasi-optimal cyclic orbit codes in odd degree and the (7,15) boundary",
     "translations": {}
   },
   {
@@ -9674,11 +9676,12 @@
       "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7308686216",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7309058252",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7309313484",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7310171512"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7310171512",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7312978482"
     ],
     "request": 1115,
     "request_kind": "formalization",
-    "source_digest": "6d5792dd26659b49daf035b8341cbfab3934407caacbdcc40333b9a7219ba7b5",
+    "source_digest": "0dd4674610123620c7aacb1451882f0ab13ffc985b1b498340f919fa1dd4137c",
     "state": "preparing",
     "statement": "",
     "target": null,
