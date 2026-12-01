@@ -8053,7 +8053,7 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
-    "credit": "The operational process representation comes from Pollock et al. Energy-shift modes are the usual consequence of time-translation covariance. Esposito, Harbola and Mukamel give two-point measurement counting statistics, and Solinas and Gasparinetti give a detector-based formulation. The derivation here links nonselective and selectively reported intermediate bath readouts to joint projectors on the open system ports. The primary search found those antecedents. Priority for the full multitime formula and the thermal fixture witness remains provisional. [Process tensor](https://arxiv.org/abs/1512.00589) · [Thermal modes](https://doi.org/10.1103/PhysRevX.5.021001) · [Counting statistics](https://arxiv.org/html/0811.3717#S2) · [Coherent detector](https://doi.org/10.1103/PhysRevE.92.042150)\n\nAn independent Codex CLI derivation agreed on the recovery and supplied the absolute-energy and counterfactual witness. Audit 6b0ec480073eac07a2e1da42 checked the fixture conditioning, sparse-cut formula and entropy identity. The displayed examples include both histories leading to positive coarse net heat. An exact rational three-slot check compared all 4,096 Choi entries for each of three schedules, with an initially coherent bath and degenerate bath energy.\n\nThe closest existing suppliers are the finite environment record dilation, the finite bath physical module and the energy–information balance. The formalization targets are support of bath operator products in specified energy sectors, Choi compression of the measured comb, and the two explicit heat witnesses. [Environment records](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/EnvironmentRecords.lean) · [Finite physical bath](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Decoherence/FourLevelBathPhysical.lean) · [Energy and information](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Information/CorrelatedGibbsEnergyIdentity.lean)",
+    "credit": "The operational process representation comes from Pollock et al. and the quantum-comb instrument formalism of Chiribella, D’Ariano and Perinotti. Roncaglia, Cerisola and Paz give the coherent difference meter. Yadalam and Mitchison reuse an ordinary environmental process tensor with a counting tilt for endpoint conserved-charge statistics. Energy-shift modes are the usual consequence of time-translation covariance. Esposito, Harbola and Mukamel give two-point measurement counting statistics, and Solinas and Gasparinetti give a detector-based formulation. The derivation here links nonselective and selectively reported intermediate bath readouts to joint projectors on the open system ports. The primary search found those antecedents. Priority for the full multitime formula and the thermal fixture witness remains provisional. [Process tensor](https://arxiv.org/abs/1512.00589) · [Thermal modes](https://doi.org/10.1103/PhysRevX.5.021001) · [Counting statistics](https://arxiv.org/html/0811.3717#S2) · [Quantum networks](https://arxiv.org/abs/0904.4483) · [Difference meter](https://arxiv.org/abs/1409.3812) · [Process-tensor charge counting](https://arxiv.org/abs/2603.28894) · [Coherent detector](https://doi.org/10.1103/PhysRevE.92.042150)\n\nAn independent Codex CLI derivation agreed on the recovery and supplied the absolute-energy and counterfactual witness. Audit 6b0ebc79073eac07a2e1da42 checked the instrument identity, adaptive tester branches and fixed-calibration stability. Audit 6b0ec480073eac07a2e1da42 checked the fixture conditioning, sparse-cut formula and entropy identity. The displayed examples include both histories leading to positive coarse net heat. An exact rational three-slot check compared all 4,096 Choi entries for each of three schedules, with an initially coherent bath and degenerate bath energy.\n\nThe closest existing suppliers are the finite environment record dilation, the finite bath physical module and the energy–information balance. The formalization targets are support of bath operator products in specified energy sectors, Choi compression of the measured comb, and the two explicit heat witnesses. [Environment records](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/EnvironmentRecords.lean) · [Finite physical bath](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Decoherence/FourLevelBathPhysical.lean) · [Energy and information](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Information/CorrelatedGibbsEnergyIdentity.lean)",
     "gaps": [
       {
         "code": "statement",
@@ -8087,7 +8087,10 @@
     "known_evidence": "",
     "motivation": "",
     "references": [
+      "https://arxiv.org/abs/0904.4483",
+      "https://arxiv.org/abs/1409.3812",
       "https://arxiv.org/abs/1512.00589",
+      "https://arxiv.org/abs/2603.28894",
       "https://arxiv.org/html/0811.3717#S2",
       "https://arxiv.org/html/2611.36882v1#S3.E7",
       "https://arxiv.org/html/2611.36882v1#S9.SS2",
@@ -8099,7 +8102,7 @@
     ],
     "request": 1086,
     "request_kind": "formalization",
-    "source_digest": "da7b221cebfaf31448fe72f1d9477fd7c49dc04c6c7efc72ab8a7d50f08974e0",
+    "source_digest": "295151822d77ebadbcb3c9fc80d7a018592c8763b9873f087144e50b755046e9",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -8141,7 +8144,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Twelve pure banks in Q9 with at most three mixed banks” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Excluding twelve pure chosen banks in Q9 at size 258” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -8150,15 +8153,17 @@
       "https://arxiv.org/html/2610.09483v1#Thmproblem2",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1048#issuecomment-7304344439",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1077#issuecomment-7304172860",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1083"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1083",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1087#issuecomment-7305077952",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1087#issuecomment-7306040330"
     ],
     "request": 1087,
     "request_kind": "formalization",
-    "source_digest": "aeff60980ae196364713d9e3dd9d8d4e541ff49a721ce19a1cc58126f17f1efd",
+    "source_digest": "4ec234ed4c5e79b93c0f7eef7bde8301fbca967440ec9a2cadb4a13a2076b90d",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Twelve pure banks in Q9 with at most three mixed banks",
+    "title": "[Formalization] Excluding twelve pure chosen banks in Q9 at size 258",
     "translations": {}
   },
   {
@@ -8213,6 +8218,753 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Cubic Wu neighborhood with unequal odds and bounded Lovász theta",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact product length 14 for the complex PPT rank-(14,14) Choi witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/39c5d8c4219a91834133dca8b35e326bc36abb6b/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/148"
+    ],
+    "request": 1089,
+    "request_kind": "formalization",
+    "source_digest": "0121e95548d4671d46d690af3475fda6aba185fe24a37e0ad8f7d034c705c85f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact product length 14 for the complex PPT rank-(14,14) Choi witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp adaptive frequency query count for full metric-graph DC admittance” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/6bedb1699cf37addf31a54e7b0a55ab961dbb03d/docs/develop/theory/PASSIVE_METRIC_GRAPH_DIFFUSION.md#8-sharp-exact-frequency-recovery-at-the-lead-tips",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/147"
+    ],
+    "request": 1090,
+    "request_kind": "formalization",
+    "source_digest": "a846c82ef9ae094b2d7394774937fe32b915c92983e9ed8bb1e162fb06ddc01c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp adaptive frequency query count for full metric-graph DC admittance",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "Roncaglia, Cerisola and Paz and Solinas and Gasparinetti give the coherent difference detector. Son, Talkner and Thingna compare repeated projective monitoring and pointer contacts in quantum Otto engines. Yadalam and Mitchison reuse an environmental process tensor for endpoint charge counting. Hastings gives the band-limited orbit average and its spectral localization estimate. These precedents supply the physical meter and operator constructions. The open comparison is quantitative calibration at approximate conservation, with an arbitrary retained bath and system tester. Priority for these operational bounds and identical-process witnesses remains provisional. [Difference meter](https://arxiv.org/abs/1409.3812) · [Coherent counting](https://arxiv.org/abs/1504.01574) · [Repeated monitoring](https://doi.org/10.1103/PRXQuantum.2.040328) · [Process-tensor charge counting](https://arxiv.org/abs/2603.28894) · [Band-limited filtering](https://arxiv.org/abs/0808.2474)\n\nIndependent audit 6b0f083d073eac07a2e1da42 verified the operator comparison, adaptive testing, joint Gibbs witnesses and spectral correction. The proof incorporates the audit's terminal-cut requirement. Independent Codex CLI derivations supplied the tighter angle bound, accumulation example and exact erased-record optimum. Finite-state probability checks confirmed the coarse net heat gap for multiple bath dimensions and conservation tolerances.\n\nThe finite formalization can reuse the D5 trace and tester distance interfaces. The closed finite witnesses and the input/output energy-block comparison are the first proof targets. An analytic pointer bound also needs Fourier representation and its norm control. [Finite diamond distance](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/FiniteDiamondDistance.lean) · [Finite trace distance](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/FiniteTraceDistance.lean)",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Theory: finite-resolution heat reconstruction and sharp-monitoring instability near conservation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0808.2474",
+      "https://arxiv.org/abs/1409.3812",
+      "https://arxiv.org/abs/1504.01574",
+      "https://arxiv.org/abs/2603.28894",
+      "https://arxiv.org/html/2611.36882v1#S9.SS2",
+      "https://doi.org/10.1103/PRXQuantum.2.040328",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1086",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/FiniteDiamondDistance.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/FiniteTraceDistance.lean"
+    ],
+    "request": 1091,
+    "request_kind": "formalization",
+    "source_digest": "082275a8763cda0c1cb01574cba01f361f601d6c6e8b255de73dab4ec8aa575d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Theory: finite-resolution heat reconstruction and sharp-monitoring instability near conservation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Petković smooth stability conjecture and countable-group closed-range classification” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2607.11171v1"
+    ],
+    "request": 1092,
+    "request_kind": "formalization",
+    "source_digest": "508a5a10e43357f5f9c195939005ce80cfd95d49ac11c31c51b6e70c1081fdad",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Petković smooth stability conjecture and countable-group closed-range classification",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Prescribed literal starts for finite-dimensional quadratic Q6.1 skew models” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7d9855320add94e7b3d3411c895a72174b0ebc92/docs/develop/theory/MEYEROVITCH_YOUNG_QUADRATIC_VECTOR_STEP_SKEW.md#9-survival-from-a-prescribed-literal-start",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/149"
+    ],
+    "request": 1093,
+    "request_kind": "formalization",
+    "source_digest": "49a9d9198213e14af7a9cdb443628887ed1d7a45725eed78e8f9c19f175d1e27",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Prescribed literal starts for finite-dimensional quadratic Q6.1 skew models",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact adaptive cap 55 on the bare shared-edge triangle pair” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd4722366d/docs/develop/theory/SHARED_EDGE_THETA_SMITH_READOUTS.md#7-exact-adaptive-cap-on-the-bare-pair-of-triangles",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/150"
+    ],
+    "request": 1094,
+    "request_kind": "formalization",
+    "source_digest": "b85e91f36b085c291a7a44a1ea3253fb38d9e9973bc14bf203485e1bfdf771a2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact adaptive cap 55 on the bare shared-edge triangle pair",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact identifiability and exponential observation cost in two-mode Gaussian optical tomography” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1511.08764",
+      "https://arxiv.org/html/2611.35360v1#S5",
+      "https://arxiv.org/html/2611.35360v1#S8",
+      "https://doi.org/10.1103/PhysRevX.6.031023"
+    ],
+    "request": 1095,
+    "request_kind": "formalization",
+    "source_digest": "adc39c5727d15e5faab4e2cb2f2d8554a15fa8e064c5fb9b136585f3b4e939c0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact identifiability and exponential observation cost in two-mode Gaussian optical tomography",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp sampling cost for blockwise cyclic-shift records on product MERA boundaries” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2311.08108",
+      "https://arxiv.org/html/2611.37950v1#S3.E16",
+      "https://arxiv.org/html/2611.37950v1#S5.p6",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1019"
+    ],
+    "request": 1096,
+    "request_kind": "formalization",
+    "source_digest": "d020a9022e20afbfa97df24358fa208872dbcc389dc9719b1f9622d5e8781a52",
+    "state": "preparing",
+    "statement": "Fix an integer n≥2 and error probability α∈(0,1/2). Partition K boundary qubits into known nonempty blocks B_1,…,B_M with b_i=|B_i|. The unknown reduced boundary state satisfies ρ=⊗_i ρ_i. Only fresh, independent shots of Barthel's ideal sitewise cyclic-shift measurement at order n are available. Each shot uses n identical copies of the boundary state. Within each block the site eigenvalues are multiplied and only that block eigenvalue Z_i is retained. The recorded data per shot are (Z_1,…,Z_M). The estimator knows the partition and uses these phases as its observations.\n\nUniformly for 0<ε≤ε_0(n), estimating S_n(ρ) to additive error ε with success probability at least 1−α has fixed-budget minimax shot complexity Θ_{n,α}( ε^(−2) Σ_i 2^{2(n−1)b_i} ). The copy count is n times the shot count. The lower bound uses fully site-product states in the same fixed partition and holds for any classical processing of the entire block-phase vector. The constants can depend on n and α. Natural logarithms are used.\n\nA single global phase needs Θ_{n,α}(2^{2(n−1)K}/ε²) shots in the worst case, even on site-product states. Retaining all K site phases on that same site-product class needs Θ_{n,α}(K/ε²). For equal blocks of b qubits the rate is Θ_{n,α}((K/b)·2^{2(n−1)b}/ε²). The measurement circuit and replica order are identical at the two endpoints.",
+    "target": null,
+    "title": "[Formalization] Sharp sampling cost for blockwise cyclic-shift records on product MERA boundaries",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Minimal calibration for fixed two-photon optical crosstalk” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1208.2868",
+      "https://arxiv.org/html/1806.02436v4",
+      "https://arxiv.org/html/2510.07240v3#Thmtheorem3",
+      "https://arxiv.org/html/2603.12235v2#S4.SS1",
+      "https://arxiv.org/html/2603.12235v2#S5"
+    ],
+    "request": 1097,
+    "request_kind": "formalization",
+    "source_digest": "ee124d4e4ec9b5929c783b5cc1f745f1a9c63e2ed7dd170be6773b612afc3c13",
+    "state": "preparing",
+    "statement": "The full ambiguity is a right coset of the common calibrator stabilizer, acting inversely on the target state. With two photons, one pure calibration input always leaves a noncentral ambiguity. Two explicit pure inputs suffice, and one specified rank-two mixed input suffices. These counts are exact for arbitrary unknown target states. The global law-to-device stability bound below is polynomial in the number of modes.\n\nLet M≥2, n≥1, R(U)=Sym^n(U), D=binom(M+n−1,n), and P_b=|b⟩⟨b| for each normalized Fock outcome. Let Ad_V(X)=VXV†. On every calibration and target shot the actual setting is UC with the same fixed unknown C∈U(M). The intended setting U, calibration preparation index and Fock outcome b are recorded. The states τ_j are known in a common input phase convention and are prepared upstream of C. Put F_b(U)=R(U)†P_bR(U). Then p_C(b|U,X)=tr[F_b(U) Ad_{R(C)}(X)]. Joint-law equality for Haar U means equality Haar-a.e. of these conditionals. All functions in U are continuous and Haar has full support, so this implies pointwise equality. Integrating out U would give the uniform outcome law 1/D for any state by Schur's lemma.",
+    "target": null,
+    "title": "[Formalization] Minimal calibration for fixed two-photon optical crosstalk",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp bounded-frequency DC risk and one terminal heat query” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b3890d29b8998acb2b9355633432530f8e8f564d/docs/develop/theory/PASSIVE_METRIC_GRAPH_DIFFUSION.md#12-sharp-bounded-frequency-error-at-the-lead-tips",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/151"
+    ],
+    "request": 1098,
+    "request_kind": "formalization",
+    "source_digest": "204bed45fab698023eb27cd4e462fc66a6fd5b7b13f56b87954fdd98f2f76fc0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp bounded-frequency DC risk and one terminal heat query",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Eleven pure chosen banks in Q9 with up to two mixed banks” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09483v1#Thmproblem2",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1077#issuecomment-7304172860",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1087#issuecomment-7304981350",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1087#issuecomment-7304981422",
+      "https://github.com/the-omega-institute/trureturing/pull/36404"
+    ],
+    "request": 1099,
+    "request_kind": "formalization",
+    "source_digest": "ef2a9a2c78479566448576c41ee4881f14f006cefafcca2c0638fe1fabff6a39",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Eleven pure chosen banks in Q9 with up to two mixed banks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Thirteen pure preparations for the complex 3×5 PPT witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/7b858aead0f832cb8ddef847304d99b3230597fd/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#appendix-a-thirteen-pure-preparations",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/152"
+    ],
+    "request": 1100,
+    "request_kind": "formalization",
+    "source_digest": "edc13b6448278394769afb3258bda710044d4c24ee229bcd40ebf5c5ebea9cd1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Thirteen pure preparations for the complex 3×5 PPT witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp finite-tilt and endpoint bounds for binary ordinary Petz recovery” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/be1c4914c1a413a50195adbbd5c0a5f7cee726c0/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#79-a-finite-tilt-bound-for-mean-matched-binary-ordinary-petz-recovery",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/154"
+    ],
+    "request": 1101,
+    "request_kind": "formalization",
+    "source_digest": "94a4e637aaf23005c3daa7f99f379ce04f9fb80065dbe26175ff16b9ed9c37eb",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp finite-tilt and endpoint bounds for binary ordinary Petz recovery",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fixed-channel Yang Poisson limits and split Ising counterexamples” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2609.33815v2",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/8bcd87bb597ed2aad9a8bbe16631e9114f83bb83/docs/develop/theory/YANG_FIXED_CHANNEL_SPLIT_ISING.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/153"
+    ],
+    "request": 1102,
+    "request_kind": "formalization",
+    "source_digest": "2a46a9a2ec9358d1d87d4ebfd8c329d19fecf90555cffd27b6517141bc8b83a2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fixed-channel Yang Poisson limits and split Ising counterexamples",
     "translations": {}
   }
 ]
