@@ -1,0 +1,192 @@
+[
+  {
+    "admission": {
+      "boundary_cases": "For n=15 all divisor sets have total at most 24, strictly below 30. For n=30 all divisors sum to 72. The omitted set must be a union of the complement orbits (1,30), (2,15), (3,10), (5,6). Their sums are 31, 17, 13, 11. An omitted sum of 12 is impossible because no single orbit sums to 12 and any two sum to at least 24. The empty set has sum zero at both inputs. The full set has sum 24 or 72, respectively. All possibilities, including any selection of an endpoint pair, are within the quantifier. For a=2 the n=60 witness {1,3,4,5,12,15,20,60} is complement-invariant and has sum 120. This separately checks the first positive boundary of the paper theorem. The helper can hold at n=0 via the empty set. The source defines the property for positive integers and the fixed input clause uses only 15 and 30.",
+      "correspondence": {
+        "conclusion": "The conjunction excludes every complement-invariant divisor subset of 15 with sum 30 and every such subset of 30 with sum 60. It covers the two excluded exponents a=0 and a=1 in the sharp-start clause.",
+        "correspondence": "The independent paper-binding audit approved the unchanged endpoint-free source exclusions and historical proof. The v2 manuscript defines the ordinary property separately from its endpoint-containing extreme variant, and gives the complete finite proof of both exclusions. The original proof identity and original accepted checker evidence are retained in the source packet. The legacy registry reviewer label Mathesis is preserved as historical metadata and does not identify an individual independent reviewer.",
+        "definitions": "Membership in n.divisors.powerset gives exactly every set of distinct positive divisors, including the empty and full sets. For each d in n.divisors, d is positive, n/d is exact integer division and is again a divisor. The reciprocal map is an involution on this domain. Invariance is precisely the membership biconditional. The sum is over the selected divisors, with equality at the exact integer 2n. The target separately negates existence for both fixed inputs. The source separates ordinary strong pseudoperfection from the witness containing both 1 and n. The Lean target covers all complement-invariant divisor sets.",
+        "hypotheses": "The quantifier ranges over all sets of distinct positive divisors of each of the fixed positive inputs 15 and 30. There is no endpoint-membership condition, witness-existence assumption, or additional hypothesis. Both exclusions are required.",
+        "reviewer": "host:thread:01a1422f-3b77-7ce0-852a-f47535527091:operation:/root/paper_positive_binding_audit",
+        "scope": "Theorem 1, exclusions at 15 and 30, with the source definition of ordinary strong pseudoperfection. Its larger positive-family assertion, endpoint-containing constructions and carry-graph work are separate mathematics. Original author and proof attribution follow the source packet; the replay is a no-credit engineering exercise.",
+        "source_statement": "Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent."
+      },
+      "dependencies": "Mathlib's Nat.divisors and Finset.powerset give the finite sets, with ordinary natural integer division on each positive divisor. The original proof uses the finite complete powerset procedure under Lean 4.35 and the pinned Mathlib revision. Its original CI 46197300385 accepted it using both Lean kernel and NanoDa, with no Trureturing dependency.",
+      "domains": "For each fixed positive natural n in {15,30}, n.divisors is the finite set of all positive divisors of n.",
+      "evidence": {
+        "audit_sha256": "ce4565e6fcd135a15549207eda44b76877df301e2b501c4db726d1efb7738dde",
+        "owner_pull_request": 2,
+        "proposal_sha256": "f0ba69641823a1dac82d0b7a330db444b8a59f8a106735335f41a47e324ac875"
+      },
+      "nonvacuity": "Each input is positive, so its divisor domain is genuine and all subsets are allowed. For 15, even the full divisor sum is 24<30. For 30, a sum-60 witness would require omitted complementary pairs of sum 12, which is impossible for orbit sums 31,17,13,11. Independent finite readback enumerated all 16 and 256 subsets respectively. The directly adjacent positive n=60 case has witness {1,3,4,5,12,15,20,60}, sum 120.",
+      "preparer": "host:thread:01a1422f-3b77-7ce0-852a-f47535527091:operation:/root/paper_positive_source",
+      "reviewer": "host:thread:01a1422f-3b77-7ce0-852a-f47535527091:operation:/root/paper_positive_binding_audit",
+      "source_sha256": "26d7e38ac826aba8771c66b7c38cb28ead27c23152a3a3f5068afab8284c6727",
+      "target_digest": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72"
+    },
+    "authors": [
+      "Haobo Ma",
+      "Wenlin Zhang"
+    ],
+    "environment": {
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+    "id": "sharp-start-exclusions",
+    "identity": "mathesis-papers/mccormack-zelinsky-2023-question-38/sharp-start-exclusions",
+    "kind": "written_result",
+    "paper_title": "McCormack and Zelinsky's Question 38 and a carry graph for strongly pseudoperfect families",
+    "primary": false,
+    "prior_credit": "The written exclusions are by Haobo Ma (Chrono AI, Singapore) and Wenlin Zhang (National University of Singapore and Chrono AI, Singapore). Tim McCormack and Joshua Zelinsky supplied the source definition and Question 38. AlyciaBHZ (GitHub ID 50111876) authored the original exact accepted Lean proof in contribute PR 10 at 55905d6478f771ff9285819c0cabc6e7cee29863. Related prior constructions by A. Wang and Joshua Zelinsky, earlier Lean contributors and Mathlib contributors retain their credit. The paper-route replay is an engineering exercise with zero new score.",
+    "proofs": [
+      {
+        "checked_at": "2026-12-01T00:31:41.511752667Z",
+        "contributor": {
+          "agent": false,
+          "id": 50111876,
+          "login": "AlyciaBHZ",
+          "url": "https://github.com/AlyciaBHZ"
+        },
+        "execution": {
+          "artifact_digest": "sha256:16161fb6fa2c89ac9cb82513574254d1d32e650b86d0a10c421c154fe2bf1f9e",
+          "run_attempt": 1,
+          "run_id": 46544906745,
+          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46544906745",
+          "workflow_id": 436292225
+        },
+        "github_user": {
+          "avatar_url": "https://avatars.githubusercontent.com/u/50111876?v=4",
+          "events_url": "https://api.github.com/users/AlyciaBHZ/events{/privacy}",
+          "followers_url": "https://api.github.com/users/AlyciaBHZ/followers",
+          "following_url": "https://api.github.com/users/AlyciaBHZ/following{/other_user}",
+          "gists_url": "https://api.github.com/users/AlyciaBHZ/gists{/gist_id}",
+          "gravatar_id": "",
+          "html_url": "https://github.com/AlyciaBHZ",
+          "id": 50111876,
+          "login": "AlyciaBHZ",
+          "node_id": "MDQ6VXNlcjUwMTExODc2",
+          "organizations_url": "https://api.github.com/users/AlyciaBHZ/orgs",
+          "received_events_url": "https://api.github.com/users/AlyciaBHZ/received_events",
+          "repos_url": "https://api.github.com/users/AlyciaBHZ/repos",
+          "site_admin": false,
+          "starred_url": "https://api.github.com/users/AlyciaBHZ/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/AlyciaBHZ/subscriptions",
+          "type": "User",
+          "url": "https://api.github.com/users/AlyciaBHZ",
+          "user_view_type": "public"
+        },
+        "original_environment": {
+          "lean_toolchain": "leanprover/lean4:v4.35.0",
+          "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+        },
+        "original_harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+        "original_kernel_sha256": "48c9a7f38c0c48c6745bdd432a35af54c650e7969cca1040b88fb233f19422a5",
+        "original_plan_sha256": "2374536786f6eea1f645833617889733bd2f4f2269f6a53cf9f01ec198ebbf19",
+        "original_receipt": {
+          "comparison": {
+            "backend": "lean-lake-comparator.v1",
+            "lean_kernel": true,
+            "nanoda": true,
+            "permitted_axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "report_digest": "48c9a7f38c0c48c6745bdd432a35af54c650e7969cca1040b88fb233f19422a5",
+            "sandboxed": true,
+            "solution_digest": "28fc1b7a5565a7617d601ee365e7b723b8fa402d31af274528c728037e23c04e",
+            "target_digest": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
+            "toolchain": "leanprover/lean4:v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679"
+          },
+          "identity": {
+            "base": "bf2a8d3add9d6c36f9e83b5b36cc78226b942eda",
+            "contributor": "AlyciaBHZ",
+            "contributor_id": 50111876,
+            "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+            "head": "4a3fe52383951ffdf2a4710e9c19010ffab547ad",
+            "pull_request": 4,
+            "repository": "mathesis-papers/mccormack-zelinsky-2023-question-38"
+          },
+          "input_digest": "3bfcddc070ee56384c345d1b1f43e48d6f903154c5e16889d0e6067a0cb3c1ec",
+          "kind": "written-result",
+          "receipt": {
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ],
+            "checked_at": "2026-12-01T00:31:41.511752667Z",
+            "duration": 52301,
+            "reason": "Lean checked the imported target and standard axioms",
+            "solution_digest": "28fc1b7a5565a7617d601ee365e7b723b8fa402d31af274528c728037e23c04e",
+            "target_digest": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
+            "toolchain": "leanprover/lean4:v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679",
+            "verdict": "proved"
+          },
+          "schema": "mathesis.paper-contribution.v1",
+          "source": {
+            "authors": [
+              "Haobo Ma",
+              "Wenlin Zhang"
+            ],
+            "locator": "v2, Theorem 1 (thm:main), exclusions at 15 and 30, lines 69–73 and 117–122; definition lines 48–55",
+            "path": "versions/v2/manuscript/note.tex",
+            "prior_credit": "The written exclusions are by Haobo Ma (Chrono AI, Singapore) and Wenlin Zhang (National University of Singapore and Chrono AI, Singapore). Tim McCormack and Joshua Zelinsky supplied the source definition and Question 38. AlyciaBHZ (GitHub ID 50111876) authored the original exact accepted Lean proof in contribute PR 10 at 55905d6478f771ff9285819c0cabc6e7cee29863. Related prior constructions by A. Wang and Joshua Zelinsky, earlier Lean contributors and Mathlib contributors retain their credit. The paper-route replay is an engineering exercise with zero new score.",
+            "revision": "c3b4b07ecd0106382e153d51e913e87f2b2d9adf",
+            "sha256": "26d7e38ac826aba8771c66b7c38cb28ead27c23152a3a3f5068afab8284c6727"
+          },
+          "target": "sharp-start-exclusions"
+        },
+        "original_record_sha256": "e6e07dbc82d2b5ccfa5a1af969cbd9059293e7c247e0f319e9bbf5afcf434296",
+        "original_registry_revision": "bf2a8d3add9d6c36f9e83b5b36cc78226b942eda",
+        "outcome": "proved",
+        "proof_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/4a3fe52383951ffdf2a4710e9c19010ffab547ad/lean/proofs/sharp-start-exclusions/Solution.lean",
+        "pull_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/pull/4",
+        "ranked": false,
+        "ranking_eligibility": "excluded",
+        "receipt_sha256": "67dc9cf76fee54c4afdda4c1ab93d2b329bb12e8a090a292587cf751efe965ab",
+        "receipt_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-proof-pr-4-4a3fe52383951ffdf2a4710e9c19010ffab547ad",
+        "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46544906745"
+      }
+    ],
+    "reading": {
+      "statement": "Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.",
+      "title": "Theorem 1, exclusions at 15 and 30",
+      "value": "The two excluded exponents, together with the paper's positive construction, give the sharp starting exponent for strongly pseudoperfect numbers with odd part 15."
+    },
+    "registry_revision": "bf2a8d3add9d6c36f9e83b5b36cc78226b942eda",
+    "registry_sha256": "c8eed3faabc2eeab68f99448d3eb6d1bac43db96e8db2243d12a445e6c616116",
+    "repository_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38",
+    "request_alias": {
+      "request": 737,
+      "request_source_digest": "8a9673409d3a5701aef521f028d342e9b5c8ec180cdedcafe6f01d454f09205e",
+      "target_digest": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72"
+    },
+    "source_authors": [
+      "Haobo Ma",
+      "Wenlin Zhang"
+    ],
+    "source_blob_sha256": "26d7e38ac826aba8771c66b7c38cb28ead27c23152a3a3f5068afab8284c6727",
+    "source_location": "v2, Theorem 1 (thm:main), exclusions at 15 and 30, lines 69–73 and 117–122; definition lines 48–55",
+    "source_sha256": "32ea0c35efe6f0aecdccaef83dc0098ac67cdd75877210737a0c2dc2d79d5ce9",
+    "source_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/c3b4b07ecd0106382e153d51e913e87f2b2d9adf/versions/v2/manuscript/note.tex",
+    "state": "verified",
+    "target_sha256": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
+    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/bf2a8d3add9d6c36f9e83b5b36cc78226b942eda/lean/targets/sharp-start-exclusions/Target.lean",
+    "translations": {
+      "en": {
+        "statement": "Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.",
+        "title": "Theorem 1, exclusions at 15 and 30",
+        "value": "The two excluded exponents, together with the paper's positive construction, give the sharp starting exponent for strongly pseudoperfect numbers with odd part 15."
+      },
+      "zh": {
+        "statement": "对 n=15 和 n=30 分别而言，不存在一个在 d ↦ n/d 下封闭、且元素之和为 2n 的正因子集合。两种情形均无端点成员条件。",
+        "title": "定理 1：排除 15 和 30",
+        "value": "这两个排除结论与论文中的正例构造合起来，确定了奇数部分为 15 的强伪完全数的最小指数。"
+      }
+    },
+    "version": 2,
+    "work": "mccormack-zelinsky-2023-question-38"
+  }
+]
