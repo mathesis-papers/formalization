@@ -4479,6 +4479,8 @@
       "https://arxiv.org/html/2507.19971v2",
       "https://arxiv.org/html/2604.02723v2",
       "https://arxiv.org/html/2607.25173v1",
+      "https://doi.org/10.1016/0022-314X(79)90008-8",
+      "https://doi.org/10.1017/S1446788700015731",
       "https://doi.org/10.1090/S0002-9947-1987-0879564-8",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1167",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1167#issuecomment-7319899355",
@@ -4487,9 +4489,9 @@
     ],
     "request": 1195,
     "request_kind": "formalization",
-    "source_digest": "311a3b86fcfa312f3dce8c3e9dbb70e0a031fb183b854ca8d07adce9ea5cf32c",
+    "source_digest": "228f8d783e6b3ab3fe539cb27556ac08c216b61fb870b8881a9ee314b7e29a4b",
     "state": "preparing",
-    "statement": "Dawsey–McCarthy Table 2, row 14 identifies the normalized finite-field value for characters of types (2, 10, 10) at 1 with the coefficient of the CM newform 20.3.d.a, up to the published Dickson-coordinate sign. The proof below covers every prime p ≡ 1 mod 10 and every order-ten character. At p ≡ 11 mod 20 both sides vanish. At p ≡ 1 mod 20 write p = x² + y² with x odd and y even. The sign is −1 exactly when 5 divides x.",
+    "statement": "Dawsey–McCarthy Table 2, row 14 identifies the normalized finite-field value for characters of types (2, 10, 10) at 1 with the coefficient of the CM newform 20.3.d.a, up to the published Dickson-coordinate sign. The proof below covers every prime p ≡ 1 mod 10 and every order-ten character. At p ≡ 11 mod 20 both sides vanish. At p ≡ 1 mod 20 write p = x² + y² with x odd and y even. The sign is −1 exactly when 5 divides x.\n\nGreene's Theorem 4.38(ii) gives the two residue-class evaluations in terms of Jacobi sums. Berndt–Evans, Theorem 3.34 and Corollary 3.35, evaluate the relevant Jacobi sum and give its parity information. Evans's equations (16)–(17) connect that parity with the Dickson sign. These classical results and the CM identification also yield the whole row. The proof below presents the assembly and a direct derivation of the sign. The literature checked yielded no prior article explicitly stating the assembled row-14 identity.\n[Greene](https://doi.org/10.1090/S0002-9947-1987-0879564-8) · [Berndt–Evans](https://doi.org/10.1016/0022-314X(79)90008-8) · [Evans](https://doi.org/10.1017/S1446788700015731)",
     "target": null,
     "title": "Formalize Dawsey–McCarthy Table 2 row 14 and the Dickson sign",
     "translations": {}
@@ -4546,6 +4548,90 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] A genus-two quaternion detector for the Monster 2B anomaly",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2603.29988\n- arXiv: https://arxiv.org/abs/2603.29988v1\n- Public source: https://arxiv.org/html/2603.29988v1#S8.Thmtheorem4\n- Source location: §8.3, Problem 8.4\n- Note location: Corollary 3, small-size cases",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, small-size cases, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] G₁ has no edges. For 2≤n≤13, the largest absolute local-dimension jump is zero at n=2,3, two at n=11, and one otherwise. | DOI:10.48550/arxiv.2603.29988 | §8.3, Problem 8.4” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The exact small-size maxima are finite results outside the uniform Lean bound. The n=13 case makes the eventual threshold minimal.",
+    "references": [
+      "https://arxiv.org/abs/2603.29988v1",
+      "https://arxiv.org/html/2603.29988v1#S8.Thmtheorem4",
+      "https://doi.org/10.48550/arxiv.2603.29988"
+    ],
+    "request": 1197,
+    "request_kind": "formalization",
+    "source_digest": "65c6f8e13e6cfbfe0dd6b2b8e84c054d4ec2a06f1acfc84347e830a755b4e9e2",
+    "state": "preparing",
+    "statement": "G₁ has no edges. For 2≤n≤13, the largest absolute local-dimension jump is zero at n=2,3, two at n=11, and one otherwise.",
+    "target": null,
+    "title": "[Formalization] G₁ has no edges. For 2≤n≤13, the largest absolute local-dimension jump is zero at n=2,3, two at n=11, and one otherwise. | DOI:10.48550/arxiv.2603.29988 | §8.3, Problem 8.4",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2605.28981\n- arXiv: https://arxiv.org/abs/2605.28981v1\n- Public source: https://arxiv.org/html/2605.28981v1#S8.Thmtheorem2\n- Source location: Problems 7.4 and 8.2, growth clauses\n- Note location: Corollary 3, eventual range and padded witness",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 3, eventual range and padded witness, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every n≥14 the largest absolute edge jump is two. At n=14 the k=5 pair attains it. For n≥15, with t=n−11, (t,4,4,2,1) and (t,4,4,3) are adjacent and have dimensions… | DOI:10.48550/arxiv.2605.28981 | Problems 7.4 and 8.2, growth clauses” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The padded family extends the formalized equality construction to every size n≥14.",
+    "references": [
+      "https://arxiv.org/abs/2605.28981v1",
+      "https://arxiv.org/html/2605.28981v1#S8.Thmtheorem2",
+      "https://doi.org/10.48550/arxiv.2605.28981"
+    ],
+    "request": 1198,
+    "request_kind": "formalization",
+    "source_digest": "d739341890615af2a727a1ba8013ae77c6723970c7638e7c8020bc927e42e1fc",
+    "state": "preparing",
+    "statement": "For every n≥14 the largest absolute edge jump is two. At n=14 the k=5 pair attains it. For n≥15, with t=n−11, (t,4,4,2,1) and (t,4,4,3) are adjacent and have dimensions (4,2) at t=4 and (5,3) at t>4.",
+    "target": null,
+    "title": "[Formalization] For every n≥14 the largest absolute edge jump is two. At n=14 the k=5 pair attains it. For n≥15, with t=n−11, (t,4,4,2,1) and (t,4,4,3) are adjacent and have dimensions… | DOI:10.48550/arxiv.2605.28981 | Problems 7.4 and 8.2, growth clauses",
     "translations": {}
   }
 ]
