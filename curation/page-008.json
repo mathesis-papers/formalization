@@ -6862,6 +6862,7 @@
     "references": [
       "https://arxiv.org/html/2501.03802v1#S9",
       "https://doi.org/10.1007/s10623-025-01751-4",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7303510152",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7308921780",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7309865638",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7309954500",
@@ -6873,11 +6874,22 @@
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7311348815",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7312531676",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7313198499",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7313566757",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7313635423",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7313677860",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7314118378",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7314240304",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7314494454",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7314825357",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7314948157",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7315761188",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7317393767",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7317964216",
       "https://github.com/the-omega-institute/trureturing/blob/a96a316b849f0dde2f3840c3d6453e05382cee8e/D5/S3/Geometry/FiniteGeometry/SingerTracePlane.lean#L364"
     ],
     "request": 1063,
     "request_kind": "formalization",
-    "source_digest": "8122071e192cd3cb61b3f876c0ab506c3d8ee26f29541919337be59cb95f2a39",
+    "source_digest": "11bddf6a3dd3106cd34dcd1a2922d8face155e18586a97c7de5f63d2b8d5fa58",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -9294,11 +9306,20 @@
       "https://github.com/the-omega-institute/trureturing-requests/issues/1099#issuecomment-7306453323",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1099#issuecomment-7306534977",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7307460537",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7309037504"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7309037504",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7312075741",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7313406726",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7313997719",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7316111754",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7316450454",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7316596163",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7317461207",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7318082628",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7318083550"
     ],
     "request": 1108,
     "request_kind": "formalization",
-    "source_digest": "a470e2744cd672fec5ad2f6927b00be7681b04a7c888d3c93d6ee1e4c8bf55c9",
+    "source_digest": "b8f2e439b12420788e67434287e2fabbe0df5c8a9c37962e6c5f15c007df4422",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -9736,58 +9757,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Reconstruct Moonshine stress from local Hill responses and prove the BTZ mixture inequality",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact joint minimax variance and a three-slot qubit gain for temporal probes” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://arxiv.org/html/2611.39324v1"
-    ],
-    "request": 1117,
-    "request_kind": "formalization",
-    "source_digest": "0847c822d2ada57211e5ddf7c2ae4ec2683dc7bf98bf6539f3b78d54fb0b7c4a",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Exact joint minimax variance and a three-slot qubit gain for temporal probes",
     "translations": {}
   }
 ]

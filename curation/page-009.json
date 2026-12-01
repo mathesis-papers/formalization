@@ -34,6 +34,58 @@
       },
       {
         "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact joint minimax variance and a three-slot qubit gain for temporal probes” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.39324v1"
+    ],
+    "request": 1117,
+    "request_kind": "formalization",
+    "source_digest": "0847c822d2ada57211e5ddf7c2ae4ec2683dc7bf98bf6539f3b78d54fb0b7c4a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact joint minimax variance and a three-slot qubit gain for temporal probes",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
         "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp early mixed metric-graph count and exact noise modulus” at exact revisions before choosing a library profile."
       }
     ],
@@ -87,7 +139,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] No binary coatom in carrier 21 of the original L2 and NC reconstruction problem” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude carrier 21 under original L2 and NC and the proper-face classification” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -95,16 +147,22 @@
     "references": [
       "https://arxiv.org/abs/1109.5478",
       "https://arxiv.org/abs/math/0606757",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7310244931",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7310337590",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7311840910",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7312168353",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7313113890",
       "https://github.com/the-omega-institute/trureturing-source-theories/blob/dev/docs/develop/theory/QUANTUM_ORIGIN_BINARY_TANGENT_CLOSURE_AND_GLOBAL_NONCOLLAPSE_XIII.md#L535",
+      "https://github.com/the-omega-institute/trureturing/pull/37596",
       "https://www.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf"
     ],
     "request": 1119,
     "request_kind": "formalization",
-    "source_digest": "5cf5b1b999b4da419fff93999c7b5b8d0f815a83560c455747c7065cccdd9a2f",
+    "source_digest": "9cb783349c68d9a7290fde214b14dd470aacae26d77554ec309bda3f727536db",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] No binary coatom in carrier 21 of the original L2 and NC reconstruction problem",
+    "title": "[Formalization] Exclude carrier 21 under original L2 and NC and the proper-face classification",
     "translations": {}
   },
   {
@@ -940,11 +998,12 @@
     "motivation": "",
     "references": [
       "https://arxiv.org/html/2511.02586v1#S1",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1103"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1103",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1135#issuecomment-7316489326"
     ],
     "request": 1135,
     "request_kind": "formalization",
-    "source_digest": "30218020f21589b9bd917be160332f974e0bb01c3089eedfe51600be0b9369c0",
+    "source_digest": "c8c25b6420eaa23eac3b14d8aeadad4feb3bf8c71163714551b2e634701168f5",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -1391,6 +1450,1147 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Sharp two-direction short-arc relative entropy for stress-matched Moonshine states",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu cubic inequality at all finite unequal odds with repeated middle roots” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.33686v1#S3.E54",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1131",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/75fda29f2b6d7f7f4e37057c4b0e9f211b679626/Meta/Digestion/atoms/sha256/42f94879082a13b2829c3ecbd0b1a27d1cfa2d8b72fe4e7ce1b9c1e351c595c5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/75fda29f2b6d7f7f4e37057c4b0e9f211b679626/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_RANK_TWO_AND_UNEQUAL_TEMPERATURES.md#353-strict-inequality-at-unequal-odds",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/180"
+    ],
+    "request": 1144,
+    "request_kind": "formalization",
+    "source_digest": "bf4c213cf0bd585be90b6ec4071477c4292badc6fb6f077e0adc93a972bf3098",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu cubic inequality at all finite unequal odds with repeated middle roots",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Multi-copy decision transfer for split Ising cutoffs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2609.33815v2#S5.SS3",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1102",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/62a65e625261eca5cd86272b853c66e516b3e8f6/docs/develop/theory/YANG_FIXED_CHANNEL_SPLIT_ISING.md#L380-L663",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/179",
+      "https://the-omega-institute.github.io/trureturing-source-theories/?path=docs%2Fdevelop%2Ftheory%2FYANG_FIXED_CHANNEL_SPLIT_ISING.md#8-the-same-split-channel-and-its-actual-cutoff-states"
+    ],
+    "request": 1145,
+    "request_kind": "formalization",
+    "source_digest": "83c31c9950d739e08cae7ae38baad35a5018b79f2fb7f4c10976e0f0c140cf10",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Multi-copy decision transfer for split Ising cutoffs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact finite mixed observations on a fixed spherical annulus with full regular DC variation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1139",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ef895b2484440458427dd7413ebbd164464b3925/Meta/Digestion/atoms/sha256/e5032113f035fba06a807a3edf424d52d07098efc6edf460825de7e946895c96",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ef895b2484440458427dd7413ebbd164464b3925/docs/develop/theory/SCALAR_EUCLIDEAN_NEUMANN_FINITE_DATA_ALIAS.md#10-exact-mixed-observation-aliases-on-a-prescribed-spherical-annulus",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/181"
+    ],
+    "request": 1146,
+    "request_kind": "formalization",
+    "source_digest": "3c8b9dd598fe1bbd213375d192c38d566d4a6c96e60304e02049bab56f9de3e5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact finite mixed observations on a fixed spherical annulus with full regular DC variation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Strict local optimality of cubic states for the maximal magic conjecture” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1412.8181v1#S0.E7",
+      "https://arxiv.org/html/2607.07197v1#S4.E59",
+      "https://arxiv.org/html/2608.11850v1#A6",
+      "https://arxiv.org/html/quant-ph/0309120#S2.Thmtheorem1",
+      "https://doi.org/10.1073/pnas.34.5.204",
+      "https://doi.org/10.1109/TIT.1980.1056185"
+    ],
+    "request": 1147,
+    "request_kind": "formalization",
+    "source_digest": "4f6f70223120b62aa18ca175a029adb921cbc0b9724dffa5e797f054751ea2be",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Strict local optimality of cubic states for the maximal magic conjecture",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu cubic four-root thickening at unequal Gibbs odds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1144",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60fe27c205e6126f05fd1d723d9f73fc26121af6/Meta/Digestion/atoms/sha256/44ad90703a8456fa9dc94c88a01d2f9efdeb65f9f0820302e1f7a26469811f94",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60fe27c205e6126f05fd1d723d9f73fc26121af6/Meta/Digestion/atoms/sha256/ef3f89556cb3f9eb3d46ad0a127bb01327725f2a48046a61098a6ddf6e09cb84",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/60fe27c205e6126f05fd1d723d9f73fc26121af6/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_RANK_TWO_AND_UNEQUAL_TEMPERATURES.md#36-four-root-thickening-at-unequal-gibbs-odds",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/182"
+    ],
+    "request": 1148,
+    "request_kind": "formalization",
+    "source_digest": "4b8c8fbe769eb34a1c37cd981e6f146ad3b8f2ad84064a32a5eb19192cb442bd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu cubic four-root thickening at unequal Gibbs odds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact metric-graph adjacency counts and Gaussian recovery” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1142",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/Meta/Digestion/atoms/sha256/2ba1fcc006c37ca06e553c9b771e265fef74616dc4ecbb0d9871fc7ca47ae90d",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/Meta/Digestion/atoms/sha256/3b7ad417b8d93c1ebfc790649635c74c3c33f8d52f9e506c53e0e9b69473ac3c",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/Meta/Digestion/atoms/sha256/41907d9ca1f78978e37fc0b2837908a073be3522937e03da99597366ce55af59",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/Meta/Digestion/atoms/sha256/6189df65dc94cb06ea19432b4245f324468c5779952d75c8294c0ec764e22c50",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/Meta/Digestion/atoms/sha256/6f55ffa6b2ba7319070fa5094d3b79c43815c5e488612aebc8ef723a5af25c54",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/Meta/Digestion/atoms/sha256/74adbacf6a0828dad5ee3cf8f97a8e9e288a3eda2c62e78a0fe2cfeb75c98ca7",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/docs/develop/theory/METRIC_HIDDEN_BETTI_SENSOR_AND_FREQUENCY_COUNTS.md#10-exact-weighted-adjacency-classes-at-one-frequency",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/747324791172976f0477cd4aef8626ff6b895821/docs/develop/theory/METRIC_HIDDEN_BETTI_SENSOR_AND_FREQUENCY_COUNTS.md#11-gaussian-observations-at-the-same-fixed-sensors",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/183"
+    ],
+    "request": 1149,
+    "request_kind": "formalization",
+    "source_digest": "ada773d95d58613be2811b79ceb01856005ac6b2ef36db6eaaf20ac56a123cfc",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact metric-graph adjacency counts and Gaussian recovery",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp character bound for four-color Cayley graphs omitting a rainbow square type” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2410.11028v2",
+      "https://arxiv.org/html/2511.21680v4#S1",
+      "https://drive.google.com/file/d/1W2Ix4rQbzuekfiVJTamkiqakKhEkzy55/view"
+    ],
+    "request": 1150,
+    "request_kind": "formalization",
+    "source_digest": "eca56523b58ddd428971738bab37ffbee823289f02719f3d40ec59ae2f0f22aa",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp character bound for four-color Cayley graphs omitting a rainbow square type",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recover Gibbs temperature from a finite local Virasoro jet and order Monster twisted entropies” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1208.6254",
+      "https://arxiv.org/abs/1601.05412",
+      "https://arxiv.org/abs/1606.00344"
+    ],
+    "request": 1151,
+    "request_kind": "formalization",
+    "source_digest": "dd6a5a132cacadb8487f3d4831adaccde74fb41a53f1fc1481e7d13b1272870f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover Gibbs temperature from a finite local Virasoro jet and order Monster twisted entropies",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Copywise memory obstruction for exact binary Gibbs Petz recovery” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/54b4d83f8aa71cb38c72f571d43507f11ea6ee9d/Meta/Digestion/atoms/sha256/6c77990a5e10b5297f722d898da0ed19c2ae2b42ec8e0696fdcbeee90b9149a0",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/54b4d83f8aa71cb38c72f571d43507f11ea6ee9d/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#89-exact-binary-gibbs-matching-with-finite-memory-deficiency",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/184"
+    ],
+    "request": 1152,
+    "request_kind": "formalization",
+    "source_digest": "0bf362b56ff9ef3cebff70d07f89ce3dea8cff132ac1f698104da019d4abdd19",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Copywise memory obstruction for exact binary Gibbs Petz recovery",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Classify Hadamard-convolution antidegradability with and without the purifying reference” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0510148",
+      "https://arxiv.org/html/2302.08423v2",
+      "https://arxiv.org/html/2401.12105v3",
+      "https://arxiv.org/html/2607.11793v1",
+      "https://arxiv.org/html/2611.40317v1#S3",
+      "https://arxiv.org/html/2611.40317v1#S6",
+      "https://doi.org/10.1103/qnz3-4fsc"
+    ],
+    "request": 1153,
+    "request_kind": "formalization",
+    "source_digest": "409f1b78c1e0295a180f9339f48931cdbb77a95f990db7a3883780dc9ad45737",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Classify Hadamard-convolution antidegradability with and without the purifying reference",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude carrier 22 under original L2 and NC and the proper-face classification” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/math/0606757",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7309895024",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7310244931",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7310337590",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7312168353",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7315196330",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dev/docs/develop/theory/QUANTUM_ORIGIN_BINARY_TANGENT_CLOSURE_AND_GLOBAL_NONCOLLAPSE_XIII.md#L535",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/QutritSchurPlane.lean"
+    ],
+    "request": 1154,
+    "request_kind": "formalization",
+    "source_digest": "bff4ecf7002b386136fdba1274e04974de065b03c0d7969ccf7a0f36508b1089",
+    "state": "preparing",
+    "statement": "Let C be a closed pointed generating cone of real homogeneous dimension 22 with a strictly positive original unit and compact normalized base K. Use the entire original effect interval. Assume the original L2 actual binary-face condition and original NC proper distinguishability-face condition. Assume every nonempty proper actual face of K is affinely isomorphic to the complex density base of rank one, two, three or four. Then C does not exist.\n\nThe proof establishes compact original purity and excludes both the four-level and qutrit branches. It advances the finite-carrier reduction of XIII160.34. The implication in arbitrary finite dimension remains open. The conditional result concerns static state geometry.\n\nThe three Codex CLI reviews separately approved the compact-purity obstructions, the qutrit-only compactness argument, and the mixed-limit exclusion in the four-level case. In the proof parts below, rank-one images of limiting charts are normalized limits of original pure points and may have mixed rank. The compact-branch notes are written under compact purity, which the mixed-limit argument supplies.\n\nFor formalization, first reuse the existing original pure-lift injectivity and exact shared-binary span in QutritPureLift and QutritSchurPlane. The primary new proof debt is the signed crossing and inverse-compression argument, the global continuity and incidence of original pure binary tangents, and the topology of the required sphere bundles and support quotients.\n\n[Original XIII160.34](https://github.com/the-omega-institute/trureturing-source-theories/blob/dev/docs/develop/theory/QUANTUM_ORIGIN_BINARY_TANGENT_CLOSURE_AND_GLOBAL_NONCOLLAPSE_XIII.md#L535) · [Carrier-21 proofs and inherited lemmas](https://github.com/the-omega-institute/trureturing-requests/issues/1119) · [QutritSchurPlane](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/QutritSchurPlane.lean)\n\n### Reduction of carrier 22 to the companion compact-purity proofs\n\nAssume original L2 and NC with every nonempty proper actual face affinely isomorphic to D₁, D₂, D₃ or D₄. The no-binary-coatom bound applies in affine dimension 21. The companion four-level compact proof and qutrit-only compact proof exclude compact original purity. It suffices to rule out mixed original pure-point limits. An interior mixed limit in a coatom is impossible by the midpoint argument. The companion crossing-qutrit proof excludes all rank-three mixed limits, including nonmaximal qutrits. A rank-four mixed state must be in the relative interior of a four-level coatom, so the only possible mixed limits are rank two in actual binaries.\n\nIn the presence of a four-level coatom, every bad binary B is disjoint from every four-level coatom. A binary meeting one at a singleton is excluded by the crossing proof from carrier 21. The odd comparison map has dimension-five target in carrier 22, and Borsuk–Ulam still supplies a zero on S⁵. If a bad binary lies in a four-level coatom F, take a fixed pure p outside F and a limiting binary chart from p to a pure sequence approaching x∈ri B. Its centre lies in the boundary. The support there contains the whole chart image and the actual join of B and p, which is a qutrit by compact fixed-point neighbours. A local exposing support for that qutrit in a containing proper face vanishes at the two distinct reference sphere points mapping to p and x. Its pullback is identically zero, so the whole limiting chart lies in the qutrit. Inside that chart the original support g exposing F vanishes precisely at the reference point mapping to x, by the ball support rule and g(p)>0. If every other reference sphere image were pure, the compact pure locus of this fixed qutrit would make x pure. Some other sphere image is therefore a mixed pure limit outside F. It has rank two because the qutrit interior case has been excluded. Its support binary intersects the original B at a pure singleton by the support rule in C³. This is the excluded crossing-binary case.\n\nFix a remaining bad binary B. The compact fixed-pure-neighbour argument makes F(B,p) a proper actual qutrit for every exterior pure p, and it is a coatom because no four-level face contains B. More generally all the bad binaries have this property. As in the carrier-21 qutrit proof, any two distinct bad binaries have a common proper face by the midpoint limit, hence a qutrit because neither binary meets a four-level coatom. They meet at a pure singleton. The bad-binary saturation proof only requires the qutrit coatoms through the bad binary, and the propagation proof takes a limit in the qutrit generated by a bad binary and the exterior anchor, with mixed rank three excluded. Thus every pure point belongs to a bad binary. The argument with two intersecting bad binaries and a third outside their join shows that all bad binaries pass through one common pure point. It also gives the calibrated pencil chart continuity from the earlier proof. For clarity, in any limit at an exterior pure anchor p the calibrated upper binary and lower pivot remain fixed and the limit lands in F(B,p). A scalar off-diagonal contraction of modulus less than one would produce mixed rank-two limits on binaries through p with every pure ray of B. A core ray other than the common point contradicts the just-proved incidence. Hence the chart limit is nondegenerate.\n\nLet E evaluate a positive basis of the span of original supports annihilating B, and let λ be the sum of its coordinates. It exposes B, each exterior pure readout ray is exposed with positive preimage exactly one pencil qutrit outside B, and m=rank E≤2+(22−14)=10 from the exact shared-binary span formula. Normalize E by λ in a fixed four-level coatom F, which is disjoint from B. Its restriction to the pure rays of F is injective. Equal normalized readouts for distinct pure rays would put their actual binary in a pencil qutrit containing B, impossible for disjoint binary supports inside a qutrit. If m≤9, this injects CP³ into affine space of dimension at most eight by a linear readout on the λ-one base of F. The earlier pure-state tomography obstruction rules this out. The λ-one base is a standard density base after congruence by the positive Hermitian representative of λ.\n\nIf m=10, choose the pure CP² of any actual qutrit inside F. Its distinct pure points p give distinct pencil qutrits Q_p, and continuous calibrated charts give the continuous real rank-four subbundle of (ker E)/W_B with fibres\n     \n    (W_(Q_p)∩ker E)/W_B.\n \nTheir pairwise intersections are zero. The ambient real dimension is 22−10−4=8. Unit vectors of this compact sphere bundle therefore inject into S⁷. The seven-manifold domain maps onto S⁷ by invariance of domain and connectedness. But its S³ bundle over CP² has π₂=Z by the homotopy exact sequence, whereas the sphere has π₂=0. This excludes m=10 and hence every bad binary in the four-level branch.\n\nWhen there are only qutrit coatoms, the companion qutrit-only compactness proof excludes all mixed limits. This completes the reduction to compact purity. Combined with the compact-purity exclusions, it excludes homogeneous carrier dimension 22 under original L2, NC and the rank-at-most-four proper-face classification. The dimension-free implication remains open.\n\n### Rank-three mixed pure limits are impossible in homogeneous carrier dimension 22\n\nAssume original L2 and NC and the classification of nonempty proper actual faces by the complex density faces of ranks at most four. Suppose a mixed pure limit x lies in the relative interior of an actual qutrit Q. The compact fixed-pure-neighbour argument puts the join of Q and any pure point in a proper face. Since pure points generate the ambient cone, a four-level coatom F contains Q, and there is an original pure point p outside F. The actual join J of Q and p is a four-level coatom.\n\n#### Move to a bad qutrit crossing a fixed four-level coatom\n\nChoose pure x_n→x and take a limit of bounded binary charts of F(p,x_n) with one pole fixed at p. The limit chart lies in J. Indeed the limit centre lies in the boundary, and a supporting face at that centre contains the entire image and both p and x. This gives J by maximality. Two distinct reference sphere points map to p and x because the outputs differ. Change the input by a positive congruence so those reference rays are the two coordinate pivots. In the four-level coordinates of J, arrange that p is the first pivot and Q is the complementary block. This is possible by a congruence fixing the space of Q, even if p was not orthogonal to it in any original chart. Scale the pure pivot of the input so the induced positive map is E₀₀↦E₀₀ and E₁₁↦diag(0,X) with X positive definite of order three. All rank-one output rays after original normalization belong to closure(P), since this positive map came from a compact limit and the trace-one unit stays positive on the input cone.\n\nPositivity near each endpoint for both signs of a small perturbation makes the two diagonal blocks of the off-diagonal input vanish. Thus for a fixed phase, the image of a pure ray with coordinates (1,t) has matrix\n     \n    M_t = [1, t v*; t v, t² X].\n\nHere X−vv* is positive semidefinite. If it had rank three, the output for any t≠0 would be a mixed pure limit in the relative interior of the coatom J, impossible by the midpoint argument with a pure point outside J. Thus it has rank two. For t≠0, the range of M_t is span_C(e₀+t v, W) where W=ran(X−vv*) has complex dimension two. This makes the actual qutrit Q' given by this support a mixed-limit qutrit with Q'∩F precisely the binary B on W. In fact J∩F=Q by maximality and the support rule. The rank-three state M_t is in ri Q', and the only portion of its support in Q is W.\n\n#### The crossing-qutrit pencil forces too large an isotropic space\n\nFix any such Q', F, B and an exterior original pure pivot p in Q'. Identify span F with Herm₄(C), write U for the complex two-dimensional support of B, and let g expose F. Rescale p to p₀ with g(p₀)=1. For each complex line ℓ in U^⊥, let T=U+ℓ. The join of Q' and a pure ray of ℓ is an actual four-level coatom G_T, because Q' contains a relative interior mixed pure limit and the compact fixed-neighbour argument applies. Its intersection with F is the qutrit on T. Calibrate its exact cone chart on the upper Herm(T) core and p₀ pivot, giving external pure rays\n     \n    R_T(z)=p₀+X_T(z)+zz*,  z∈T,\n\nwith X_T real linear and in ker g. The restrictions X_T|U can be chosen equal for all T. Indeed the induced charts of the common Q' fix the whole upper Herm(U) and lower pivot. Their only relative freedom is a unit phase on the off-diagonal column, using the PSD₃ congruence or transpose-congruence classification and the fact that a transpose cannot preserve every ray in the complex two-dimensional core. A lower-pivot phase on each G_T aligns them.\n\nThe support quotient (ker g)/(span F) has real dimension five. Hence for any T, some nonzero v∈T satisfies A=X_T(v)∈span F. Such a v cannot be in U. If it were, A would be the same for every T. Every difference\n     \n    R_T(z+v/2)−R_T(z−v/2)=A+zv*+vz*,  z∈T,\n\nhas inertia (2,2) in F by signed spectral crossing. In particular A is invertible. The rank-one determinant formula with z proportional to v first gives v*A⁻¹v=0. The two-column update formula then yields the determinant ratio |1+v*A⁻¹z|². As T is complex linear, nonsingularity for all z implies v*A⁻¹T=0. For v∈U this would hold for all T, which span C⁴, contradicting invertibility of A. Fix v∈T outside U and retain the same inverse identity within that T.\n\nWrite N=T^⊥, choose a vector n spanning N and normalize it. The inverse identity means A⁻¹v spans N, hence A n=κv for a nonzero complex scalar κ. Write U^⊥=ℓ⊕N. For u∈U set A_u=A+uv*+vu*. Every A_u is invertible and satisfies v*A_u⁻¹T=0 by the same translated determinant calculation. Moreover A_u n=κv. One can choose u so A_u has no eigenvector in U^⊥, and the same holds for A_u+t vv* for all sufficiently small real t. If the component v_U is nonzero, the column of the U^⊥→U block at n is κv_U. Its column at a unit vector of ℓ can be made any vector of U by varying u, since v has a nonzero component along ℓ. Choose it independent of κv_U, so this block is injective under small t perturbations. If v_U=0, the column at n is zero. Choose u so the column at ℓ is nonzero. The kernel of the U^⊥→U block is then N, which has no eigenray because A_u n=κv∉N. Adding t vv* in this second case does not change those columns or the image of n.\n\nFor such u let M_t=R_T(u+t v)−R_T(u)=t(A_u+t vv*) for nonzero sufficiently small t. The anchor R_T(u) belongs to Q'. For each nonzero e∈U, M_t has inertia (2,2) and no eigenvector in U^⊥. We claim\n     \n    e*M_t⁻¹e ≤ 0.\n\nIndeed if this entry were positive, set A₀=−M_t=R_T(u)−R_T(u+t v). The entry e*A₀⁻¹e is negative. The rank-one determinant formula and interlacing give inertia (3,1) for A₀+s ee* at sufficiently large s>0. Write its spectral signs as D_+−D_−. The crossed positive equality\n     \n    R_T(u)+s ee*+D_− = R_T(u+t v)+D_+\n\nlies in the proper face generated on the left by Q' and the pure ray of D_−. The face is proper because Q' is a mixed-limit qutrit. It contains B and the rank-three support face of D_+ inside F. The negative eigenray of A₀+s ee* cannot belong to U^⊥. On U^⊥ that perturbation leaves the action unchanged, and −M_t has no eigenray there. Therefore U is not contained in the orthogonal complement of this negative eigenray, which is the support of D_+. The span of U with that positive support is all C⁴. Faciality puts the whole F into this proper face, together with the exterior anchor R_T(u), contradicting maximality. This proves the claim.\n\nFor e∈U, the rank-one inverse formula and v*A_u⁻¹ T=0 show e*M_t⁻¹e=t⁻¹ e*A_u⁻¹e. Applying the claim for both signs of small t gives e*A_u⁻¹e=0 for every e∈U. Hermitian polarization and v*A_u⁻¹ T=0 now make T=U+Cv a totally isotropic complex three-dimensional space for the invertible (2,2) form A_u⁻¹. Its maximal isotropic complex dimension is two, a contradiction.\n\nTherefore no mixed pure limit has an actual qutrit as its minimal face. This reaches dimension 22 because the support quotient has dimension five while each chart tangent domain has real dimension six. It uses original cone effects via compact fixed-point neighbours, with no extension of proper-face effects. [Carrier-21 signed crossing and fixed-neighbour argument](https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7310337590)\n\n### Original purity is compact in the qutrit-only carrier-22 branch\n\nAssume original L2 and NC in homogeneous real dimension 22 and the actual proper-face classification by the complex density faces D₁ through D₄. Suppose there is no four-level coatom. The binary-coatom obstruction applies in affine dimension 21. Thus every coatom is an actual qutrit. We prove that original purity is compact, closing this branch together with the separate compact-qutrit obstruction.\n\nUse the carrier-21 compactness argument through the bad-binary star and pencil continuity. Its steps for compact fixed-pure neighbours, bad-binary saturation, propagation, singleton incidence and the nondegenerate pencil chart at an exterior pure anchor use only the qutrit-only face geometry. They apply unchanged in dimension 22. In particular, any proposed mixed limit lies in a bad binary B, every original pure point outside B generates a qutrit coatom Q_p with B, and the pencil charts are continuous near an exterior pure anchor up to their remaining phase. All bad binaries pass through one pure point o, and every binary through o is bad. Here W_D denotes the real homogeneous span of a face D.\n\nLet E evaluate a basis of the span of the original positive supports vanishing on B, and λ be the sum of those coordinates. As before, λ exposes B, and the positive preimage of the readout ray of any exterior pure p is Q_p outside B. The dimension of W_(Q_p)+W_(Q_q) for two different pencil members is 14. Since E has rank at most two on that sum, m=rank E satisfies m≤2+(22−14)=10.\n\nSuppose an actual qutrit coatom L is disjoint from B. The same signed-spectrum and exposed-readout argument as in dimension 21 gives injectivity of E on W_L. In detail, normalize its positive λ by congruence in the qutrit. A nonzero vector in the kernel is traceless and indefinite, with one spectral sign of rank one. The readout of that sign is extreme, so all the other pure spectral atoms have the same normalized readout. Their actual binary would lie both in L and in a pencil qutrit containing B. This would place two disjoint binary supports in one qutrit. It follows that 9≤m≤10. On the pure CP² of L the pencil members Q_p are all distinct.\n\nIn the real space (ker E)/W_B consider the subspaces\n\n    V_p = (W_(Q_p)∩ker E)/W_B,   p∈ext L.\n\nEach has dimension four, because the complementary scalar pivot has positive λ and is the only nonzero readout coordinate up to scale on Q_p. Distinct subspaces meet only at zero by the exact shared-binary span theorem. For m=10 the ambient dimension is eight and the bundle argument from carrier 21 gives a contradiction. We handle m=9 by identifying the structure group and applying a cohomology operation.\n\nFix a single exact trace chart of the core B, and for each p use an exact linear PSD₃ chart of Q_p that restricts to that chart on the upper two-by-two block and takes the lower pivot to the original normalized p. A chart can be calibrated by an upper-block cone automorphism and by a congruence fixing the upper block and sending the third basis vector to a representative of p. The remaining transformations between any two charts with these calibrations fix both diagonal blocks pointwise. They are conjugations by diag(I₂,ζ), |ζ|=1. To justify this, real-linear PSD₃ cone automorphisms are congruence or transpose followed by congruence. Fixing all upper rank-one pure rays fixes the upper complex-linear map up to one phase and rules out a conjugate-linear map. Fixing the exterior pivot gives the independent lower phase. Equivalently, positivity makes the change on the off-diagonal column map every z into Cz, so it is a complex scalar, and applying positivity to the inverse gives modulus one.\n\nThese charts admit continuous local choices over ext L. The bounded chart convergence at a pure anchor, established in the carrier-21 compactness proof, says every limit of such calibrated charts is a calibrated chart at the limiting anchor. Boundedness uses J_p(I₃)=J_B(I₂)+p on the compact normalized base and positivity on −I₃≤X≤I₃. Locally choose a fixed real functional nonzero on the two-plane formed by the images of the off-diagonal input ze₁, z∈C. Choose the single phase maximizing its value at e₁. It is unique because the restriction is nonzero, and the subsequential limit argument gives continuity. Consequently the local identifications of V_p with the complex off-diagonal column C² have transition maps scalar multiplication by a unit complex number. The real four-plane bundle V is the realification of a direct sum of two copies of one complex line bundle. Its second Stiefel–Whitney class vanishes because its first Chern class is twice that of the line.\n\nFor m=9 the ambient quotient has real dimension 22−9−4=9. Unit vectors in these pairwise disjoint subspaces give a continuous injection of the compact unit sphere bundle S(V) into S⁸. We show that such an embedding is impossible. Work over F₂. Let w∈H²(CP²) be the generator and u∈H⁴(Th V) the Thom class. The exact sequence of the disk and sphere bundles gives connecting isomorphisms from H⁵(S(V)) to H⁶(Th V) and from H⁷(S(V)) to H⁸(Th V), since the disk bundle retracts to CP² and all the relevant base degrees exceed four. By stability, the Thom identity and orientability,\n\n    Sq²(wu) = (w² + w w₂(V))u = w²u ≠ 0.\n\nHence Sq² is nonzero from H⁵(S(V);F₂) to H⁷(S(V);F₂). If the sphere bundle embeds as a compact K⊂S⁸, write U=S⁸∖K and choose b∈H⁰(U;F₂) with connecting class δb pairing nontrivially with Sq²z for a class z of degree five, by Alexander cap duality. On a neighborhood of K extend z to c. All positive squares of δb vanish by stability and instability on a degree-zero class. Relative Cartan therefore gives Sq²(c∪δb)=Sq²c∪δb. The left side maps to zero in H⁸(S⁸) because c∪δb maps to zero in degree six. The right side pairs nontrivially with the fundamental class. This contradiction needs no local flatness of the embedding.\n\nThus every qutrit coatom intersects every bad binary in carrier 22. Finish by the intersecting case in the carrier-21 compactness proof. A qutrit omitting B compresses to a genuine three-ball of readouts with its entire sphere in the exposed set. If m=4, one such section supplies a uniform positive lower bound for all pencil pivots and rules out a mixed pure limit. If m≥5, use two coatoms omitting B with different contacts and an exposed readout outside their two affine three-planes. Its pencil coatom meets each of them only at its prescribed contact. The bad binary through o and an exterior point of this pencil coatom must meet each coatom. It contains both contacts, so it equals B, contradicting its exterior point. This final argument only uses the two three-plane sections and does not require an upper cutoff at m=9.\n\nTherefore P is compact in the qutrit-only branch in carrier 22. The separate compact-qutrit argument excludes this branch entirely. The novelty in the compactness step is the use of w₂(V)=0 to handle the ambient nine-dimensional quotient, where the equal-dimension sphere-bundle obstruction from carrier 21 no longer applies. [Carrier-21 compactness inputs](https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7310244931) · [Carrier-22 compact-qutrit exclusion](https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7315196330)\n\n### The compact-purity four-level branch in homogeneous carrier dimension 22\n\nAssume original L2 and NC, the proper-face classification through complex rank four, and compactness of the original pure locus P. Suppose the homogeneous real carrier has dimension 22 and F is an actual four-level coatom. The binary-coatom dimension bound still excludes binary coatoms. The earlier Euler noncollapse, pure-preserving chart limit and uniform quadratic chord estimates give a compact C^(1,1) pure manifold and its continuous linear tangent union at each pure point, with each tangent vector in a binary tangent plane. No inherited effect-extension assumption is used.\n\nLet H=span_R F≅Herm_4(C) and take an original positive functional g whose cone zero face is F. Put A=P∩F≅CP³. For any exterior pure point p, use the support-one slice g=1. A nonzero vector in the tangent intersection with H is a difference of two equal-support pure lifts obtained from the two signed eigenrays in its binary. The equal support values are positive since the original pure anchor lies outside F. The signed crossing argument gives inertia (2,2) in H. The dimension bound for real subspaces of Herm_4 consisting of nonsingular matrices away from zero gives intersection dimension at most five. The CP³ circle link at the exterior anchor gives tangent dimension at least eight. The quotient in the support-one slice has affine dimension 22−16−1=5, and the oriented circle-bundle argument gives even tangent dimension. It is therefore eight or ten.\n\nIn dimension eight the CP³ circle link fills the tangent sphere. Thus every binary through the exterior anchor meets F, and its support-one pure points are exact Schur parabolas. The compact four-level argument applies with dim(T∩H)=8−5=3, since all pure rays lie in H+T+Rp and span the carrier. The complexified rank-one projection has no rank-one point in the center and its possible projective secant collisions have dimension at most 2+2=4 in the six-dimensional Segre. The second-order jet therefore lifts through finite birational normalization, and rank-one polynomial factorization gives the same pure-ray-bijective linear PSD₅ lift as in carrier 21. Its real kernel has dimension 25−22=3. Oddness of the 5×5 Hermitian determinant supplies a nonzero singular matrix already on a two-plane in the kernel, contradicting the same L2 spectral argument against kernel rank at most four.\n\nFor the ten-dimensional case, first prove the exact tangent intersection at each pure h∈F:\n \n    T_hP ∩ H = T_hA.\n \nUse original-unit normalization, and write h=ee* in the trace chart of F. The space T_hA is the entire six-real-dimensional off-diagonal block space between Ce and e^⊥. Every vector in T_hP∩H outside T_hA is tangent to a binary through h that does not lie in F. In its actual 2×2 chart, its signed spectral rays are distinct, both outside F and have equal positive g-mass. The mass is equal because g vanishes on T_hP, and positivity holds because neither eigenray of a nonzero off-diagonal tangent at h equals the pivot h. Consequently this vector has inertia (2,2) in H by signed crossing. Adding any off-diagonal vector from T_hA keeps it outside T_hA, so every such shift has inertia (2,2) as well. In the 1+3 block decomposition of H write these shifts as [α,z*;z,D], where z runs over all C³. At z=0, inertia (2,2) implies D is invertible and indefinite. Select z with z*D^(-1)z=α, possible because the real quadratic form is indefinite. The block determinant then vanishes. This proves the asserted intersection.\n\nNow let π be the homogeneous quotient by H. The support-one observation q:P∖A→{ḡ=1}≅R⁵, q(p)=π(p)/g(p), is proper. For p approaching A take a nearest point h in the compact smooth submanifold A. The unit chords (p−h)/||p−h|| have subsequential limits in T_hP perpendicular to T_hA by the quadratic chord estimate and the nearest-point condition. The exact tangent intersection implies their π-images stay away from zero. Since g annihilates the pure tangent at h, g(p)=O(||p−h||²) by the same estimate, and q(p) diverges as p approaches A. Compactness handles every other sequence. At every exterior point the derivative has full rank five. Indeed, in the support-one slice its kernel is exactly the tangent intersection with H, which has dimension at most five, while the domain tangent dimension is ten and the target dimension five.\n\nA nonempty proper submersion q onto its Euclidean target is surjective since its image is open and closed. Its fibres are compact five-manifolds. Here it is a locally trivial fibration and is trivial over R⁵. One may use the C^(1,1) structure directly. The orthogonal complement of the tangent kernel gives a locally Lipschitz horizontal lift of each target coordinate direction, because Dq has locally Lipschitz coefficients and constant full rank. Lift straight line segments from a fixed target point. Properness keeps the lifts in a compact subset over each segment, so the ODE is defined for the full segment and depends continuously on the initial point and direction. Lifts of reversed segments give the inverse. Thus P∖A is homeomorphic to R⁵×M for the nonempty compact fibre M. In particular H_c⁵(P∖A;F₂)≅H⁰(M;F₂)≠0, by one-point compactification and the degree-five suspension.\n\nOn the other hand, the binary circle bundle with sphere S⁹ gives H*(P;F₂)=F₂[a]/(a⁶) by the Thom model, |a|=2. Anchor the binary stereographic model at h∈A. The Thom generator restricts to the generator on the pure CP¹ of a binary in A through h. Hence H⁴(P;F₂)→H⁴(A;F₂) is surjective, since a² restricts to the square of the generator on CP³. The compact pair sequence and H⁵(P;F₂)=0 give Ȟ⁵(P,A;F₂)=0. This equals H_c⁵(P∖A;F₂), a contradiction.\n\nThis completes the compact-purity four-level case in carrier 22. Together with the compact qutrit-only result, the next remaining question is whether original purity is compact in dimension 22 under the proper-face classification. For a bad binary crossing a four-level coatom, the previous Borsuk–Ulam argument still works because the odd target has dimension five. Other mixed-limit types need their own reduction. [Signed crossing and compact four-level argument](https://github.com/the-omega-institute/trureturing-requests/issues/1119) · [Causin–Pirola, nonsingular Hermitian subspaces](https://arxiv.org/abs/math/0606757)\n\n### Compact qutrit-only models in homogeneous carrier dimension 22\n\nAssume original L2 and NC, the same classification of nonempty proper actual faces as complex state spaces of rank at most four, no four-level proper actual face, and compact original purity. A cone of real homogeneous dimension 22 cannot meet these hypotheses. This is a conditional continuation of the carrier-21 result.\n\nThe binary-coatom dimension bound applies in affine dimension 21, so every binary has an actual qutrit coatom as a container. Compact purity and Euler noncollapse give the continuous linear tangent union. Its dimension d is at least six from the link over an exposed qutrit. It is at most twelve by signed pure-lift injectivity into the support-one quotient by that qutrit, and is even by the orientable binary circle bundle. The only dimensions to consider are therefore 6, 8, 10 and 12.\n\nFor d=6 the same complete Schur affine planes fill the support-one quotient R¹²: the CP² link fills the tangent sphere, forcing binary incidence between a fixed qutrit and every other qutrit. This contradicts injectivity of the pure-lift quotient. The exterior pure locus is a countable union of compact subsets of the six-dimensional pure manifold. Their images are compact and have covering dimension at most six, so they cannot cover R¹² by the Baire theorem.\n\nFor d=8 the compact rank-three boundary incidence proof applies with the boundary sphere S²⁰. The Poincaré dual of every actual qutrit's CP² is still the square of the degree-two Thom generator, so any two qutrits meet. The original support-maximizer fibres are still binary spheres or contractible. For each compact boundary subset X inside the rank-three stratum, its incidence space has dimension at most 16 by projection to the eight-dimensional pure locus and the at-most-eight-dimensional qutrit fibre. If a contractible-fibre chart exists, embed S¹⁹ in it and apply Vietoris–Begle. If every fibre is spherical, select a local continuous maximizer on the varying binary spheres and embed a closed 20-ball into the incidence space. Both contradict the dimension bound.\n\nFor d=10 and d=12 use the compact quotient across a qutrit in its support-one form. If H is an exposed qutrit, write A=P∩H and π for projection by the homogeneous span of H. The map p↦π(p)/g(p) identifies P∖A with its image in R¹² and is proper. The compact-purity tangents and quadratic chord bound prove this in the same way as in the carrier-20 argument. For a nearest pure h of H to an approaching exterior pure point p, the normalized displacement has subsequential unit limits in T_h and perpendicular to T_h A. The binary-to-qutrit signed span intersection gives T_h∩span H=T_h A. Hence the quotient displacement is bounded below by a positive multiple of ||p−h||, while g(p)=O(||p−h||²) because g vanishes on T_h. The support-one readout diverges as p tends to A. Compactness and pure-lift injectivity then give P/A⊂S¹².\n\nFor d=10, the quotient has Ȟ⁹=0 and a nonzero Sq⁴ from Ȟ⁶ to Ȟ¹⁰, so the carrier-21 relative Cartan proof in S¹² applies verbatim. For d=12, the mod-two Thom ring is F₂[a]/(a⁷). In degrees six and twelve the quotient map is a cohomology isomorphism because A≅CP². A compact subset of S¹² with nonzero Ȟ¹² must be all of S¹² by Alexander duality. Its nonzero Ȟ⁶ prevents this. This excludes d=12.\n\nTogether these arguments exclude the compact qutrit-only branch in carrier 22. Deriving compact original purity in carrier 22 and excluding its four-level branch are separate parts of the next dimension. The specific novelty here is the combined dimension-22 exclusion under the stated compactness premise. [Carrier 21, degree-four square](https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7309895024) · [Carrier 21, compact rank-three incidence](https://github.com/the-omega-institute/trureturing-requests/issues/1119#issuecomment-7312168353) · [Frozen qutrit span and affine readout](https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Foundation/QutritSchurPlane.lean)",
+    "target": null,
+    "title": "[Formalization] Exclude carrier 22 under original L2 and NC and the proper-face classification",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp vanishing-center-mass star transport limit” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b6db07e53c975eea803dfeef0da46af03c76defc/Meta/Digestion/atoms/sha256/052eba6ce85bc4020053913069d10f0c5d2001bd0894e2cb328d271229133ff8",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b6db07e53c975eea803dfeef0da46af03c76defc/Meta/Digestion/atoms/sha256/0ac958e65851c78e3e5458cbd69e3bffaf627989aaa3aa2028c46e0728d0661a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b6db07e53c975eea803dfeef0da46af03c76defc/Meta/Digestion/atoms/sha256/7314d3e9fe35d64ec2754924db3e556d22fe46eccc03179ede9793b45ee52497",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b6db07e53c975eea803dfeef0da46af03c76defc/Meta/Digestion/atoms/sha256/7391cec81f22d32af6227225c770a026983b4f8f4cf94d6ce39ff98e0efb772a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b6db07e53c975eea803dfeef0da46af03c76defc/docs/develop/theory/VANISHING_CENTER_MASS_STAR_TRANSPORT.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/185",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Combinatorics/SpectralGraph/ZeroMassTriangleHeat.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Divergence/MeanKernels/LogarithmicMeanSandwich.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Quantum/Matrix/SchurMinimum.lean"
+    ],
+    "request": 1155,
+    "request_kind": "formalization",
+    "source_digest": "18163af792b0600e1775d51fe982a2b9beb7495ba9e89c9598e341eaf19548e6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp vanishing-center-mass star transport limit",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the wide homotopy collar obstruction for Guilbault–Tinsley’s Section 6 examples” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://doi.org/10.2140/pjm.2017.288.87",
+      "https://msp.org/pjm/2017/288-1/pjm-v288-n1-p06-p.pdf"
+    ],
+    "request": 1156,
+    "request_kind": "formalization",
+    "source_digest": "228b77f158c4c5e79324d73e269f8430c65e77f46ea13b3b9cd4e679815fb034",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the wide homotopy collar obstruction for Guilbault–Tinsley’s Section 6 examples",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize nice grid certificates for 12n_79 and minimal 9_42” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2610.16514",
+      "https://arxiv.org/pdf/1010.2916#page=5",
+      "https://arxiv.org/pdf/2007.05711#page=5",
+      "https://arxiv.org/pdf/2602.02642v1",
+      "https://arxiv.org/pdf/2602.02642v1#page=11",
+      "https://arxiv.org/pdf/2602.02642v1#page=5",
+      "https://arxiv.org/pdf/2602.02642v1#page=6",
+      "https://arxiv.org/search/?query=9_42+nice+grid+diagram&searchtype=all",
+      "https://arxiv.org/search/?query=fibered+knot+unique+maximal+grid+state&searchtype=all",
+      "https://github.com/paulitzlinger/griddiagrams/blob/e76c64ea8bdf7b30efe5a08156b64562d04ff1a5/data/knotinfo.csv#L712",
+      "https://github.com/the-omega-institute/trureturing/blob/9fd254bcbc79baa5d68451806e85869c5e0abc2a/Blueprint/D5/S3/Topology/FiniteMatchingComposition.md",
+      "https://github.com/the-omega-institute/trureturing/blob/9fd254bcbc79baa5d68451806e85869c5e0abc2a/D5/S3/Topology/FiniteMatchingComposition.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/9fd254bcbc79baa5d68451806e85869c5e0abc2a/Library/Topology/mishraraundal2021weaving.md",
+      "https://github.com/the-omega-institute/trureturing/tree/9fd254bcbc79baa5d68451806e85869c5e0abc2a/Library/Topology",
+      "https://github.com/the-omega-institute/trureturing/tree/9fd254bcbc79baa5d68451806e85869c5e0abc2a/Requests",
+      "https://knotinfo.org/descriptions/grid_notation.html",
+      "https://openalex.org/W7127574565",
+      "https://paulitzlinger.github.io/",
+      "https://paulitzlinger.github.io/pdf/no_stab.pdf",
+      "https://paulitzlinger.github.io/pdf/with_stab.pdf#page=1039",
+      "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf#page=345",
+      "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf#page=51",
+      "https://web.math.princeton.edu/~petero/GridHomologyBook.pdf#page=88"
+    ],
+    "request": 1157,
+    "request_kind": "formalization",
+    "source_digest": "e66b31d82fe0e6c1c1b3250d72b47e2d4552f73464ebd5c8aaa1ab0d712e3532",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize nice grid certificates for 12n_79 and minimal 9_42",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp logarithmic-mean transport limit with several vanishing hubs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1155",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b3dcb187fd3379677d238b432da7ebfec4f6314f/Meta/Digestion/atoms/sha256/6215067acb2406d88d0b1af665237f240e0572433ed55ebdeb26552cb9729a61",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b3dcb187fd3379677d238b432da7ebfec4f6314f/Meta/Digestion/atoms/sha256/6e4f0707b3f37319ea02d5d29f0a5cd3820145fb89497cb0e3903c63c2d70090",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b3dcb187fd3379677d238b432da7ebfec4f6314f/Meta/Digestion/atoms/sha256/783d5305a0a021c3ec30d187a625806058c2c9d4d65509ec2d670f5c2e242e66",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b3dcb187fd3379677d238b432da7ebfec4f6314f/Meta/Digestion/atoms/sha256/ab1e24f4cabe01c6de417703ed62a6380badf7ab3c56c50e447352c86c8879c3",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/b3dcb187fd3379677d238b432da7ebfec4f6314f/docs/develop/theory/VANISHING_CENTER_MASS_STAR_TRANSPORT.md#6-logarithmic-mean-transport-with-several-vanishing-hubs",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/186"
+    ],
+    "request": 1158,
+    "request_kind": "formalization",
+    "source_digest": "f1289aa5d98fcee9c137118a2f8fba5f8ee914c3a52692f394e55badc1f655d7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp logarithmic-mean transport limit with several vanishing hubs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu cubic theorem on the cold Gibbs marginal at odds (2,16)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ae742cda5fc3d4c39571766703dd4dc5c7c8255a/Meta/Digestion/atoms/sha256/e4559e84d4c6aca3b858e06b38923f6bad346f60b32a01921a4e41ec16265c9f",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ae742cda5fc3d4c39571766703dd4dc5c7c8255a/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_RANK_TWO_AND_UNEQUAL_TEMPERATURES.md#37-wu-cubic-inequality-on-the-cold-gibbs-marginal-slice",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ae742cda5fc3d4c39571766703dd4dc5c7c8255a/docs/develop/wu-cold-gibbs-marginal-20261202/replay.cpp",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/187",
+      "https://the-omega-institute.github.io/trureturing-source-theories/?path=docs%2Fdevelop%2Ftheory%2FContextualSpacetimeQuantum%2FWU_CUBIC_RANK_TWO_AND_UNEQUAL_TEMPERATURES.md#37-wu-cubic-inequality-on-the-cold-gibbs-marginal-slice"
+    ],
+    "request": 1159,
+    "request_kind": "formalization",
+    "source_digest": "ef7aea934a96766b63753d7a0554d5238a53d14636642e860a31f97578a2b12c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu cubic theorem on the cold Gibbs marginal at odds (2,16)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the logarithmic-mean quotient limit with direct hub edges” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1158",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/Meta/Digestion/atoms/sha256/258ce1c0ec74c67f7e8d9f2c2f8c807ee5d692168b36a8e455be3aaf4d3e1a85",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/Meta/Digestion/atoms/sha256/5d7c29240df91d754b8144e01cd036fa2ec93f05b3c92874fa768a52b6c47f17",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/Meta/Digestion/atoms/sha256/7322ac9b609d4026bb939af400c4550df8bb3dafc58210466c4916bec4863fe2",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/Meta/Digestion/atoms/sha256/7ff61c45388dbdbb5b9f0f2ad0decb2ac4f3b806d939a409b87cf8e018e4ca81",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/Meta/Digestion/atoms/sha256/e531aced09fd7fb6f1e3f6c2becb8dfd641d78a30e00514ec1c6ca79696edd14",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/Meta/Digestion/atoms/sha256/fb62096f05df61aefc624680ac247e5055f6cf05c2f78dbf3ed4ae7c6b9f24a6",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5a6857887dd288b136317ea7c86b69c7e9bbb91b/docs/develop/theory/VANISHING_CENTER_MASS_STAR_TRANSPORT.md#10-logarithmic-mean-transport-with-direct-hub-edges",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/188"
+    ],
+    "request": 1160,
+    "request_kind": "formalization",
+    "source_digest": "4a374776ac3c084a0f74c0f0f3cba2743ca80c200381141e4dc60515583e33dc",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the logarithmic-mean quotient limit with direct hub edges",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Finite retained-population bound for ordinary Petz recovery” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dbfac7e52b72d5fcd54409afabeaf10616399897/Meta/Digestion/atoms/sha256/8180b7b815da2c6badd5bb5d872df230e27243c3af4e2fe53af2233b958332fd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dbfac7e52b72d5fcd54409afabeaf10616399897/Meta/Digestion/atoms/sha256/ad2581638a9e386a4e9952077d0d251e3ba52a4558c2f3ce9c9ee513c2f8d282",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dbfac7e52b72d5fcd54409afabeaf10616399897/Meta/Digestion/atoms/sha256/f4da0e3f9669cc7e980e81bfe39e33da26773116db02234e3f4069daa1e81ab1",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dbfac7e52b72d5fcd54409afabeaf10616399897/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L2813",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dbfac7e52b72d5fcd54409afabeaf10616399897/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3119",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/dfaa556238fd201ba128ada4fee22256ed06c757/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L2813",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/184",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/189"
+    ],
+    "request": 1161,
+    "request_kind": "formalization",
+    "source_digest": "e4b5660f532cc62923a66134acfc70d6130a1846788d7ed8524a2b8591a6b0c7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Finite retained-population bound for ordinary Petz recovery",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the cubic-residue eta Fricke closure classification” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2609.06804v1"
+    ],
+    "request": 1162,
+    "request_kind": "formalization",
+    "source_digest": "9a8a38f2624b8fd8aa7c939f3063793011d1497b942a391c100f1bf5983b44c1",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the cubic-residue eta Fricke closure classification",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Characterize and reconstruct Gaussian causal breaks in two-field perturbation dynamics” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1801.09811",
+      "https://arxiv.org/abs/1901.05223v2",
+      "https://arxiv.org/html/2205.03333v1",
+      "https://arxiv.org/html/2504.18648v2#S5.SS1",
+      "https://arxiv.org/html/2611.40765v1#S8"
+    ],
+    "request": 1163,
+    "request_kind": "formalization",
+    "source_digest": "5ddf9bf3823cee31bfb54ea5d0ba11209ab6ce4e390f3cb37ca991bb84c9014f",
+    "state": "preparing",
+    "statement": "Start with a product ρ ⊗ σ, with arbitrary normal system state ρ and a fixed Gaussian environment σ of finite covariance V. In finite mode numbers V is positive definite by the canonical uncertainty relation. Let the symplectic propagators for the first and second intervals in system–environment block coordinates be\n\n    S₁ = [ A  B ; C  D ],       S₂ = [ E  F ; G  H ].\n\nAt the cut, measure an arbitrary system effect M (with 0≤M≤I), record its outcome, and prepare the same system state τ in each outcome. The second interval then acts jointly on the system and the retained environment. A causal break is independent of the past if the conditional final system output for any nonzero-probability M and any ρ depends only on τ. Equivalently, its unnormalized output is the probability of M times a channel on τ independent of ρ and M.\n\nIgnoring the measurement outcome and replacing the system at the cut, the final state is independent of the initial preparation for all ρ and τ if and only if F C=0. Keeping the outcome, every causal break is independent of the past if and only if\n\n    F C = 0,               B V Dᵀ Fᵀ = 0.                      (1)\n\nIn that case the same forward channel factors after every normal system operation at the cut, with the operation's incoming state drawn from the first-interval reduced channel. For one environment mode, (1) is equivalent to B=0 or F=0. These statements also apply when the first-interval input family consists of Gaussians with one fixed covariance and all displacements, since that family suffices for the necessity tests.",
+    "target": null,
+    "title": "[Formalization] Characterize and reconstruct Gaussian causal breaks in two-field perturbation dynamics",
     "translations": {}
   }
 ]
