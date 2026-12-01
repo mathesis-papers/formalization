@@ -34,6 +34,56 @@
       },
       {
         "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Reconstruct Moonshine stress from local Hill responses and prove the BTZ mixture inequality” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1116,
+    "request_kind": "formalization",
+    "source_digest": "3a12e328a2e36319aebf1017835eb35739e461aa31cf2907e88d2ddf563e7d56",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Reconstruct Moonshine stress from local Hill responses and prove the BTZ mixture inequality",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
         "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact joint minimax variance and a three-slot qubit gain for temporal probes” at exact revisions before choosing a library profile."
       }
     ],
@@ -3601,6 +3651,303 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Strict subcritical feedback in the physical Pell rotor",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Identical uninterrupted channels with opposite syndrome spacing advantages” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1801.09811v1",
+      "https://arxiv.org/abs/1805.08227v2",
+      "https://arxiv.org/abs/2412.11220",
+      "https://arxiv.org/abs/2510.20224",
+      "https://arxiv.org/html/2611.41678v1#S6.p6.1",
+      "https://doi.org/10.1515/crll.2001.037"
+    ],
+    "request": 1181,
+    "request_kind": "formalization",
+    "source_digest": "f9763d4d4150f4fc43af4f33a0068a6d964a4da358bc8544b596589a97abc514",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Identical uninterrupted channels with opposite syndrome spacing advantages",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Stabilizer and Fourier obstructions to Corichi Conjecture 15” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2011.14852v2",
+      "https://arxiv.org/abs/math/0612547",
+      "https://arxiv.org/html/2001.08512v4#S2.Thmtheorem1",
+      "https://arxiv.org/html/2611.40238v1#Thmtheorem15"
+    ],
+    "request": 1182,
+    "request_kind": "formalization",
+    "source_digest": "3bcd2cbcc9433402e1211919991e283c13a2d395066f62f68a8aacb9404e2d48",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Stabilizer and Fourier obstructions to Corichi Conjecture 15",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Dimension-free Wu cubic occupation transfer” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.33686v1#S3.E54",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1170",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/Meta/Digestion/atoms/sha256/1acfe36f5897a32b68b056b5c86c694b0a647bc1cdaee1cc612a74f3650d5dd3",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/Meta/Digestion/atoms/sha256/5a335434b974fea9a63ea60fe63d741a2a7c7f370814c28d96039afb17ae3d34",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/Meta/Digestion/atoms/sha256/a34d5c551f26b2cd83575a295f7be3d65e021531168e8846aff0357d964dca7b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/Meta/Digestion/atoms/sha256/b88c867df1127097101793f3952299e28f674cbdc402cd8e212a6c1b74c6153b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/Meta/Digestion/atoms/sha256/e85fcf91b5afb00493874e435e0dc792dd17e2594e1da2e781eb815b568b3fcd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_RANK_TWO_AND_UNEQUAL_TEMPERATURES.md#40-dimension-free-occupation-transfer-for-wus-cubic-inequality",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/docs/develop/wu-auxiliary-cubic-bound-20261202/fixture.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/2f04aebdd633f4f84484057b2577535e31a973ad/docs/develop/wu-auxiliary-cubic-bound-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/194",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/202"
+    ],
+    "request": 1183,
+    "request_kind": "formalization",
+    "source_digest": "f6fe9b64ba64156607ebeca833f901aa75fd896af2d0a81c27b11720d2c97c62",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Dimension-free Wu cubic occupation transfer",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Yang state-order criterion for regulator independence and ordinary Petz convergence” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2609.33815v2#S5.SS3",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1102",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1145",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/Meta/Digestion/atoms/sha256/542d35d77cc6f256c6e2d015626f845fb18d98beb076e1c058bd350b30e00886",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/Meta/Digestion/atoms/sha256/5d902443858916ad1537e287a5556facbe4ea070c269d83ab7af290121a0eea3",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/Meta/Digestion/atoms/sha256/768745097590986f1289af569b471d9ec4baa4a5e2ac32543a471af41fce697a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/Meta/Digestion/atoms/sha256/b2bc1f17d8c3a4b71a5caf366f4a446e8f7343f213db8824fa70002d842a275d",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/Meta/Digestion/atoms/sha256/de8eb37fd947430294a4c8d3ec45784b7de80a5eee6a98e509a23ae09d987e53",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L158-L167",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L169-L235",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L237",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L5-L48",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/cf1da2945df9b79f7970d08e3993f59bc3938fa9/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L97-L127",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/201"
+    ],
+    "request": 1184,
+    "request_kind": "formalization",
+    "source_digest": "d59d08867a9f3512d9a3c6f4c5e0e61cbb9fb84932d1baab6190f3ae698637c6",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Yang state-order criterion for regulator independence and ordinary Petz convergence",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Adaptive mixed DC inference at all metric-graph lead tips” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ea142768b5be2ea7a71f2e3a386af704f89d9d57/docs/develop/metric-mixed-adaptive-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ea142768b5be2ea7a71f2e3a386af704f89d9d57/docs/develop/metric-mixed-adaptive-unrestricted-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/ea142768b5be2ea7a71f2e3a386af704f89d9d57/docs/develop/theory/PASSIVE_METRIC_GRAPH_DIFFUSION.md#L915-L960",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/203"
+    ],
+    "request": 1185,
+    "request_kind": "formalization",
+    "source_digest": "dc715e236f4cdb0f55b17d91bce458c5d58fa65a0e701ec5fc50e236f2208524",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Adaptive mixed DC inference at all metric-graph lead tips",
     "translations": {}
   }
 ]
