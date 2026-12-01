@@ -96,7 +96,7 @@
     "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T05:13:08.613227783Z",
+        "checked_at": "2026-12-01T20:10:21.407435619Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -116,26 +116,26 @@
         }
       },
       "record": {
-        "elaboration_sha256": "dcc75989e22aa54a3bb62c0119dd80bb2966322541418ea3e62736cd5ca8de3e",
+        "elaboration_sha256": "db432ed6e7304e303f0046993c09f8edd77c528649696f699232f2031f61bc23",
         "execution": {
-          "artifact_digest": "sha256:ec7fa315ee6f36d6fae34b561059b4ee2c1bee075204b5ec3a78383157a98aa1",
+          "artifact_digest": "sha256:65728aa275a3dc3be6b042df00512911f846f2564149e8c3a1a940c31237bd4a",
           "run_attempt": 1,
-          "run_id": 46580140365,
-          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46580140365",
+          "run_id": 46733123642,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46733123642",
           "workflow_id": 436292163
         },
-        "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+        "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/hanna-a381355",
-        "revision": "c2796fee3efd5de6e899fab5dad61469747c590f",
+        "revision": "1401780d4cae00224679d16afc88afec3c5b3314",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-c2796fee3efd5de6e899fab5dad61469747c590f"
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-1401780d4cae00224679d16afc88afec3c5b3314"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
     },
-    "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+    "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
     "id": "coprime-schedules",
     "identity": "mathesis-papers/hanna-a381355/coprime-schedules",
     "kind": "written_result",
@@ -148,8 +148,8 @@
       "title": "Integral series for coprime exponent schedules",
       "value": "This identifies precisely why Hanna’s recursive division stays integral and exposes the general lifting mechanism beyond prime exponents. Rational uniqueness is part of the theorem, rather than an assumption about a preselected integer solution. Extend the existing prime-schedule construction to arbitrary integer slopes and all coprime schedules; prove coefficient stability, rational uniqueness and the integral logarithmic derivative uniformly. Reuse #563 and the known prime case when possible."
     },
-    "registry_revision": "c2796fee3efd5de6e899fab5dad61469747c590f",
-    "registry_sha256": "bf45b8f0c5e1573d641381e2ebe5540219664eddf60d829dbf102d98f92e49fb",
+    "registry_revision": "1401780d4cae00224679d16afc88afec3c5b3314",
+    "registry_sha256": "27f25b1cdf5d631960de4f193aed7ca590876762e2af01a2bc84ac7887ffecd5",
     "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
     "request_alias": {
       "request": 565,
@@ -167,7 +167,7 @@
     "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/2a3346045b10b69a52bb55af331d6c54b3f68ec0/versions/v2/manuscript/note.tex",
     "state": "ready",
     "target_sha256": "5d5cc32a033fb6195cc4c20655cef16b2a36da521421ad5d29865351bd5758b2",
-    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/c2796fee3efd5de6e899fab5dad61469747c590f/lean/targets/coprime-schedules/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/1401780d4cae00224679d16afc88afec3c5b3314/lean/targets/coprime-schedules/Target.lean",
     "translations": {
       "en": {
         "statement": "For every integer c and positive schedule m_n for n≥2 with gcd(m_n,n!)=1, exactly one rational formal series has constant term 1, coefficient of x equal to c, and coefficient of x^n in F^(m_n) zero for every n≥2. It lifts from Z[[x]], all coefficients of F′/F are integers, and m_n divides its coefficient of x^(n−1). With c=1 and the one-based prime schedule, this entails the original rational uniqueness, integral coefficients and p_n divisibility for n>1 in Corollary 3.",
@@ -280,7 +280,7 @@
     "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T05:13:08.613227783Z",
+        "checked_at": "2026-12-01T20:10:21.407435619Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -300,26 +300,26 @@
         }
       },
       "record": {
-        "elaboration_sha256": "dcc75989e22aa54a3bb62c0119dd80bb2966322541418ea3e62736cd5ca8de3e",
+        "elaboration_sha256": "db432ed6e7304e303f0046993c09f8edd77c528649696f699232f2031f61bc23",
         "execution": {
-          "artifact_digest": "sha256:ec7fa315ee6f36d6fae34b561059b4ee2c1bee075204b5ec3a78383157a98aa1",
+          "artifact_digest": "sha256:65728aa275a3dc3be6b042df00512911f846f2564149e8c3a1a940c31237bd4a",
           "run_attempt": 1,
-          "run_id": 46580140365,
-          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46580140365",
+          "run_id": 46733123642,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46733123642",
           "workflow_id": 436292163
         },
-        "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+        "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/hanna-a381355",
-        "revision": "c2796fee3efd5de6e899fab5dad61469747c590f",
+        "revision": "1401780d4cae00224679d16afc88afec3c5b3314",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-c2796fee3efd5de6e899fab5dad61469747c590f"
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-1401780d4cae00224679d16afc88afec3c5b3314"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
     },
-    "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+    "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
     "id": "low-coefficients",
     "identity": "mathesis-papers/hanna-a381355/low-coefficients",
     "kind": "written_result",
@@ -332,8 +332,8 @@
       "title": "Low-degree coefficient divisibility",
       "value": "The coefficient congruence makes each division in the recursive construction of Hanna’s integral generating series exact. Coprimality with the factorial is the mechanism, so a prime-only statement misses the useful generality. Prove every low-degree coefficient divisibility uniformly for all positive coprime exponents, including one and composites. The proof should connect integer binomial divisibility to formal power-series coefficients without analytic convergence assumptions."
     },
-    "registry_revision": "c2796fee3efd5de6e899fab5dad61469747c590f",
-    "registry_sha256": "bf45b8f0c5e1573d641381e2ebe5540219664eddf60d829dbf102d98f92e49fb",
+    "registry_revision": "1401780d4cae00224679d16afc88afec3c5b3314",
+    "registry_sha256": "27f25b1cdf5d631960de4f193aed7ca590876762e2af01a2bc84ac7887ffecd5",
     "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
     "request_alias": {
       "request": 563,
@@ -351,7 +351,7 @@
     "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/2a3346045b10b69a52bb55af331d6c54b3f68ec0/versions/v2/manuscript/note.tex",
     "state": "ready",
     "target_sha256": "669eec3f275db0c5fcff5dd1107741693a47cf2a30ed2ed8c32ab70cd910f2a3",
-    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/c2796fee3efd5de6e899fab5dad61469747c590f/lean/targets/low-coefficients/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/1401780d4cae00224679d16afc88afec3c5b3314/lean/targets/low-coefficients/Target.lean",
     "translations": {
       "en": {
         "statement": "For N≥1 and m≥1 with gcd(m,N!)=1 and every B∈1+xℤ[[x]], m divides the coefficient of xʲ in Bᵐ for every 1≤j≤N. This includes m=1 and composite coprime m.",
@@ -464,7 +464,7 @@
     "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T05:13:08.613227783Z",
+        "checked_at": "2026-12-01T20:10:21.407435619Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -484,26 +484,26 @@
         }
       },
       "record": {
-        "elaboration_sha256": "dcc75989e22aa54a3bb62c0119dd80bb2966322541418ea3e62736cd5ca8de3e",
+        "elaboration_sha256": "db432ed6e7304e303f0046993c09f8edd77c528649696f699232f2031f61bc23",
         "execution": {
-          "artifact_digest": "sha256:ec7fa315ee6f36d6fae34b561059b4ee2c1bee075204b5ec3a78383157a98aa1",
+          "artifact_digest": "sha256:65728aa275a3dc3be6b042df00512911f846f2564149e8c3a1a940c31237bd4a",
           "run_attempt": 1,
-          "run_id": 46580140365,
-          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46580140365",
+          "run_id": 46733123642,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46733123642",
           "workflow_id": 436292163
         },
-        "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+        "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/hanna-a381355",
-        "revision": "c2796fee3efd5de6e899fab5dad61469747c590f",
+        "revision": "1401780d4cae00224679d16afc88afec3c5b3314",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-c2796fee3efd5de6e899fab5dad61469747c590f"
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-1401780d4cae00224679d16afc88afec3c5b3314"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
     },
-    "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+    "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
     "id": "variable-shifts",
     "identity": "mathesis-papers/hanna-a381355/variable-shifts",
     "kind": "written_result",
@@ -516,8 +516,8 @@
       "title": "Integral series for variable shifts",
       "value": "A feedback term in the recursion need not destroy integrality: its right side depends only on earlier coefficients. Formalizing this avoids conflating uniqueness over integers with the stronger rational uniqueness needed by the generating-function definition. Generalize the fixed-prime integer construction to arbitrary slopes, integer shifts and coprime schedules, then identify the rational fixed source with its integral lift. Existing fixed-prime divisibility should be reused rather than credited again."
     },
-    "registry_revision": "c2796fee3efd5de6e899fab5dad61469747c590f",
-    "registry_sha256": "bf45b8f0c5e1573d641381e2ebe5540219664eddf60d829dbf102d98f92e49fb",
+    "registry_revision": "1401780d4cae00224679d16afc88afec3c5b3314",
+    "registry_sha256": "27f25b1cdf5d631960de4f193aed7ca590876762e2af01a2bc84ac7887ffecd5",
     "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
     "request_alias": {
       "request": 570,
@@ -535,7 +535,7 @@
     "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/2a3346045b10b69a52bb55af331d6c54b3f68ec0/versions/v2/manuscript/note.tex",
     "state": "ready",
     "target_sha256": "23f97850294955011fede6db9995e4b1ec3690ee561c11b75e5df8317fde0cb7",
-    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/c2796fee3efd5de6e899fab5dad61469747c590f/lean/targets/variable-shifts/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/1401780d4cae00224679d16afc88afec3c5b3314/lean/targets/variable-shifts/Target.lean",
     "translations": {
       "en": {
         "statement": "For arbitrary integers c and t_n and a positive schedule m_n coprime to n!, the shifted diagonal equations coefficient_n(V^(m_n))=m_n t_n coefficient_(n−1)(V^(m_n)), n≥2, with V_0=1,V_1=c have one rational solution, which is integral and has logarithmic coefficient_(n−1) divisible by m_n. In particular the one-based nth-prime source with c=t_n=1 is uniquely determined over Q and has the asserted prime divisibility.",
@@ -582,7 +582,7 @@
     ],
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T18:15:40.579834413Z",
+        "checked_at": "2026-12-01T20:02:36.413305775Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -600,26 +600,26 @@
         }
       },
       "record": {
-        "elaboration_sha256": "7e3373b3cd9ac2f5f50a81c27ff560537a1fd66128a2aeb32e050accecd9154a",
+        "elaboration_sha256": "830b1d41d3f3d077188e58441cb59f92b444aeb3492ff6c2f26379678dd9c531",
         "execution": {
-          "artifact_digest": "sha256:f6c3e50868ef183fc7fbc9fa11d25ea66d4ac18ef0d5249fcf6304445373331e",
+          "artifact_digest": "sha256:fc1fa14c25aceb48bd839e3aa019c3befa35b7ea0db2c6e932f9679cec8b3e95",
           "run_attempt": 1,
-          "run_id": 46711200796,
-          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46711200796",
+          "run_id": 46731834231,
+          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46731834231",
           "workflow_id": 436292225
         },
-        "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+        "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/mccormack-zelinsky-2023-question-38",
-        "revision": "fecc7d65858ef2a18637fcedaee8d16d7eb87172",
+        "revision": "4d669043cba4674d169d62e484aea6b1d9711759",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-elaboration-fecc7d65858ef2a18637fcedaee8d16d7eb87172"
+      "release_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-elaboration-4d669043cba4674d169d62e484aea6b1d9711759"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
     },
-    "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
+    "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
     "id": "sharp-start-exclusions",
     "identity": "mathesis-papers/mccormack-zelinsky-2023-question-38/sharp-start-exclusions",
     "kind": "written_result",
@@ -742,8 +742,8 @@
       "title": "Theorem 1, exclusions at 15 and 30",
       "value": "The two excluded exponents, together with the paper's positive construction, give the sharp starting exponent for strongly pseudoperfect numbers with odd part 15."
     },
-    "registry_revision": "fecc7d65858ef2a18637fcedaee8d16d7eb87172",
-    "registry_sha256": "c8eed3faabc2eeab68f99448d3eb6d1bac43db96e8db2243d12a445e6c616116",
+    "registry_revision": "4d669043cba4674d169d62e484aea6b1d9711759",
+    "registry_sha256": "7e13ee8f65175e3145da2f75341e3441f35919781df6774115adcdab89b4087f",
     "repository_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38",
     "request_alias": {
       "request": 737,
@@ -760,7 +760,7 @@
     "source_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/c3b4b07ecd0106382e153d51e913e87f2b2d9adf/versions/v2/manuscript/note.tex",
     "state": "verified",
     "target_sha256": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
-    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/fecc7d65858ef2a18637fcedaee8d16d7eb87172/lean/targets/sharp-start-exclusions/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/4d669043cba4674d169d62e484aea6b1d9711759/lean/targets/sharp-start-exclusions/Target.lean",
     "translations": {
       "en": {
         "statement": "Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.",
