@@ -3128,5 +3128,479 @@
     "target": null,
     "title": "Formalize exact conditional Umegaki contraction of binary-input classical channels",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Branch-wise adaptive QEC with correlated initialization and a qubit bath” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1901.02173",
+      "https://arxiv.org/abs/math/0511278v2",
+      "https://arxiv.org/html/2611.40533v1#A1",
+      "https://arxiv.org/html/2611.40533v1#A2",
+      "https://arxiv.org/html/2611.40533v1#S5"
+    ],
+    "request": 1173,
+    "request_kind": "formalization",
+    "source_digest": "8ffe47f624791c461c448cf476cbd0ddbceb40ed9bb37b5c8f6d287f222fc80b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Branch-wise adaptive QEC with correlated initialization and a qubit bath",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp relative-entropy memory hidden by fixed quantum reset instruments” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1009.1630",
+      "https://arxiv.org/abs/1801.09811v1",
+      "https://arxiv.org/abs/1805.11341",
+      "https://arxiv.org/abs/1810.10809",
+      "https://arxiv.org/abs/1907.12583",
+      "https://arxiv.org/abs/quant-ph/0305010",
+      "https://arxiv.org/html/2005.07056#S4",
+      "https://arxiv.org/html/2510.13051v2#S5.SS2",
+      "https://arxiv.org/html/2611.40724v1#Sx2",
+      "https://doi.org/10.1103/PhysRevA.98.012108"
+    ],
+    "request": 1174,
+    "request_kind": "formalization",
+    "source_digest": "f894ad7a6f872d467a3cf0c491ccd9a64a2277a461398404e75a459bdfa2dcca",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp relative-entropy memory hidden by fixed quantum reset instruments",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Q6.1 exact values for signed multivertex separator strips” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2603.21449v1#S4.E6",
+      "https://arxiv.org/html/2603.21449v1#S6.Thmlemma1",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/Meta/Digestion/atoms/sha256/2f9cb0c5a99d9878a721d6cc9a00a7acad8c763dba775cbdc57fe45e89ab8b31",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/Meta/Digestion/backfill/meyerovitch-young-variable-positive-advances/residual-open/2f9cb0c5a99d9878a721d6cc9a00a7acad8c763dba775cbdc57fe45e89ab8b31.yaml",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/docs/develop/q61-signed-multivertex-separators-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/docs/develop/q61-signed-multivertex-separators-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/docs/develop/q61-signed-multivertex-separators-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/docs/develop/theory/MEYEROVITCH_YOUNG_VARIABLE_POSITIVE_ADVANCES.md#L1849-L2282",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/docs/develop/theory/MEYEROVITCH_YOUNG_VARIABLE_POSITIVE_ADVANCES.md#L2283-L2447",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/38c5ab6c36bb2e7a88754997759f4fb99affdeb5/docs/develop/theory/MEYEROVITCH_YOUNG_VARIABLE_POSITIVE_ADVANCES.md#L2448",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/196"
+    ],
+    "request": 1175,
+    "request_kind": "formalization",
+    "source_digest": "4880bcd28ba30a90b8c1cc4b217750ac78262ee38a04d01a2217ed4f7a657265",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Q6.1 exact values for signed multivertex separator strips",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize sharp Wigner–Husimi bounds for separated packets and near coherent states” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2307.14089v3",
+      "https://arxiv.org/abs/2611.30969v1"
+    ],
+    "request": 1176,
+    "request_kind": "formalization",
+    "source_digest": "30b63d14184e67294718e7d4966608cc7968da38a46b38c33da089d9d9a8cca8",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize sharp Wigner–Husimi bounds for separated packets and near coherent states",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Signed cell and critical retained-population bounds for ordinary Petz recovery” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1161",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1cf4eb1f1611862762cc97bd38d74ef865736007/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3131",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/Meta/Digestion/atoms/sha256/03956cd69e96c7da817c736d4fa618f9f2b2cc6793e8d4f7e647ee4516a222bb",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/Meta/Digestion/atoms/sha256/1f36f78f2c7c531a217bda5106c1c8f8d516b6c563b3a010229345b16bfc6b29",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/Meta/Digestion/atoms/sha256/4502c83c40b86e39d6fdd1505e6e6d107c47451781483afa69f405c35e5285b5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/Meta/Digestion/atoms/sha256/74853851270d2f3c0c34c3f6cb209227aa07870b81deb44905528324f4ea15b5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/petz-collapse-critical-population-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/petz-collapse-critical-population-20261202/verify_exact.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/petz-critical-population-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3131",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3157",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3222",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3255",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3308",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/189",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/197"
+    ],
+    "request": 1177,
+    "request_kind": "formalization",
+    "source_digest": "5b245d367b82cc7077293869e406e6607034acf7acad1151b351f0ab62b5d7ff",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Signed cell and critical retained-population bounds for ordinary Petz recovery",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sparse stationary MPS linear floor gain and retained-spectrum POVM” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/Meta/Digestion/atoms/sha256/57110ed11296e708d181c70bba894cd129424ea4126f8277cc3ddd7a11be911b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/Meta/Digestion/atoms/sha256/fcb13cfd2ab47166ad6575bbaa6a27eacb1404a60289bc7ce81e974a248eb57b",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/mps-sparse-small-tilt-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/mps-sparse-small-tilt-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/mps-sparse-small-tilt-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/theory/STATIONARY_EDGE_MPS_SEGMENTED_MEASUREMENTS.md#L774",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/theory/STATIONARY_EDGE_MPS_SEGMENTED_MEASUREMENTS.md#L922",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/theory/STATIONARY_EDGE_MPS_SEGMENTED_MEASUREMENTS.md#L939",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/198"
+    ],
+    "request": 1178,
+    "request_kind": "formalization",
+    "source_digest": "8a9c4ac94ce18c88c35f171957cddcb2fda73dea60e7eb941a6b31b015cfdcf9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sparse stationary MPS linear floor gain and retained-spectrum POVM",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp one-frequency Gaussian Betti risk on metric graphs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1142",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1149",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/4aabe87d6254485d70516a2efaf400380aca887f/Meta/Digestion/atoms/sha256/0ee620f621c4d15a370ae078925bdcb53c5ab5a641b712d57f83b6bbc0d62ad5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/4aabe87d6254485d70516a2efaf400380aca887f/Meta/Digestion/atoms/sha256/14a992159c316929c4a4ae63f997974d28888d5b23ee7d5b511275af8e174fde",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/4aabe87d6254485d70516a2efaf400380aca887f/Meta/Digestion/atoms/sha256/4eb4becab27906b1e15b452e918377a575884e44a468ac564175bda2eca203f6",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/4aabe87d6254485d70516a2efaf400380aca887f/Meta/Digestion/atoms/sha256/5e094cd64733e82cf666f1e1ef4bc10699ba455bd7ce621d01717e3092723e2e",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/4aabe87d6254485d70516a2efaf400380aca887f/Meta/Digestion/atoms/sha256/95e45862dd099aa5544b71f4bd5dfc031e2930beb3d8e90b122a819f357fbe51",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/4aabe87d6254485d70516a2efaf400380aca887f/docs/develop/theory/METRIC_HIDDEN_BETTI_SENSOR_AND_FREQUENCY_COUNTS.md#13-one-repeated-frequency-with-gaussian-noise",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/199"
+    ],
+    "request": 1179,
+    "request_kind": "formalization",
+    "source_digest": "bcfd824c6a5a14cabdba98cf327d34e56026402cfeb5c6eaf9ae7bd76458808a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp one-frequency Gaussian Betti risk on metric graphs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Strict subcritical feedback in the physical Pell rotor” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/281aeaea497f89110f21e6481b0a0f3a51e4c6a9/docs/develop/rotor-subcritical-feedback-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/281aeaea497f89110f21e6481b0a0f3a51e4c6a9/docs/develop/rotor-subcritical-feedback-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/281aeaea497f89110f21e6481b0a0f3a51e4c6a9/docs/develop/theory/ROTOR_JOINT_RARE_SIGNED_WORK_FEEDBACK.md#8-finite-row-feedback-strictly-below-the-signed-work-threshold",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/200"
+    ],
+    "request": 1180,
+    "request_kind": "formalization",
+    "source_digest": "93da74059d1c334bdf2e6f73c838fed796420546e97cbe46432f20537f0b8ed9",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Strict subcritical feedback in the physical Pell rotor",
+    "translations": {}
   }
 ]
