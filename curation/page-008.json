@@ -6904,11 +6904,12 @@
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7322995012",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7324411178",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7324510608",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7324911564",
       "https://github.com/the-omega-institute/trureturing/blob/a96a316b849f0dde2f3840c3d6453e05382cee8e/D5/S3/Geometry/FiniteGeometry/SingerTracePlane.lean#L364"
     ],
     "request": 1063,
     "request_kind": "formalization",
-    "source_digest": "c43569c9bdb5f3775c475a6b15afa2f49721ccce6547cc3a67970bb3c265ad4b",
+    "source_digest": "61def692554a20c7af00327945490f6dcb4916b6c6f5a3ff5483217489e05ff6",
     "state": "preparing",
     "statement": "",
     "target": null,

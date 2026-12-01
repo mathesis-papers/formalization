@@ -3949,5 +3949,171 @@
     "target": null,
     "title": "[Formalization] Adaptive mixed DC inference at all metric-graph lead tips",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Sharp fixed-lag dissipation for a uniformly stationary equilateral triangle” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2305.18000v3",
+      "https://arxiv.org/html/2311.02596v2",
+      "https://arxiv.org/html/2608.03619v1#S4",
+      "https://arxiv.org/html/2611.38858v1#S2.SS4",
+      "https://doi.org/10.1103/PhysRevE.108.L062101"
+    ],
+    "request": 1186,
+    "request_kind": "formalization",
+    "source_digest": "647575871bd34283c841df85c9bf5decf7fb6147f03cd697f3e7cb704dee727f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Sharp fixed-lag dissipation for a uniformly stationary equilateral triangle",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Fiurášek–Sedlák §IV: sharp process fidelity from two fixed observed fidelities in all dimensions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1401.5964v1#S4",
+      "https://arxiv.org/html/1805.04491v1",
+      "https://arxiv.org/html/2611.40682v1"
+    ],
+    "request": 1187,
+    "request_kind": "formalization",
+    "source_digest": "0950a8cda4a317cc4cfe6214c8626d3139b436844be74200c79706431dc80372",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Fiurášek–Sedlák §IV: sharp process fidelity from two fixed observed fidelities in all dimensions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Hidden-state fixed-lag correlations: exact feasible triangle and dissipation from path affinity” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1403.7164v7",
+      "https://arxiv.org/html/1903.08736",
+      "https://arxiv.org/html/2611.38858v1#S2.SS4",
+      "https://arxiv.org/html/cond-mat/9811220#S2.E15",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1186"
+    ],
+    "request": 1188,
+    "request_kind": "formalization",
+    "source_digest": "f1610bc8c2fd36f437c332a845d5c38b3ba9afd70868f414b251d0b159ce980c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Hidden-state fixed-lag correlations: exact feasible triangle and dissipation from path affinity",
+    "translations": {}
   }
 ]
