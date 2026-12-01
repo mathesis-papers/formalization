@@ -6862,11 +6862,20 @@
     "references": [
       "https://arxiv.org/html/2501.03802v1#S9",
       "https://doi.org/10.1007/s10623-025-01751-4",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7308921780",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7309865638",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7309954500",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7310007317",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7310097989",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7310128129",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7310776001",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7311202463",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1063#issuecomment-7311348815",
       "https://github.com/the-omega-institute/trureturing/blob/a96a316b849f0dde2f3840c3d6453e05382cee8e/D5/S3/Geometry/FiniteGeometry/SingerTracePlane.lean#L364"
     ],
     "request": 1063,
     "request_kind": "formalization",
-    "source_digest": "82ce9f6cfa2de2e6f9fc315c24786bba86380d884714e58b26e90dd397dcb031",
+    "source_digest": "679d62489dde6bb6e8f219ddef3c954362d65c841bb6ce62e8c2887ec40dec6a",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -9651,7 +9660,7 @@
       },
       {
         "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Nine pure chosen banks in Q9 with up to four mixed banks” at exact revisions before choosing a library profile."
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Excluding nine pure chosen banks in Q9 at size 258” at exact revisions before choosing a library profile."
       }
     ],
     "known_evidence": "",
@@ -9662,15 +9671,18 @@
       "https://github.com/the-omega-institute/trureturing-requests/issues/1099#issuecomment-7306369987",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1099#issuecomment-7306453323",
       "https://github.com/the-omega-institute/trureturing-requests/issues/1099#issuecomment-7306534977",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7308686216"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1108#issuecomment-7308686216",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7309058252",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7309313484",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1115#issuecomment-7310171512"
     ],
     "request": 1115,
     "request_kind": "formalization",
-    "source_digest": "54061a0936ba5802191642080c43713ad0f36caf5dabb41fe891f3b89b7c77e8",
+    "source_digest": "6d5792dd26659b49daf035b8341cbfab3934407caacbdcc40333b9a7219ba7b5",
     "state": "preparing",
     "statement": "",
     "target": null,
-    "title": "[Formalization] Nine pure chosen banks in Q9 with up to four mixed banks",
+    "title": "[Formalization] Excluding nine pure chosen banks in Q9 at size 258",
     "translations": {}
   },
   {
@@ -9773,59 +9785,6 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Exact joint minimax variance and a three-slot qubit gain for temporal probes",
-    "translations": {}
-  },
-  {
-    "basis": "canonical_issue_text",
-    "contribution": "",
-    "credit": "",
-    "gaps": [
-      {
-        "code": "statement",
-        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
-      },
-      {
-        "code": "value",
-        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
-      },
-      {
-        "code": "source_audit",
-        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
-      },
-      {
-        "code": "coverage",
-        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
-      },
-      {
-        "code": "target",
-        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
-      },
-      {
-        "code": "independent_review",
-        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
-      },
-      {
-        "code": "credit",
-        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
-      },
-      {
-        "code": "dependency_search",
-        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp early mixed metric-graph count and exact noise modulus” at exact revisions before choosing a library profile."
-      }
-    ],
-    "known_evidence": "",
-    "motivation": "",
-    "references": [
-      "https://github.com/the-omega-institute/trureturing-source-theories/blob/165fa4a3b39361983483069c129a1f597b29612f/docs/develop/theory/PASSIVE_METRIC_GRAPH_DIFFUSION.md#19-exact-reconstruction-from-frequencies-and-early-heat-at-the-lead-tips",
-      "https://github.com/the-omega-institute/trureturing-source-theories/pull/162"
-    ],
-    "request": 1118,
-    "request_kind": "formalization",
-    "source_digest": "99db500084de68969bbd89203a8263d1d8b28d930cf97cf93af4738c007a0b38",
-    "state": "preparing",
-    "statement": "",
-    "target": null,
-    "title": "[Formalization] Sharp early mixed metric-graph count and exact noise modulus",
     "translations": {}
   }
 ]
