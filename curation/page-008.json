@@ -4282,5 +4282,297 @@
     "target": null,
     "title": "[Formalization] The c=48 extremal holomorphic VOA obstruction from genus-five Cube sewing",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact genus-two section and genus-three and genus-four sewing ambiguity at c=72” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0712.0628",
+      "https://arxiv.org/abs/1002.3371",
+      "https://arxiv.org/abs/1705.05862",
+      "https://arxiv.org/abs/2605.26972"
+    ],
+    "request": 1018,
+    "request_kind": "formalization",
+    "source_digest": "8befe7f63d1e78883c95181f6bac08fcf5bd9f138ea0e1e19636b57769e56b70",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact genus-two section and genus-three and genus-four sewing ambiguity at c=72",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact finite replica records and sharp entropy-slope recovery under growth control” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1401.8052v4",
+      "https://arxiv.org/abs/quant-ph/0305062v2",
+      "https://arxiv.org/html/0904.2477v1#S3",
+      "https://arxiv.org/html/1405.5137v2",
+      "https://arxiv.org/html/2206.09723#S2.SS3",
+      "https://arxiv.org/html/2506.10396",
+      "https://arxiv.org/html/2610.26814v1#S6",
+      "https://arxiv.org/html/2610.27098",
+      "https://arxiv.org/html/2610.38208v2#S6.SS3",
+      "https://arxiv.org/html/2610.38208v2#S6.SS5",
+      "https://arxiv.org/html/2610.38208v2#S7",
+      "https://arxiv.org/html/2610.38208v2#S8"
+    ],
+    "request": 1019,
+    "request_kind": "formalization",
+    "source_digest": "5ba16e847824b3d71b704cd8d02b3224582281249808d860242bf9c7eef8f6fe",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact finite replica records and sharp entropy-slope recovery under growth control",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Joint record privacy and monitored dynamics of thermal quantum memory” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1410.5688",
+      "https://arxiv.org/abs/2103.07827",
+      "https://arxiv.org/abs/quant-ph/0504189",
+      "https://arxiv.org/abs/quant-ph/0603252",
+      "https://arxiv.org/abs/quant-ph/0605009",
+      "https://arxiv.org/html/2611.36879v1",
+      "https://arxiv.org/html/2611.36879v1#S1.SS4",
+      "https://arxiv.org/html/2611.36879v1#S2.SS2",
+      "https://arxiv.org/html/2611.36879v1#S2.SS6",
+      "https://arxiv.org/html/2611.36879v1#S5.SS4",
+      "https://arxiv.org/html/2611.36879v1#S6.SS1",
+      "https://arxiv.org/html/2611.36879v1#S6.SS3",
+      "https://arxiv.org/html/2611.36879v1#S6.SS4",
+      "https://arxiv.org/html/2611.36879v1#S7"
+    ],
+    "request": 1020,
+    "request_kind": "formalization",
+    "source_digest": "5446eee1d149662e364af2edc95783aeeeec9c5b5ae0ea48db21a08f9fbc267d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Joint record privacy and monitored dynamics of thermal quantum memory",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Abstract composition factors of profinite groups (Bar-On–Nikolov Questions 23 and 26)” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2107.09900",
+      "https://arxiv.org/abs/math/0604399",
+      "https://doi.org/10.1006/jabr.1995.1345",
+      "https://doi.org/10.1017/S0017089503001241",
+      "https://doi.org/10.1080/00927872.2025.2516111",
+      "https://doi.org/10.4007/annals.2007.165.171",
+      "https://ora.ox.ac.uk/objects/uuid:2f19b486-8374-4a55-a261-5311a9a9c171/files/r8s45qc14m",
+      "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0017089503001241"
+    ],
+    "request": 1021,
+    "request_kind": "formalization",
+    "source_digest": "fcc31dd749d15d0d80dac312726342bc573108e986ed2ade664e270bd06f4829",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Abstract composition factors of profinite groups (Bar-On–Nikolov Questions 23 and 26)",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Actual Monster string no-ghost filtration, real-root reflection, and degree-two replication” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1022,
+    "request_kind": "formalization",
+    "source_digest": "0302e530d39f8825bbfe56d528c3040e086481c3bb74f4d6c1c65e555c690d8e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Actual Monster string no-ghost filtration, real-root reflection, and degree-two replication",
+    "translations": {}
   }
 ]
