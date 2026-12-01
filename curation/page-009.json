@@ -3995,11 +3995,12 @@
       "https://arxiv.org/html/2311.02596v2",
       "https://arxiv.org/html/2608.03619v1#S4",
       "https://arxiv.org/html/2611.38858v1#S2.SS4",
-      "https://doi.org/10.1103/PhysRevE.108.L062101"
+      "https://doi.org/10.1103/PhysRevE.108.L062101",
+      "https://github.com/the-omega-institute/trureturing/pull/37968"
     ],
     "request": 1186,
     "request_kind": "formalization",
-    "source_digest": "647575871bd34283c841df85c9bf5decf7fb6147f03cd697f3e7cb704dee727f",
+    "source_digest": "991971a140c16505824ad4d2589c673dd79b7be89d03868116775064a67a648c",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4049,11 +4050,12 @@
     "references": [
       "https://arxiv.org/html/1401.5964v1#S4",
       "https://arxiv.org/html/1805.04491v1",
-      "https://arxiv.org/html/2611.40682v1"
+      "https://arxiv.org/html/2611.40682v1",
+      "https://github.com/the-omega-institute/trureturing/pull/37979"
     ],
     "request": 1187,
     "request_kind": "formalization",
-    "source_digest": "0950a8cda4a317cc4cfe6214c8626d3139b436844be74200c79706431dc80372",
+    "source_digest": "aede908f63c25896b9a0b720012e68788f5a19ed83cc1a02ed7b385f0b068088",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4105,15 +4107,445 @@
       "https://arxiv.org/html/1903.08736",
       "https://arxiv.org/html/2611.38858v1#S2.SS4",
       "https://arxiv.org/html/cond-mat/9811220#S2.E15",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1186"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1186",
+      "https://github.com/the-omega-institute/trureturing/pull/37982"
     ],
     "request": 1188,
     "request_kind": "formalization",
-    "source_digest": "f1610bc8c2fd36f437c332a845d5c38b3ba9afd70868f414b251d0b159ce980c",
+    "source_digest": "46f99a1f5a843ad40fa52cc6d05e52b8b1bf4199b970239c94a79b35eaf16ca0",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "Hidden-state fixed-lag correlations: exact feasible triangle and dissipation from path affinity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the optimal period four for Nhan’s triangular reversibility obstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2611.31887v1",
+      "https://arxiv.org/pdf/2611.31887v1#page=2",
+      "https://github.com/the-omega-institute/trureturing/blob/cb90291ec5ea107d0cefec7ea8fd56807394fdef/D5/S3/ArithUnits/LaurentScalarRigidity.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/cb90291ec5ea107d0cefec7ea8fd56807394fdef/D5/S3/ArithUnits/SmallFieldTriangularReversibility.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/cb90291ec5ea107d0cefec7ea8fd56807394fdef/Problems/nhan-2026-small-field-triangular-reversibility.md"
+    ],
+    "request": 1189,
+    "request_kind": "formalization",
+    "source_digest": "f20ac21e54386131a3f4052707868d2586e09d0fdc9ac2d6a632acfdab1da97a",
+    "state": "preparing",
+    "statement": "For each of the fields F₂ and F₃, construct four-periodic lower triangular automorphisms A and P of the countable-dimensional direct sum. The diagonal of A is one, and P reverses A. Exclude every factorization of A into two involutions in the full group of linear automorphisms. Also prove over an arbitrary field that any such reversible pair of common period at most three admits a two-involution factorization of A. Together with Nhan's construction over larger fields, the minimum common period is four over every field.",
+    "target": null,
+    "title": "Formalize the optimal period four for Nhan’s triangular reversibility obstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2603.29988\n- arXiv: https://arxiv.org/abs/2603.29988v1\n- Public source: https://arxiv.org/html/2603.29988v1\n- Source location: §§2.3–2.4 and Theorem 2.1\n- Note location: Lemma 2",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Lemma 2, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] For every partition P of size n≥1, its local simplex dimension is the maximum of s(X) over its one-cell predecessors X and s(U)−1 over its one-cell successors U, where s counts di… | DOI:10.48550/arxiv.2603.29988 | §§2.3–2.4 and Theorem 2.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "A standalone equality would make the local capacity formula reusable.",
+    "references": [
+      "https://arxiv.org/abs/2603.29988v1",
+      "https://arxiv.org/html/2603.29988v1",
+      "https://doi.org/10.48550/arxiv.2603.29988"
+    ],
+    "request": 1190,
+    "request_kind": "formalization",
+    "source_digest": "e9a7f29352cf5a64eb4dcfd5cbe3fce8a6cb7c84d383e82b67dba35eef98e08e",
+    "state": "preparing",
+    "statement": "For every partition P of size n≥1, its local simplex dimension is the maximum of s(X) over its one-cell predecessors X and s(U)−1 over its one-cell successors U, where s counts distinct positive row lengths.",
+    "target": null,
+    "title": "[Formalization] For every partition P of size n≥1, its local simplex dimension is the maximum of s(X) over its one-cell predecessors X and s(U)−1 over its one-cell successors U, where s counts di… | DOI:10.48550/arxiv.2603.29988 | §§2.3–2.4 and Theorem 2.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp analytic gap criterion and small-divisor stability for marked AdS3 winding reconstruction” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1603.05272",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1025"
+    ],
+    "request": 1191,
+    "request_kind": "formalization",
+    "source_digest": "305c908176210ade1147faa8b3c92209691176cd9bbcab2a7bc75ee3d3a42ef5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp analytic gap criterion and small-divisor stability for marked AdS3 winding reconstruction",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Zheng–Lu clock records: exact order-sufficiency boundary for stationary semi-Markov dynamics” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2407.09839v1",
+      "https://arxiv.org/abs/2611.41898v1",
+      "https://arxiv.org/abs/2611.41900v1",
+      "https://arxiv.org/html/2611.41898v1",
+      "https://arxiv.org/html/2611.41900v1",
+      "https://doi.org/10.1063/1.2432065"
+    ],
+    "request": 1192,
+    "request_kind": "formalization",
+    "source_digest": "95cfe0dba99fe707130506da70ac3a03badd46d9119394803e7fc2d928460747",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Zheng–Lu clock records: exact order-sufficiency boundary for stationary semi-Markov dynamics",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Odd null Heisenberg action on the mixed Monster 3C–2B relative BRST slice” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1208.6254",
+      "https://arxiv.org/abs/1601.05412",
+      "https://arxiv.org/abs/hep-th/9211072",
+      "https://arxiv.org/abs/math/0402315",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1141"
+    ],
+    "request": 1193,
+    "request_kind": "formalization",
+    "source_digest": "edd073078d93c7bac0f5510b6a4bf08d3fc79dbe5f81237c3264348ab371bd27",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Odd null Heisenberg action on the mixed Monster 3C–2B relative BRST slice",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Boundary entropy and recovery in Lozano’s deformed codes: exact two-cut mismatch and same-spectrum witnesses” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0807.1338",
+      "https://arxiv.org/abs/quant-ph/0606035v1",
+      "https://arxiv.org/html/2607.10663v2#A4",
+      "https://arxiv.org/html/2611.39454v1"
+    ],
+    "request": 1194,
+    "request_kind": "formalization",
+    "source_digest": "47d69de51e05ba15ae5ba808c99e245f2ab9388b6c02de6d402c742c21f07a0e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Boundary entropy and recovery in Lozano’s deformed codes: exact two-cut mismatch and same-spectrum witnesses",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize Dawsey–McCarthy Table 2 row 14 and the Dickson sign” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1510.02575#S7.E2",
+      "https://arxiv.org/html/2101.06303v1#Ch0.T2",
+      "https://arxiv.org/html/2101.06303v1#Thmdefinition1",
+      "https://arxiv.org/html/2404.00711v4",
+      "https://arxiv.org/html/2411.15116v1",
+      "https://arxiv.org/html/2507.19971v2",
+      "https://arxiv.org/html/2604.02723v2",
+      "https://arxiv.org/html/2607.25173v1",
+      "https://doi.org/10.1090/S0002-9947-1987-0879564-8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1167",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1167#issuecomment-7319899355",
+      "https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/20/3/d/a/",
+      "https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/20/3/d/b/"
+    ],
+    "request": 1195,
+    "request_kind": "formalization",
+    "source_digest": "311a3b86fcfa312f3dce8c3e9dbb70e0a031fb183b854ca8d07adce9ea5cf32c",
+    "state": "preparing",
+    "statement": "Dawsey–McCarthy Table 2, row 14 identifies the normalized finite-field value for characters of types (2, 10, 10) at 1 with the coefficient of the CM newform 20.3.d.a, up to the published Dickson-coordinate sign. The proof below covers every prime p ≡ 1 mod 10 and every order-ten character. At p ≡ 11 mod 20 both sides vanish. At p ≡ 1 mod 20 write p = x² + y² with x odd and y even. The sign is −1 exactly when 5 divides x.",
+    "target": null,
+    "title": "Formalize Dawsey–McCarthy Table 2 row 14 and the Dickson sign",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] A genus-two quaternion detector for the Monster 2B anomaly” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1707.08388",
+      "https://arxiv.org/abs/1810.00463",
+      "https://arxiv.org/abs/hep-th/9111004"
+    ],
+    "request": 1196,
+    "request_kind": "formalization",
+    "source_digest": "6be3c8a4d1a80676bdfbca914a9907a608508a03ec66577b819ceef6b4d28a63",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] A genus-two quaternion detector for the Monster 2B anomaly",
     "translations": {}
   }
 ]
