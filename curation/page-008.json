@@ -3098,11 +3098,12 @@
       "https://doi.org/10.1017/S0021900200100087",
       "https://doi.org/10.1073/pnas.0804641105",
       "https://doi.org/10.1080/15326348908807108",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/996#issuecomment-7298486632",
       "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch3.S5.html"
     ],
     "request": 996,
     "request_kind": "formalization",
-    "source_digest": "4ccd4fbb90c05f348400199f2023dff9d33bcf21e018fa884834ff1422750462",
+    "source_digest": "18aebe09bc423d130389928309afd599d71fa01ddb66ab9447f70ae1acaa5abb",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -3592,11 +3593,13 @@
       "https://arxiv.org/abs/2611.36429v1",
       "https://arxiv.org/html/2608.02590v1#S3.Thmtheorem10",
       "https://arxiv.org/html/2608.02590v1#S3.Thmtheorem11",
-      "https://arxiv.org/html/2611.36429v1#S5"
+      "https://arxiv.org/html/2611.36429v1#S5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1004#issuecomment-7297992887",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1004#issuecomment-7298121680"
     ],
     "request": 1004,
     "request_kind": "formalization",
-    "source_digest": "5ed90d431f3ff1b5f4360f2eafd7b8feb6e495b31d6e881cfabc58ab844e5493",
+    "source_digest": "bb30a05c9f9d7bce456f405a6858ef2625131adb9ceaea2c95fdac4ae235a197",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4573,6 +4576,288 @@
     "statement": "",
     "target": null,
     "title": "[Formalization] Actual Monster string no-ghost filtration, real-root reflection, and degree-two replication",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Explicit covariant strong-converse weight cells and the highest-weight crossover” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1309.3228",
+      "https://arxiv.org/abs/1512.02615v2",
+      "https://arxiv.org/abs/2605.02203v2",
+      "https://arxiv.org/abs/2606.16948v1",
+      "https://arxiv.org/abs/2609.40271v1",
+      "https://arxiv.org/abs/2609.40271v2",
+      "https://arxiv.org/abs/2611.35770v1",
+      "https://arxiv.org/abs/math/0204325v4",
+      "https://arxiv.org/abs/quant-ph/0412053",
+      "https://arxiv.org/html/2611.35770v1#S6"
+    ],
+    "request": 1023,
+    "request_kind": "formalization",
+    "source_digest": "805203b9929034a9833d1218aba223e4611c20f36fc1e78115e10280edcb0c8c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Explicit covariant strong-converse weight cells and the highest-weight crossover",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Keyl Hoeffding optimality for rank-one perturbations and qutrit common eigenlines” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0412053",
+      "https://arxiv.org/html/2605.02203v2",
+      "https://arxiv.org/html/2606.16948v1",
+      "https://arxiv.org/html/2609.40271",
+      "https://arxiv.org/html/2611.35770v1#A10",
+      "https://arxiv.org/html/2611.35770v1#S6"
+    ],
+    "request": 1024,
+    "request_kind": "formalization",
+    "source_digest": "ece4299082d447d5fcc4d7d6e25fdb3455c1505486e5ae3a68a061b1fa7b2839",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Keyl Hoeffding optimality for rank-one perturbations and qutrit common eigenlines",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recover marked AdS3 Hill stress and monodromy from fixed-separation lengths” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1010"
+    ],
+    "request": 1025,
+    "request_kind": "formalization",
+    "source_digest": "34dc3a638fa13d149b28928ea51c3adf560fbf2e3f0560f741cbf7fa994d8456",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover marked AdS3 Hill stress and monodromy from fixed-separation lengths",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp rank-changing Rényi defect budget for Scrooge filters” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0710.0870",
+      "https://arxiv.org/abs/1206.2459",
+      "https://arxiv.org/abs/math/0505065",
+      "https://arxiv.org/html/2611.36309v1",
+      "https://arxiv.org/html/2611.36309v1#Sx1.SSx9"
+    ],
+    "request": 1026,
+    "request_kind": "formalization",
+    "source_digest": "cdf49be6f6fda877d5aac3f5106f0e7aecbc8b6c2b17ac7c3902ac0010252649",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp rank-changing Rényi defect budget for Scrooge filters",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Ray-law reconstruction and hidden fibers for singular Born filters” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2602.19993v1",
+      "https://arxiv.org/html/2602.19993v1#Thmthm1",
+      "https://arxiv.org/html/2611.36309v1#Sx1.SSx9",
+      "https://doi.org/10.1007/s10959-007-0060-7",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1027#issuecomment-7298290837"
+    ],
+    "request": 1027,
+    "request_kind": "formalization",
+    "source_digest": "76a56a19e73ce6a9007ae984a209195d35a328cb9c54cb95a8518e8a7cb30af3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Ray-law reconstruction and hidden fibers for singular Born filters",
     "translations": {}
   }
 ]
