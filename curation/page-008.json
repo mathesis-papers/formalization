@@ -5088,5 +5088,405 @@
     "target": null,
     "title": "[Formalization] Normalized temporal measurements and exact Bell-record experiments",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Complete-norm thermal memory stability and decoded bad-sector rate” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.36879v1#S6",
+      "https://arxiv.org/html/2611.36879v1#S6.SS5",
+      "https://arxiv.org/html/2611.36879v1#Thmlemma46",
+      "https://arxiv.org/html/2611.36879v1#Thmlemma49",
+      "https://arxiv.org/html/2611.36879v1#Thmproposition5",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1020"
+    ],
+    "request": 1032,
+    "request_kind": "formalization",
+    "source_digest": "fc5df7702b9a99803232955475c0badf7830204cf49b32361e8342a113d92e74",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Complete-norm thermal memory stability and decoded bad-sector rate",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact Bell testing with depolarizing temporal memory” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1901.09772",
+      "https://doi.org/10.1088/1367-2630/11/4/043028",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1031"
+    ],
+    "request": 1033,
+    "request_kind": "formalization",
+    "source_digest": "3b32a0fe3c8178a0e81caf9dbf936791bd6d346448e7f7f54707b2110358d8e5",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact Bell testing with depolarizing temporal memory",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact Bell testing with flagged erasure memory” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://doi.org/10.1088/1367-2630/11/4/043028",
+      "https://doi.org/10.1103/PhysRevLett.103.240505",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1031"
+    ],
+    "request": 1034,
+    "request_kind": "formalization",
+    "source_digest": "84d211e4aede4404c0a0f6337c34baf8493b6f1caca064f88fb050befd30f498",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact Bell testing with flagged erasure memory",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Classical Bell records characterize one-copy Choi undistillability” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0901.2118",
+      "https://arxiv.org/abs/1006.2744",
+      "https://arxiv.org/abs/1710.04710v2",
+      "https://arxiv.org/abs/2302.14798",
+      "https://arxiv.org/abs/2511.04408",
+      "https://arxiv.org/abs/2607.21367v3",
+      "https://arxiv.org/abs/2607.24309v1",
+      "https://arxiv.org/abs/2608.08836v2",
+      "https://arxiv.org/abs/2611.37775",
+      "https://arxiv.org/abs/quant-ph/0403073",
+      "https://arxiv.org/abs/quant-ph/9708015",
+      "https://arxiv.org/abs/quant-ph/9801069",
+      "https://arxiv.org/abs/quant-ph/9910022",
+      "https://arxiv.org/abs/quant-ph/9910026",
+      "https://arxiv.org/html/2611.34921v1#Thmtheorem1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1033"
+    ],
+    "request": 1035,
+    "request_kind": "formalization",
+    "source_digest": "52c972346d647eeeed5de0bdad2bd9f1048c52f3b3d27fa637c02a2242d7e37f",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Classical Bell records characterize one-copy Choi undistillability",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] PPT activation of classically simulable Bell records” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2611.37775",
+      "https://arxiv.org/abs/quant-ph/0201103",
+      "https://arxiv.org/html/2611.34921v1#Thmtheorem1",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1035"
+    ],
+    "request": 1036,
+    "request_kind": "formalization",
+    "source_digest": "f972e051a2f460486b9eb2a329bea29c5418b99349f814cddc6570d525d5f151",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] PPT activation of classically simulable Bell records",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp Schmidt-rank hierarchy for Bell likelihood ratios through a memory channel” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1710.04710",
+      "https://arxiv.org/abs/quant-ph/0403073",
+      "https://doi.org/10.1103/PhysRevA.90.052304",
+      "https://doi.org/10.1103/PhysRevA.97.032322",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1035"
+    ],
+    "request": 1037,
+    "request_kind": "formalization",
+    "source_digest": "3b055d67d7edd82b7c968cfc94023d464cc2bb36e16d10d6c7b3f86964d3070c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp Schmidt-rank hierarchy for Bell likelihood ratios through a memory channel",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Optimal PPT-assisted Werner-memory likelihood at every Schmidt rank” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/quant-ph/0007057",
+      "https://arxiv.org/abs/quant-ph/0008047",
+      "https://arxiv.org/abs/quant-ph/0201103v2",
+      "https://arxiv.org/abs/quant-ph/0412193",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1036",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1037"
+    ],
+    "request": 1038,
+    "request_kind": "formalization",
+    "source_digest": "0108e587f7ab1b5f060217b4b60b80347b85a761a7a9905828413c614477c41a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Optimal PPT-assisted Werner-memory likelihood at every Schmidt rank",
+    "translations": {}
   }
 ]
