@@ -948,41 +948,6 @@
       "Haobo Ma",
       "Wenlin Zhang"
     ],
-    "elaboration": {
-      "original_elaboration": {
-        "checked_at": "2026-12-02T00:22:11.584734843Z",
-        "closed_prop_guard": true,
-        "environment": {
-          "lean_toolchain": "leanprover/lean4:v4.35.0",
-          "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
-        },
-        "environment_files": {
-          "lake-manifest.json": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed",
-          "lakefile.toml": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b",
-          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
-        },
-        "schema": "mathesis.target-elaboration.v1",
-        "scope": "target elaboration only; no semantic admission, proof receipt or credit",
-        "targets": {
-          "sharp-start-exclusions": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72"
-        }
-      },
-      "record": {
-        "elaboration_sha256": "c44fe9b844e208d3ae97dcef1a719072e2731fbbf7ce06dbbadf7f06c50e0e45",
-        "execution": {
-          "artifact_digest": "sha256:b31073272e5c2f4ca77960554a525c7bf7f1937e839da5950a23f29f173b8d62",
-          "run_attempt": 1,
-          "run_id": 46777056674,
-          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46777056674",
-          "workflow_id": 436292225
-        },
-        "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
-        "repository": "mathesis-papers/mccormack-zelinsky-2023-question-38",
-        "revision": "22852c144cd1ca7aece694982afe768c0528702d",
-        "schema": "mathesis.paper-elaboration-evidence.v1"
-      },
-      "release_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-elaboration-22852c144cd1ca7aece694982afe768c0528702d"
-    },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
@@ -1110,7 +1075,7 @@
       "title": "Theorem 1, exclusions at 15 and 30",
       "value": "The two excluded exponents, together with the paper's positive construction, give the sharp starting exponent for strongly pseudoperfect numbers with odd part 15."
     },
-    "registry_revision": "22852c144cd1ca7aece694982afe768c0528702d",
+    "registry_revision": "5bf8160a3da8bb6ecdc1160818589466d73a567d",
     "registry_sha256": "7e13ee8f65175e3145da2f75341e3441f35919781df6774115adcdab89b4087f",
     "repository_location": {
       "anchor_registry": "{\n  \"auto_merge\": false,\n  \"branch\": \"main\",\n  \"environment\": {\n    \"lean_toolchain\": \"leanprover/lean4:v4.35.0\",\n    \"mathlib_revision\": \"56a005855ea17e0b0958f73ec801ae140b0a1679\"\n  },\n  \"harness_revision\": \"d3492278e7e9d5aaf7df49c0dd8953dc833aae5e\",\n  \"primary\": null,\n  \"repository\": \"mathesis-papers/mccormack-zelinsky-2023-question-38\",\n  \"schema\": \"mathesis.paper-targets.v1\",\n  \"targets\": {\n    \"sharp-start-exclusions\": {\n      \"kind\": \"written-result\",\n      \"reading\": {\n        \"en\": {\n          \"statement\": \"Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.\",\n          \"title\": \"Theorem 1, exclusions at 15 and 30\",\n          \"value\": \"The two excluded exponents, together with the paper's positive construction, give the sharp starting exponent for strongly pseudoperfect numbers with odd part 15.\"\n        },\n        \"zh\": {\n          \"statement\": \"对 n=15 和 n=30 分别而言，不存在一个在 d ↦ n/d 下封闭、且元素之和为 2n 的正因子集合。两种情形均无端点成员条件。\",\n          \"title\": \"定理 1：排除 15 和 30\",\n          \"value\": \"这两个排除结论与论文中的正例构造合起来，确定了奇数部分为 15 的强伪完全数的最小指数。\"\n        }\n      },\n      \"request_alias\": {\n        \"request\": 737,\n        \"request_source_digest\": \"8a9673409d3a5701aef521f028d342e9b5c8ec180cdedcafe6f01d454f09205e\",\n        \"target_digest\": \"9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72\"\n      },\n      \"review\": {\n        \"boundary_cases\": \"For n=15 all divisor sets have total at most 24, strictly below 30. For n=30 all divisors sum to 72. The omitted set must be a union of the complement orbits (1,30), (2,15), (3,10), (5,6). Their sums are 31, 17, 13, 11. An omitted sum of 12 is impossible because no single orbit sums to 12 and any two sum to at least 24. The empty set has sum zero at both inputs. The full set has sum 24 or 72, respectively. All possibilities, including any selection of an endpoint pair, are within the quantifier. For a=2 the n=60 witness {1,3,4,5,12,15,20,60} is complement-invariant and has sum 120. This separately checks the first positive boundary of the paper theorem. The helper can hold at n=0 via the empty set. The source defines the property for positive integers and the fixed input clause uses only 15 and 30.\",\n        \"correspondence\": {\n          \"conclusion\": \"The conjunction excludes every complement-invariant divisor subset of 15 with sum 30 and every such subset of 30 with sum 60. It covers the two excluded exponents a=0 and a=1 in the sharp-start clause.\",\n          \"correspondence\": \"The independent paper-binding audit approved the unchanged endpoint-free source exclusions and historical proof. The v2 manuscript defines the ordinary property separately from its endpoint-containing extreme variant, and gives the complete finite proof of both exclusions. The original proof identity and original accepted checker evidence are retained in the source packet. The legacy registry reviewer label Mathesis is preserved as historical metadata and does not identify an individual independent reviewer.\",\n          \"definitions\": \"Membership in n.divisors.powerset gives exactly every set of distinct positive divisors, including the empty and full sets. For each d in n.divisors, d is positive, n/d is exact integer division and is again a divisor. The reciprocal map is an involution on this domain. Invariance is precisely the membership biconditional. The sum is over the selected divisors, with equality at the exact integer 2n. The target separately negates existence for both fixed inputs. The source separates ordinary strong pseudoperfection from the witness containing both 1 and n. The Lean target covers all complement-invariant divisor sets.\",\n          \"hypotheses\": \"The quantifier ranges over all sets of distinct positive divisors of each of the fixed positive inputs 15 and 30. There is no endpoint-membership condition, witness-existence assumption, or additional hypothesis. Both exclusions are required.\",\n          \"reviewer\": \"host:thread:01a1422f-3b77-7ce0-852a-f47535527091:operation:/root/paper_positive_binding_audit\",\n          \"scope\": \"Theorem 1, exclusions at 15 and 30, with the source definition of ordinary strong pseudoperfection. Its larger positive-family assertion, endpoint-containing constructions and carry-graph work are separate mathematics. Original author and proof attribution follow the source packet; the replay is a no-credit engineering exercise.\",\n          \"source_statement\": \"Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.\"\n        },\n        \"dependencies\": \"Mathlib's Nat.divisors and Finset.powerset give the finite sets, with ordinary natural integer division on each positive divisor. The original proof uses the finite complete powerset procedure under Lean 4.35 and the pinned Mathlib revision. Its original CI 46197300385 accepted it using both Lean kernel and NanoDa, with no Trureturing dependency.\",\n        \"domains\": \"For each fixed positive natural n in {15,30}, n.divisors is the finite set of all positive divisors of n.\",\n        \"evidence\": {\n          \"audit_sha256\": \"ce4565e6fcd135a15549207eda44b76877df301e2b501c4db726d1efb7738dde\",\n          \"owner_pull_request\": 2,\n          \"proposal_sha256\": \"f0ba69641823a1dac82d0b7a330db444b8a59f8a106735335f41a47e324ac875\"\n        },\n        \"nonvacuity\": \"Each input is positive, so its divisor domain is genuine and all subsets are allowed. For 15, even the full divisor sum is 24<30. For 30, a sum-60 witness would require omitted complementary pairs of sum 12, which is impossible for orbit sums 31,17,13,11. Independent finite readback enumerated all 16 and 256 subsets respectively. The directly adjacent positive n=60 case has witness {1,3,4,5,12,15,20,60}, sum 120.\",\n        \"preparer\": \"host:thread:01a1422f-3b77-7ce0-852a-f47535527091:operation:/root/paper_positive_source\",\n        \"reviewer\": \"host:thread:01a1422f-3b77-7ce0-852a-f47535527091:operation:/root/paper_positive_binding_audit\",\n        \"source_sha256\": \"26d7e38ac826aba8771c66b7c38cb28ead27c23152a3a3f5068afab8284c6727\",\n        \"target_digest\": \"9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72\"\n      },\n      \"source\": {\n        \"authors\": [\n          \"Haobo Ma\",\n          \"Wenlin Zhang\"\n        ],\n        \"locator\": \"v2, Theorem 1 (thm:main), exclusions at 15 and 30, lines 69–73 and 117–122; definition lines 48–55\",\n        \"path\": \"versions/v2/manuscript/note.tex\",\n        \"prior_credit\": \"The written exclusions are by Haobo Ma (Chrono AI, Singapore) and Wenlin Zhang (National University of Singapore and Chrono AI, Singapore). Tim McCormack and Joshua Zelinsky supplied the source definition and Question 38. AlyciaBHZ (GitHub ID 50111876) authored the original exact accepted Lean proof in contribute PR 10 at 55905d6478f771ff9285819c0cabc6e7cee29863. Related prior constructions by A. Wang and Joshua Zelinsky, earlier Lean contributors and Mathlib contributors retain their credit. The paper-route replay is an engineering exercise with zero new score.\",\n        \"revision\": \"c3b4b07ecd0106382e153d51e913e87f2b2d9adf\",\n        \"sha256\": \"26d7e38ac826aba8771c66b7c38cb28ead27c23152a3a3f5068afab8284c6727\"\n      },\n      \"state\": \"ready\",\n      \"target_digest\": \"9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72\"\n    }\n  }\n}\n",
@@ -1128,9 +1093,9 @@
           "status": "added"
         }
       ],
-      "checked_revision": "22852c144cd1ca7aece694982afe768c0528702d",
+      "checked_revision": "5bf8160a3da8bb6ecdc1160818589466d73a567d",
       "comparison": {
-        "ahead_by": 1,
+        "ahead_by": 2,
         "base_commit": {
           "author": {
             "avatar_url": "https://avatars.githubusercontent.com/u/50111876?v=4",
@@ -1301,36 +1266,118 @@
             ],
             "sha": "22852c144cd1ca7aece694982afe768c0528702d",
             "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/commits/22852c144cd1ca7aece694982afe768c0528702d"
+          },
+          {
+            "author": {
+              "avatar_url": "https://avatars.githubusercontent.com/u/355724657?v=4",
+              "events_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/events{/privacy}",
+              "followers_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/followers",
+              "following_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/following{/other_user}",
+              "gists_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/gists{/gist_id}",
+              "gravatar_id": "",
+              "html_url": "https://github.com/apps/mathesis-papers-publisher",
+              "id": 355914004,
+              "login": "mathesis-papers-publisher[bot]",
+              "node_id": "BOT_kgDOFTbRFA",
+              "organizations_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/orgs",
+              "received_events_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/received_events",
+              "repos_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/repos",
+              "site_admin": false,
+              "starred_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D/subscriptions",
+              "type": "Bot",
+              "url": "https://api.github.com/users/mathesis-papers-publisher%5Bbot%5D",
+              "user_view_type": "public"
+            },
+            "comments_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/commits/5bf8160a3da8bb6ecdc1160818589466d73a567d/comments",
+            "commit": {
+              "author": {
+                "date": "2026-12-02T02:49:19Z",
+                "email": "355914004+mathesis-papers-publisher[bot]@users.noreply.github.com",
+                "name": "mathesis-papers-publisher[bot]"
+              },
+              "comment_count": 0,
+              "committer": {
+                "date": "2026-12-02T02:49:19Z",
+                "email": "noreply@github.com",
+                "name": "GitHub"
+              },
+              "message": "Publish Mathesis paper mccormack-zelinsky-2023-question-38",
+              "tree": {
+                "sha": "bb862a057ebcbc70f1653ddf50f8d337054da943",
+                "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/git/trees/bb862a057ebcbc70f1653ddf50f8d337054da943"
+              },
+              "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/git/commits/5bf8160a3da8bb6ecdc1160818589466d73a567d",
+              "verification": {
+                "payload": "tree bb862a057ebcbc70f1653ddf50f8d337054da943\nparent 22852c144cd1ca7aece694982afe768c0528702d\nauthor mathesis-papers-publisher[bot] <355914004+mathesis-papers-publisher[bot]@users.noreply.github.com> 1796179759 +0000\ncommitter GitHub <noreply@github.com> 1796179759 +0000\n\nPublish Mathesis paper mccormack-zelinsky-2023-question-38",
+                "reason": "valid",
+                "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrD4cvCRC1aQ7uu5UhlAAAaCwQAAMwlcKoH1ayyT8FA8Puf5Kb\ntpzGbNwR80Fz5nE3O21hrupd/W1o1kM/uwCV2qCLTiySaW+usiIwRnoeDEsXZccU\nS9A0R4QXlO/W8qq+vYb2+bvNO3NgW8CmTgttDw60y/Klu0bqk63MoGeEab/ImP6n\n+x/sOgRES0TyRXaw9+TnhAG99Uw433RSSysK6U3d6JmRwiYvR8uI16CMFZ2P8hON\nbFLDgVegYIyIY0rE2YIAEcQtkCRN8/hDE6rwlf871SMbJX2UIdngjKnplHPECtAO\nV+NuASzUd4fP72rVx/7MSyNIIwzg+HaFsijqiroEH/cZhHA8EdtNTEInbqsXJB3z\nsFy3/1/t9GdmP6dhL3gs15Wf6N6LQrT/EuPzZLXkCLiXAGd2l3TWoBV9lZH2XY/c\nJYn88pHJ3yQw/rFFeZJ+rws1W2c/W1RxDmAkgv+yv53XuKXVi74NmKlmn0tUO0sT\nd9hWikvOx5JaWWEvelhaW63X17mh8P1TCL09ZE74MZZIaQbp7ybrIsi2m+IvevAI\neiBlmTagyC2z7+C9P0GA6Mu6u/DNyVKpN6YCDouS/bbAOiHxZBM9rXJ1Io8OGW4D\nqTJexo0HFs88gyO4yOszme7u9lREPGE8341FbW0PToCXYNtxeh3TKUir0tmGuGhq\nentJlsYjk/kjYmSCIrEY\n=HMRx\n-----END PGP SIGNATURE-----\n",
+                "verified": true,
+                "verified_at": "2026-12-02T02:49:19Z"
+              }
+            },
+            "committer": {
+              "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+              "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+              "followers_url": "https://api.github.com/users/web-flow/followers",
+              "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+              "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+              "gravatar_id": "",
+              "html_url": "https://github.com/web-flow",
+              "id": 19864447,
+              "login": "web-flow",
+              "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+              "organizations_url": "https://api.github.com/users/web-flow/orgs",
+              "received_events_url": "https://api.github.com/users/web-flow/received_events",
+              "repos_url": "https://api.github.com/users/web-flow/repos",
+              "site_admin": false,
+              "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+              "type": "User",
+              "url": "https://api.github.com/users/web-flow",
+              "user_view_type": "public"
+            },
+            "html_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/commit/5bf8160a3da8bb6ecdc1160818589466d73a567d",
+            "node_id": "C_kwDOV-Al0NoAKDViZjgxNjBhM2RhOGJiNmVjZGMxMTYwODE4NTg5NDY2ZDczYTU2N2Q",
+            "parents": [
+              {
+                "html_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/commit/22852c144cd1ca7aece694982afe768c0528702d",
+                "sha": "22852c144cd1ca7aece694982afe768c0528702d",
+                "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/commits/22852c144cd1ca7aece694982afe768c0528702d"
+              }
+            ],
+            "sha": "5bf8160a3da8bb6ecdc1160818589466d73a567d",
+            "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/commits/5bf8160a3da8bb6ecdc1160818589466d73a567d"
           }
         ],
-        "diff_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...22852c144cd1ca7aece694982afe768c0528702d.diff",
+        "diff_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...5bf8160a3da8bb6ecdc1160818589466d73a567d.diff",
         "files": [
           {
             "additions": 1,
-            "blob_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/22852c144cd1ca7aece694982afe768c0528702d/.mathesis%2Fcatalog-control.lock.json",
+            "blob_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/5bf8160a3da8bb6ecdc1160818589466d73a567d/.mathesis%2Fcatalog-control.lock.json",
             "changes": 2,
-            "contents_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/contents/.mathesis%2Fcatalog-control.lock.json?ref=22852c144cd1ca7aece694982afe768c0528702d",
+            "contents_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/contents/.mathesis%2Fcatalog-control.lock.json?ref=5bf8160a3da8bb6ecdc1160818589466d73a567d",
             "deletions": 1,
             "filename": ".mathesis/catalog-control.lock.json",
-            "patch": "@@ -1,5 +1,5 @@\n {\n   \"repository\": \"mathesis-papers/catalog\",\n-  \"revision\": \"26a1a7af8ecd314449f83a03a1cd90a62d17f484\",\n+  \"revision\": \"22b28d34cd2fc1a20a5f0c37c84684c80499d9ec\",\n   \"schema\": \"mathesis.catalog-control-pin.v1\"\n }",
-            "raw_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/raw/22852c144cd1ca7aece694982afe768c0528702d/.mathesis%2Fcatalog-control.lock.json",
-            "sha": "8503cf2680fb0fde6dcdd8b0715284bf910ef52e",
+            "patch": "@@ -1,5 +1,5 @@\n {\n   \"repository\": \"mathesis-papers/catalog\",\n-  \"revision\": \"26a1a7af8ecd314449f83a03a1cd90a62d17f484\",\n+  \"revision\": \"1287a115448af8687a886b0abdbc6894c081131c\",\n   \"schema\": \"mathesis.catalog-control-pin.v1\"\n }",
+            "raw_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/raw/5bf8160a3da8bb6ecdc1160818589466d73a567d/.mathesis%2Fcatalog-control.lock.json",
+            "sha": "1293e3c6da7949692ac4d001d9490bb86b2ad672",
             "status": "modified"
           },
           {
             "additions": 2,
-            "blob_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/22852c144cd1ca7aece694982afe768c0528702d/.mathesis%2Fcollection.json",
+            "blob_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/5bf8160a3da8bb6ecdc1160818589466d73a567d/.mathesis%2Fcollection.json",
             "changes": 4,
-            "contents_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/contents/.mathesis%2Fcollection.json?ref=22852c144cd1ca7aece694982afe768c0528702d",
+            "contents_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/contents/.mathesis%2Fcollection.json?ref=5bf8160a3da8bb6ecdc1160818589466d73a567d",
             "deletions": 2,
             "filename": ".mathesis/collection.json",
-            "patch": "@@ -1,7 +1,7 @@\n {\n   \"git_blobs\": {\n     \".github/workflows/pages.yml\": \"b298a0d83333a8adae34041f61609f519d2bd10f\",\n-    \".mathesis/catalog-control.lock.json\": \"873f21b991b81ce33b2019cff12d66fc8e93d39d\",\n+    \".mathesis/catalog-control.lock.json\": \"8503cf2680fb0fde6dcdd8b0715284bf910ef52e\",\n     \".mathesis/generated.json\": \"e046df16a789085476b413aa66950d1ce5ac9827\",\n     \"CHANGELOG.md\": \"7f870dd035200d13acd4e2db8498e6ecd6d318ac\",\n     \"CITATION.cff\": \"d761354db4902a73caf411de0554b756f2ee7c5f\",\n@@ -38,7 +38,7 @@\n   \"schema\": \"mathesis.paper-collection.v1\",\n   \"sha256\": {\n     \".github/workflows/pages.yml\": \"a37ef5aba69553920057e8a42baab71a9c7ba160931402c1e735ddee4747faf2\",\n-    \".mathesis/catalog-control.lock.json\": \"0dec39d2c46a5bcf6e397a98cd4983c9760928468508efab34b81344ac7164dc\",\n+    \".mathesis/catalog-control.lock.json\": \"2fbc6df624fa488f16cc7d922fe0992a5c8bd14ac100192a92f287394cf30b87\",\n     \".mathesis/generated.json\": \"7fb5f19269ccd7613c3f5665273127bde49ef595e9e6b84e186e3b11ee8d3ebc\",\n     \"CHANGELOG.md\": \"5919d834bd1a092f540bb2bba9232d2ab36c4e21d528a2049d5e0c38ade53733\",\n     \"CITATION.cff\": \"f007f1ba07b3612b1dec9bc45c0df09282d20206da9b1d32b5fb6a0575e878d8\",",
-            "raw_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/raw/22852c144cd1ca7aece694982afe768c0528702d/.mathesis%2Fcollection.json",
-            "sha": "24d4ffbceed1fa2f80d2a7fecdbb2c48156667db",
+            "patch": "@@ -1,7 +1,7 @@\n {\n   \"git_blobs\": {\n     \".github/workflows/pages.yml\": \"b298a0d83333a8adae34041f61609f519d2bd10f\",\n-    \".mathesis/catalog-control.lock.json\": \"873f21b991b81ce33b2019cff12d66fc8e93d39d\",\n+    \".mathesis/catalog-control.lock.json\": \"1293e3c6da7949692ac4d001d9490bb86b2ad672\",\n     \".mathesis/generated.json\": \"e046df16a789085476b413aa66950d1ce5ac9827\",\n     \"CHANGELOG.md\": \"7f870dd035200d13acd4e2db8498e6ecd6d318ac\",\n     \"CITATION.cff\": \"d761354db4902a73caf411de0554b756f2ee7c5f\",\n@@ -38,7 +38,7 @@\n   \"schema\": \"mathesis.paper-collection.v1\",\n   \"sha256\": {\n     \".github/workflows/pages.yml\": \"a37ef5aba69553920057e8a42baab71a9c7ba160931402c1e735ddee4747faf2\",\n-    \".mathesis/catalog-control.lock.json\": \"0dec39d2c46a5bcf6e397a98cd4983c9760928468508efab34b81344ac7164dc\",\n+    \".mathesis/catalog-control.lock.json\": \"d9d1cd8df9eb5bbeb3e8837a6890d58a315e1ab2d441d2c90459ebf670b597c9\",\n     \".mathesis/generated.json\": \"7fb5f19269ccd7613c3f5665273127bde49ef595e9e6b84e186e3b11ee8d3ebc\",\n     \"CHANGELOG.md\": \"5919d834bd1a092f540bb2bba9232d2ab36c4e21d528a2049d5e0c38ade53733\",\n     \"CITATION.cff\": \"f007f1ba07b3612b1dec9bc45c0df09282d20206da9b1d32b5fb6a0575e878d8\",",
+            "raw_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/raw/5bf8160a3da8bb6ecdc1160818589466d73a567d/.mathesis%2Fcollection.json",
+            "sha": "e659c82752478a0bd988c9d7905b7387323621ab",
             "status": "modified"
           }
         ],
-        "html_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...22852c144cd1ca7aece694982afe768c0528702d",
+        "html_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...5bf8160a3da8bb6ecdc1160818589466d73a567d",
         "merge_base_commit": {
           "author": {
             "avatar_url": "https://avatars.githubusercontent.com/u/50111876?v=4",
@@ -1418,11 +1465,11 @@
           "sha": "016afe4db8ba736fed791725b0fa81e209a33198",
           "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/commits/016afe4db8ba736fed791725b0fa81e209a33198"
         },
-        "patch_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...22852c144cd1ca7aece694982afe768c0528702d.patch",
-        "permalink_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/mathesis-papers:016afe4...mathesis-papers:22852c1",
+        "patch_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...5bf8160a3da8bb6ecdc1160818589466d73a567d.patch",
+        "permalink_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/mathesis-papers:016afe4...mathesis-papers:5bf8160",
         "status": "ahead",
-        "total_commits": 1,
-        "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...22852c144cd1ca7aece694982afe768c0528702d"
+        "total_commits": 2,
+        "url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/compare/016afe4db8ba736fed791725b0fa81e209a33198...5bf8160a3da8bb6ecdc1160818589466d73a567d"
       },
       "continuity": {
         "anchor_registry_sha256": "7e13ee8f65175e3145da2f75341e3441f35919781df6774115adcdab89b4087f",
@@ -1588,7 +1635,7 @@
             "private": false,
             "pull_request_creation_policy": "all",
             "pulls_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/pulls{/number}",
-            "pushed_at": "2026-12-02T00:23:32Z",
+            "pushed_at": "2026-12-02T02:49:20Z",
             "releases_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/releases{/id}",
             "size": 962,
             "ssh_url": "git@github.com:mathesis-papers/mccormack-zelinsky-2023-question-38.git",
@@ -1728,7 +1775,7 @@
             "private": false,
             "pull_request_creation_policy": "all",
             "pulls_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/pulls{/number}",
-            "pushed_at": "2026-12-02T00:23:32Z",
+            "pushed_at": "2026-12-02T02:49:20Z",
             "releases_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/releases{/id}",
             "size": 962,
             "ssh_url": "git@github.com:mathesis-papers/mccormack-zelinsky-2023-question-38.git",
@@ -1953,7 +2000,7 @@
         "private": false,
         "pull_request_creation_policy": "all",
         "pulls_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/pulls{/number}",
-        "pushed_at": "2026-12-02T00:23:32Z",
+        "pushed_at": "2026-12-02T02:49:20Z",
         "releases_url": "https://api.github.com/repos/mathesis-papers/mccormack-zelinsky-2023-question-38/releases{/id}",
         "size": 962,
         "ssh_url": "git@github.com:mathesis-papers/mccormack-zelinsky-2023-question-38.git",
@@ -2029,8 +2076,8 @@
           "name": "paper-template",
           "node_id": "R_kgDOVrzlbQ",
           "notifications_url": "https://api.github.com/repos/mathesis-papers/paper-template/notifications{?since,all,participating}",
-          "open_issues": 0,
-          "open_issues_count": 0,
+          "open_issues": 2,
+          "open_issues_count": 2,
           "owner": {
             "avatar_url": "https://avatars.githubusercontent.com/u/355724657?v=4",
             "events_url": "https://api.github.com/users/mathesis-papers/events{/privacy}",
@@ -2062,9 +2109,9 @@
           "private": false,
           "pull_request_creation_policy": "all",
           "pulls_url": "https://api.github.com/repos/mathesis-papers/paper-template/pulls{/number}",
-          "pushed_at": "2026-12-02T01:26:03Z",
+          "pushed_at": "2026-12-02T02:48:06Z",
           "releases_url": "https://api.github.com/repos/mathesis-papers/paper-template/releases{/id}",
-          "size": 8457,
+          "size": 8462,
           "ssh_url": "git@github.com:mathesis-papers/paper-template.git",
           "stargazers_count": 0,
           "stargazers_url": "https://api.github.com/repos/mathesis-papers/paper-template/stargazers",
@@ -2110,7 +2157,7 @@
     "source_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/c3b4b07ecd0106382e153d51e913e87f2b2d9adf/versions/v2/manuscript/note.tex",
     "state": "verified",
     "target_sha256": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
-    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/22852c144cd1ca7aece694982afe768c0528702d/lean/targets/sharp-start-exclusions/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/5bf8160a3da8bb6ecdc1160818589466d73a567d/lean/targets/sharp-start-exclusions/Target.lean",
     "translations": {
       "en": {
         "statement": "Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.",
