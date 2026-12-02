@@ -4916,7 +4916,7 @@
   {
     "basis": "canonical_issue_text",
     "contribution": "",
-    "credit": "The rectangular phase is a specialization of Wang and Clerk's Eq. (12b) and Appendix C Eq. (54). Paz-Silva, Norris and Viola derive the thermal symmetrized/antisymmetrized relation and thermometry. Li supplies the inverse-square overhead criterion. The project target combines a fixed-temperature exact Ramsey obstruction with finite-window controlled injectivity, including the one-parameter equal-duration protocol. The known Lean module D5/S3/Quantum/Analysis/NullConeGravity/NullModularKMSUniqueness provides normalization and KMS strip estimates. Reuse the classical Fourier-gap construction in #1200.\n\n[Wang and Clerk](https://arxiv.org/html/2104.02047#A3.E54) · [Paz-Silva, Norris and Viola](https://arxiv.org/html/1609.01792) · [Li](https://arxiv.org/html/2611.41678v1#A6) · [Classical spectral target](https://github.com/the-omega-institute/trureturing-requests/issues/1200)",
+    "credit": "The rectangular phase is a specialization of Wang and Clerk's Eq. (12b) and Appendix C Eq. (54). Paz-Silva, Norris and Viola derive the thermal symmetrized/antisymmetrized relation and thermometry. Li supplies the inverse-square overhead criterion. The project target combines a fixed-temperature exact Ramsey obstruction with finite-window controlled injectivity, including the one-parameter equal-duration protocol. The known Lean module D5/S3/Quantum/Analysis/NullConeGravity/NullModularKMSUniqueness provides normalization and KMS strip estimates. Reuse the classical Fourier-gap construction in #1200.\n\n[Wang and Clerk](https://arxiv.org/html/2104.02047#A3.E54) · [Paz-Silva, Norris and Viola](https://arxiv.org/html/1609.01792) · [Li](https://arxiv.org/html/2611.41678v1#A6) · [Classical spectral target](https://github.com/the-omega-institute/trureturing-requests/issues/1200)\n\n[Merged Scribe and Library delivery](https://github.com/the-omega-institute/trureturing/pull/38058)",
     "gaps": [
       {
         "code": "statement",
@@ -4953,11 +4953,12 @@
       "https://arxiv.org/html/1609.01792",
       "https://arxiv.org/html/2104.02047#A3.E54",
       "https://arxiv.org/html/2611.41678v1#A6",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1200"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1200",
+      "https://github.com/the-omega-institute/trureturing/pull/38058"
     ],
     "request": 1204,
     "request_kind": "formalization",
-    "source_digest": "938636ba2fb14ab768c75a5093bf60695731452fdc30eff5755b82e377fcaa61",
+    "source_digest": "3ea4bad85e7f05aead23ec62db96136df4a2a512afe61d1038f68a4a9f9a0ee8",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5008,11 +5009,12 @@
       "https://arxiv.org/abs/1505.02510",
       "https://arxiv.org/abs/1708.00769",
       "https://arxiv.org/abs/2403.19247",
-      "https://arxiv.org/abs/quant-ph/0009063"
+      "https://arxiv.org/abs/quant-ph/0009063",
+      "https://github.com/the-omega-institute/trureturing/pull/38058"
     ],
     "request": 1205,
     "request_kind": "formalization",
-    "source_digest": "1ea12a3b4512e457fab58acd39fb2daa87884649f2853089b8e341aeb1949c79",
+    "source_digest": "8ddb5fa58c8fe16e677fe8682849d7e5d8b1fbdffba9f7a370457e96dc227038",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5071,6 +5073,61 @@
     "statement": "",
     "target": null,
     "title": "Formalize the least positive expansivity order of finite graphs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize common omega-limit realizations on finite metric graphs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.15353v1#S6.SS5",
+      "https://dml.cz/handle/10338.dmlcz/126240",
+      "https://doi.org/10.1017/etds.2024.135",
+      "https://doi.org/10.2140/pjm.2017.291.1"
+    ],
+    "request": 1207,
+    "request_kind": "formalization",
+    "source_digest": "6c85d63bcbaf378640872884b6943d6e4ad68e697293c298d30a269a389d3b28",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize common omega-limit realizations on finite metric graphs",
     "translations": {}
   }
 ]
