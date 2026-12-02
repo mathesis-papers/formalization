@@ -5129,5 +5129,229 @@
     "target": null,
     "title": "Formalize common omega-limit realizations on finite metric graphs",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Sharp time-grid identification and arbitrary blind times for fixed-dissipation Jordan transitions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2608.19761",
+      "https://arxiv.org/abs/2611.40941",
+      "https://arxiv.org/html/2611.39348v1",
+      "https://github.com/the-omega-institute/trureturing/pull/38083",
+      "https://github.com/the-omega-institute/trureturing/pull/38098"
+    ],
+    "request": 1208,
+    "request_kind": "formalization",
+    "source_digest": "5e57e076adde3394292fea2fc4a0da6b6b747fd0c197791827ce4c9d258d2a9a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Sharp time-grid identification and arbitrary blind times for fixed-dissipation Jordan transitions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Finite CFT vacuum-dominance certificate using an enclosing null-cone cut” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1703.10656v4#S3.E26",
+      "https://arxiv.org/html/2611.41674v1",
+      "https://github.com/the-omega-institute/trureturing/pull/38047",
+      "https://github.com/the-omega-institute/trureturing/pull/38083",
+      "https://github.com/the-omega-institute/trureturing/pull/38098"
+    ],
+    "request": 1209,
+    "request_kind": "formalization",
+    "source_digest": "95d47ec21277404acac3c8d40c08ac653afdf39ce1642f7ca18f745c6201ccda",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Finite CFT vacuum-dominance certificate using an enclosing null-cone cut",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize prescribed common omega-limits in convex bodies and on closed manifolds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2611.15353v1#S6.SS5",
+      "https://doi.org/10.1007/978-1-4684-9449-5",
+      "https://doi.org/10.1017/CBO9780511543180.004",
+      "https://doi.org/10.2307/1968772"
+    ],
+    "request": 1210,
+    "request_kind": "formalization",
+    "source_digest": "459d792785b8b7ff1bf2b42a9f922f00f728e748147b7b3a8aab41d97719d5b4",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize prescribed common omega-limits in convex bodies and on closed manifolds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Exact deterministic phase records: spectral entropy-rate gap and conditional erasure” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0803.2770v3",
+      "https://arxiv.org/abs/1009.1630v2",
+      "https://arxiv.org/abs/1402.0062",
+      "https://arxiv.org/abs/2403.19247",
+      "https://arxiv.org/abs/quant-ph/0009063",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1205"
+    ],
+    "request": 1211,
+    "request_kind": "formalization",
+    "source_digest": "862b58d40b30cff4de899b9cae8eee3c2c3b4961226aae9c86b921c436222498",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Exact deterministic phase records: spectral entropy-rate gap and conditional erasure",
+    "translations": {}
   }
 ]
