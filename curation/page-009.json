@@ -5018,5 +5018,59 @@
     "target": null,
     "title": "Finite dephasing process memory: rank-sharp deterministic phase records for two and three intervals",
     "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the least positive expansivity order of finite graphs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2310.17241v1",
+      "https://doi.org/10.4064/fm-113-3-235-252",
+      "https://doi.org/10.4064/fm-137-3-201-210"
+    ],
+    "request": 1206,
+    "request_kind": "formalization",
+    "source_digest": "7a27c34f0e5e657a31d15fdb0b7d963d3b46d0f77c469e492d3bdfda613c1925",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the least positive expansivity order of finite graphs",
+    "translations": {}
   }
 ]
