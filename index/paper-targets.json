@@ -96,7 +96,7 @@
     "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T20:10:21.407435619Z",
+        "checked_at": "2026-12-01T21:13:29.391149206Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -112,24 +112,25 @@
         "targets": {
           "coprime-schedules": "5d5cc32a033fb6195cc4c20655cef16b2a36da521421ad5d29865351bd5758b2",
           "low-coefficients": "669eec3f275db0c5fcff5dd1107741693a47cf2a30ed2ed8c32ab70cd910f2a3",
+          "paper-60eedd79ab84f98dd453147d": "136924501bf09954d7cc62c6c95d8ca860866b7bb8f6aab7a938ea0c9e2ab92f",
           "variable-shifts": "23f97850294955011fede6db9995e4b1ec3690ee561c11b75e5df8317fde0cb7"
         }
       },
       "record": {
-        "elaboration_sha256": "db432ed6e7304e303f0046993c09f8edd77c528649696f699232f2031f61bc23",
+        "elaboration_sha256": "0823b40ff329770b2952f51f2c31c190970d1dc0cd6944c341cff99a7ce5673a",
         "execution": {
-          "artifact_digest": "sha256:65728aa275a3dc3be6b042df00512911f846f2564149e8c3a1a940c31237bd4a",
+          "artifact_digest": "sha256:b8e3efa21d9e8cf06442a589f9866714c2676d5d8d61f68ed4f3e922f7d20290",
           "run_attempt": 1,
-          "run_id": 46733123642,
-          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46733123642",
+          "run_id": 46744309311,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46744309311",
           "workflow_id": 436292163
         },
         "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/hanna-a381355",
-        "revision": "1401780d4cae00224679d16afc88afec3c5b3314",
+        "revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-1401780d4cae00224679d16afc88afec3c5b3314"
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-f650e24304f0b08dd350e4a18d90bcb72433ad66"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -148,8 +149,8 @@
       "title": "Integral series for coprime exponent schedules",
       "value": "This identifies precisely why Hanna’s recursive division stays integral and exposes the general lifting mechanism beyond prime exponents. Rational uniqueness is part of the theorem, rather than an assumption about a preselected integer solution. Extend the existing prime-schedule construction to arbitrary integer slopes and all coprime schedules; prove coefficient stability, rational uniqueness and the integral logarithmic derivative uniformly. Reuse #563 and the known prime case when possible."
     },
-    "registry_revision": "1401780d4cae00224679d16afc88afec3c5b3314",
-    "registry_sha256": "27f25b1cdf5d631960de4f193aed7ca590876762e2af01a2bc84ac7887ffecd5",
+    "registry_revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
+    "registry_sha256": "a48341fd6320370bd9f809aab77b8b4d2797ae890c59b13e8df3854c03bf5848",
     "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
     "request_alias": {
       "request": 565,
@@ -167,7 +168,7 @@
     "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/2a3346045b10b69a52bb55af331d6c54b3f68ec0/versions/v2/manuscript/note.tex",
     "state": "ready",
     "target_sha256": "5d5cc32a033fb6195cc4c20655cef16b2a36da521421ad5d29865351bd5758b2",
-    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/1401780d4cae00224679d16afc88afec3c5b3314/lean/targets/coprime-schedules/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/f650e24304f0b08dd350e4a18d90bcb72433ad66/lean/targets/coprime-schedules/Target.lean",
     "translations": {
       "en": {
         "statement": "For every integer c and positive schedule m_n for n≥2 with gcd(m_n,n!)=1, exactly one rational formal series has constant term 1, coefficient of x equal to c, and coefficient of x^n in F^(m_n) zero for every n≥2. It lifts from Z[[x]], all coefficients of F′/F are integers, and m_n divides its coefficient of x^(n−1). With c=1 and the one-based prime schedule, this entails the original rational uniqueness, integral coefficients and p_n divisibility for n>1 in Corollary 3.",
@@ -280,7 +281,7 @@
     "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T20:10:21.407435619Z",
+        "checked_at": "2026-12-01T21:13:29.391149206Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -296,24 +297,25 @@
         "targets": {
           "coprime-schedules": "5d5cc32a033fb6195cc4c20655cef16b2a36da521421ad5d29865351bd5758b2",
           "low-coefficients": "669eec3f275db0c5fcff5dd1107741693a47cf2a30ed2ed8c32ab70cd910f2a3",
+          "paper-60eedd79ab84f98dd453147d": "136924501bf09954d7cc62c6c95d8ca860866b7bb8f6aab7a938ea0c9e2ab92f",
           "variable-shifts": "23f97850294955011fede6db9995e4b1ec3690ee561c11b75e5df8317fde0cb7"
         }
       },
       "record": {
-        "elaboration_sha256": "db432ed6e7304e303f0046993c09f8edd77c528649696f699232f2031f61bc23",
+        "elaboration_sha256": "0823b40ff329770b2952f51f2c31c190970d1dc0cd6944c341cff99a7ce5673a",
         "execution": {
-          "artifact_digest": "sha256:65728aa275a3dc3be6b042df00512911f846f2564149e8c3a1a940c31237bd4a",
+          "artifact_digest": "sha256:b8e3efa21d9e8cf06442a589f9866714c2676d5d8d61f68ed4f3e922f7d20290",
           "run_attempt": 1,
-          "run_id": 46733123642,
-          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46733123642",
+          "run_id": 46744309311,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46744309311",
           "workflow_id": 436292163
         },
         "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/hanna-a381355",
-        "revision": "1401780d4cae00224679d16afc88afec3c5b3314",
+        "revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-1401780d4cae00224679d16afc88afec3c5b3314"
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-f650e24304f0b08dd350e4a18d90bcb72433ad66"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -332,8 +334,8 @@
       "title": "Low-degree coefficient divisibility",
       "value": "The coefficient congruence makes each division in the recursive construction of Hanna’s integral generating series exact. Coprimality with the factorial is the mechanism, so a prime-only statement misses the useful generality. Prove every low-degree coefficient divisibility uniformly for all positive coprime exponents, including one and composites. The proof should connect integer binomial divisibility to formal power-series coefficients without analytic convergence assumptions."
     },
-    "registry_revision": "1401780d4cae00224679d16afc88afec3c5b3314",
-    "registry_sha256": "27f25b1cdf5d631960de4f193aed7ca590876762e2af01a2bc84ac7887ffecd5",
+    "registry_revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
+    "registry_sha256": "a48341fd6320370bd9f809aab77b8b4d2797ae890c59b13e8df3854c03bf5848",
     "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
     "request_alias": {
       "request": 563,
@@ -351,7 +353,7 @@
     "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/2a3346045b10b69a52bb55af331d6c54b3f68ec0/versions/v2/manuscript/note.tex",
     "state": "ready",
     "target_sha256": "669eec3f275db0c5fcff5dd1107741693a47cf2a30ed2ed8c32ab70cd910f2a3",
-    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/1401780d4cae00224679d16afc88afec3c5b3314/lean/targets/low-coefficients/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/f650e24304f0b08dd350e4a18d90bcb72433ad66/lean/targets/low-coefficients/Target.lean",
     "translations": {
       "en": {
         "statement": "For N≥1 and m≥1 with gcd(m,N!)=1 and every B∈1+xℤ[[x]], m divides the coefficient of xʲ in Bᵐ for every 1≤j≤N. This includes m=1 and composite coprime m.",
@@ -362,6 +364,186 @@
         "statement": "设自然数 N≥1、m≥1，且 gcd(m,N!)=1。对任意常数项为 1 的整系数形式幂级数 B，以及每个 1≤j≤N，m 都整除 B 的 m 次幂中 xʲ 的系数。这里包含 m=1，也包含与 N! 互素的合数指数。",
         "title": "低次系数整除",
         "value": "这个系数同余保证递推构造 Hanna 生成函数时的除法总能得到整数。起作用的是指数与阶乘互素，而不仅是指数为素数，因此只证明素数情形还不足以覆盖原文的通用构造。 形式化证明应统一处理全部互素正整数指数，包括 1 和合数，并将二项式系数的整除性准确传递到形式幂级数的各个低次系数。这里不需要解析收敛假设。"
+      }
+    },
+    "version": 2,
+    "work": "hanna-a381355"
+  },
+  {
+    "admission": {
+      "boundary_cases": "The equations at degrees zero and one prescribe F₀ = F₁ = 1. The first power equation is at n = 2 and uses p₂ = 3. Degree zero of F′/F gives a₁ = 1, since the inverse of F has constant coefficient one. The primitive S has constant coefficient zero and every denominator j + 1 is positive. At degree d the exponential sums k from zero through d inclusive. For d = 0 the sole term is S⁰/0! = 1. For d ≥ 0 powers with k > d contribute zero at that degree, so all coefficients of the formal exponential are determined by the displayed finite sums.",
+      "correspondence": {
+        "conclusion": "The target equates F and exp(S) as whole formal power series. It asserts reconstruction at every degree for each source solution, with the constant term and first logarithmic term included. Each formal exponential coefficient agrees with the source expression because summands of higher power than degree vanish.",
+        "correspondence": "The recurrence and initial conditions select the same source series as the manuscript. The index change n = j + 1 moves the degree-(n−1) coefficient of L to degree n of S with the prescribed rational divisor n. The proof excerpt supplies S′ = L and the constant-product argument. The target records their resulting equality, while the cited existence corollary establishes that its source predicate is realized.",
+        "definitions": "The coefficient map is [xʲ]. The coefficient of degree j in formalDerivative F is (j + 1)[x^(j+1)]F. Multiplying by F⁻¹ gives L = F′/F, and aSucc j = [xʲ]L gives a_(j+1). Thus xL has the source's offset-one coefficients. S has coefficient zero at degree zero and coefficient a_(j+1)/(j+1) at degree j+1. At degree d, formalExp S evaluates ∑_{k=0}^d [xᵈ](S^k)/k!, which is the formal exponential since S has zero constant coefficient.",
+        "hypotheses": "The predicate binds the rational formal series F and requires exactly its two initial coefficients and the power equation for each natural n with 2 ≤ n. The one-based prime convention uses n − 1 at those indices, where the subtraction is exact. The coefficient one at degree zero supplies the inverse used in L. The zero constant coefficient of S follows from its definition.",
+        "reviewer": "1fa308ef6c6bb869d933ab1658c124fc742de135f597b6bb309c6e62d68d3bd9",
+        "scope": "The candidate is the reconstruction equality in the companion corollary. The existence excerpt concerns the same source predicate and supplies nonvacuity through the prior construction. The preceding companion-quotient assertion and the prime-divisibility assertions have their own mathematical statements. Hanna receives credit for the sequence entries and the reconstruction example, and Ma and Zhang for the written proof bound here. The manuscript traces the related divisibility observation to A381353 revision 8, COMMENTS, March 11, 2025, 21:29:48 EDT. https://oeis.org/history/view?seq=A381353&v=8 https://oeis.org/history/view?seq=A381353&v=19 https://oeis.org/history/view?seq=A381355&v=13",
+        "source_statement": "The last assertion of the companion corollary is the logarithmic reconstruction of the series in the A381353 defining equations. The coverage table identifies it with the logarithmic series in A381355 revision 13, EXAMPLE. The pin includes the universal defining equations and the written proof of the equality in ℚ[[x]]."
+      },
+      "dependencies": "The coprime-schedules result supplies realization and uniqueness of the prime source by the triangular recurrence and the low-degree congruence. The reconstruction for each such F uses its unit constant coefficient, the normalized primitive, the product and exponential derivative identities, and characteristic zero of ℚ. In the manuscript the earlier HannaPrimeIndexLogDivisibility.result supplies rational existence and prime-divisibility witnesses. The written companion corollary supplies the exponential identity. The proposed file imports Mathlib. Pinned elaboration and independent correspondence review remain pending. https://github.com/the-omega-institute/trureturing/blob/de81f09d1b5868b1ef5f62c9c8cab94962481c39/D5/S1/Recurrence/Invariants/HannaPrimeIndexLogDivisibility.lean",
+      "domains": "The proposition ranges over all F in ℚ[[x]] that satisfy the A381353 equations. Degrees, prime indices and power exponents use natural numbers. The nth prime for n ≥ 1 is obtained from the zero-based enumeration at n − 1. The rational values aSucc j encode exactly the offset-one data a_(j+1) as j runs through all natural numbers.",
+      "evidence": {
+        "audit_sha256": "e4a7ab6b11d87ae7e7bea06a0f4f83c0b1b9e65c0a7e1b22955e6be6b5f133a9",
+        "owner_pull_request": 5,
+        "proposal_sha256": "a12034114e168570d93d4587e0927f593dbab5628d598cc0b63b7f3432064167"
+      },
+      "nonvacuity": "In the manuscript, the nth prime satisfies pₙ > n and is coprime to n!. The prime specialization of the construction theorem with slope one therefore gives a unique rational source series, whose coefficients are integers. At degree two the equation is 3f₂ + 3 = 0, so f₂ = −1. This is the first triangular step of the all-degree construction that realizes the source predicate with a nonconstant unit.",
+      "owner_admission": {
+        "actor": {
+          "avatar_url": "https://avatars.githubusercontent.com/u/50111876?v=4",
+          "events_url": "https://api.github.com/users/AlyciaBHZ/events{/privacy}",
+          "followers_url": "https://api.github.com/users/AlyciaBHZ/followers",
+          "following_url": "https://api.github.com/users/AlyciaBHZ/following{/other_user}",
+          "gists_url": "https://api.github.com/users/AlyciaBHZ/gists{/gist_id}",
+          "gravatar_id": "",
+          "html_url": "https://github.com/AlyciaBHZ",
+          "id": 50111876,
+          "login": "AlyciaBHZ",
+          "node_id": "MDQ6VXNlcjUwMTExODc2",
+          "organizations_url": "https://api.github.com/users/AlyciaBHZ/orgs",
+          "received_events_url": "https://api.github.com/users/AlyciaBHZ/received_events",
+          "repos_url": "https://api.github.com/users/AlyciaBHZ/repos",
+          "site_admin": false,
+          "starred_url": "https://api.github.com/users/AlyciaBHZ/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/AlyciaBHZ/subscriptions",
+          "type": "User",
+          "url": "https://api.github.com/users/AlyciaBHZ",
+          "user_view_type": "public"
+        },
+        "authority": {
+          "permission": "admin",
+          "role_name": "admin",
+          "user": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/50111876?v=4",
+            "events_url": "https://api.github.com/users/AlyciaBHZ/events{/privacy}",
+            "followers_url": "https://api.github.com/users/AlyciaBHZ/followers",
+            "following_url": "https://api.github.com/users/AlyciaBHZ/following{/other_user}",
+            "gists_url": "https://api.github.com/users/AlyciaBHZ/gists{/gist_id}",
+            "gravatar_id": "",
+            "html_url": "https://github.com/AlyciaBHZ",
+            "id": 50111876,
+            "login": "AlyciaBHZ",
+            "node_id": "MDQ6VXNlcjUwMTExODc2",
+            "organizations_url": "https://api.github.com/users/AlyciaBHZ/orgs",
+            "permissions": {
+              "admin": true,
+              "maintain": true,
+              "pull": true,
+              "push": true,
+              "triage": true
+            },
+            "received_events_url": "https://api.github.com/users/AlyciaBHZ/received_events",
+            "repos_url": "https://api.github.com/users/AlyciaBHZ/repos",
+            "role_name": "admin",
+            "site_admin": false,
+            "starred_url": "https://api.github.com/users/AlyciaBHZ/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/AlyciaBHZ/subscriptions",
+            "type": "User",
+            "url": "https://api.github.com/users/AlyciaBHZ",
+            "user_view_type": "public"
+          }
+        },
+        "evidence": {
+          "audit_sha256": "e4a7ab6b11d87ae7e7bea06a0f4f83c0b1b9e65c0a7e1b22955e6be6b5f133a9",
+          "owner_pull_request": 5,
+          "proposal_sha256": "a12034114e168570d93d4587e0927f593dbab5628d598cc0b63b7f3432064167"
+        },
+        "head": "5435c559a115b904d18ebb86868bfaf3c7b3869d",
+        "kind": "protected-owner-maintenance-merge",
+        "merge_commit": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
+        "pull_url": "https://github.com/mathesis-papers/hanna-a381355/pull/5"
+      },
+      "preparer": "34318c72f0b89fe9c5bbd6d845f8533a1354d1b1b19c264587745c4e3188f317",
+      "reviewer": "1fa308ef6c6bb869d933ab1658c124fc742de135f597b6bb309c6e62d68d3bd9",
+      "source_sha256": "af660481b6cb99024d7a9489053464bde2e1b2ad22324642ec495de9eabda061",
+      "target_digest": "136924501bf09954d7cc62c6c95d8ca860866b7bb8f6aab7a938ea0c9e2ab92f"
+    },
+    "authors": [
+      "Haobo Ma",
+      "Wenlin Zhang"
+    ],
+    "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
+    "elaboration": {
+      "original_elaboration": {
+        "checked_at": "2026-12-01T21:13:29.391149206Z",
+        "closed_prop_guard": true,
+        "environment": {
+          "lean_toolchain": "leanprover/lean4:v4.35.0",
+          "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+        },
+        "environment_files": {
+          "lake-manifest.json": "1bb9bfa56d042f2064d7a53a80f643e9cb1c9104bc1447a26153c267179922ed",
+          "lakefile.toml": "955328a13ab3502ad02eae34a5944807286d2cf003a6ae4b4930823759a7f39b",
+          "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+        },
+        "schema": "mathesis.target-elaboration.v1",
+        "scope": "target elaboration only; no semantic admission, proof receipt or credit",
+        "targets": {
+          "coprime-schedules": "5d5cc32a033fb6195cc4c20655cef16b2a36da521421ad5d29865351bd5758b2",
+          "low-coefficients": "669eec3f275db0c5fcff5dd1107741693a47cf2a30ed2ed8c32ab70cd910f2a3",
+          "paper-60eedd79ab84f98dd453147d": "136924501bf09954d7cc62c6c95d8ca860866b7bb8f6aab7a938ea0c9e2ab92f",
+          "variable-shifts": "23f97850294955011fede6db9995e4b1ec3690ee561c11b75e5df8317fde0cb7"
+        }
+      },
+      "record": {
+        "elaboration_sha256": "0823b40ff329770b2952f51f2c31c190970d1dc0cd6944c341cff99a7ce5673a",
+        "execution": {
+          "artifact_digest": "sha256:b8e3efa21d9e8cf06442a589f9866714c2676d5d8d61f68ed4f3e922f7d20290",
+          "run_attempt": 1,
+          "run_id": 46744309311,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46744309311",
+          "workflow_id": 436292163
+        },
+        "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
+        "repository": "mathesis-papers/hanna-a381355",
+        "revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
+        "schema": "mathesis.paper-elaboration-evidence.v1"
+      },
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-f650e24304f0b08dd350e4a18d90bcb72433ad66"
+    },
+    "environment": {
+      "lean_toolchain": "leanprover/lean4:v4.35.0",
+      "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
+    "id": "paper-60eedd79ab84f98dd453147d",
+    "identity": "mathesis-papers/hanna-a381355/paper-60eedd79ab84f98dd453147d",
+    "kind": "written_result",
+    "paper_title": "Prime-index divisibility in Hanna's OEIS A381355: Revision 13, COMMENTS, and shifted-power siblings",
+    "primary": false,
+    "prior_credit": "Paul D. Hanna: original OEIS A381353/A381355 and shifted-power sibling conjectures and source entries; retain the paper’s exact source-history citations and prior references. Haobo Ma and Wenlin Zhang: this pinned written argument.",
+    "proofs": [],
+    "reading": {
+      "statement": "Let F be a rational formal power series with constant and linear coefficients both one and [xⁿ]F^(pₙ) = 0 for every n ≥ 2, where pₙ is the one-based nth prime. Define aₙ = [xⁿ⁻¹](F′/F) for every n ≥ 1. Then F = exp(∑_{n≥1}(aₙ/n)xⁿ) as an equality of formal series over ℚ, including degree zero and the term a₁ = 1.",
+      "title": "Reconstructing A381353 from the logarithmic coefficients of A381355",
+      "value": "The A381355 terms through a given index d suffice to recover [xᵈ]F of A381353. Divide a₁ through a_d by their indices, use zero as the constant coefficient, and take the degree-d coefficient of the formal exponential. Each degree requires only finitely many products and rational operations.\n\nMa and Zhang identify S as the zero-constant formal primitive of F′/F. The product rule and the exponential derivative give (F exp(−S))′ = 0. Over ℚ, vanishing of the derivative forces every positive-degree coefficient to vanish, and the product has constant coefficient one. Multiplication by exp(S) yields the reconstruction in every degree.\n\nPaul D. Hanna supplied the A381353 source series and the logarithmic reconstruction example in A381355 revision 13. The manuscript credits Haobo Ma and Wenlin Zhang with the written proof. The A381353 revision 19 NAME, COMMENTS, EXAMPLE and PROGRAM and the A381355 revision 13 NAME, COMMENTS and EXAMPLE are cited in the note. https://oeis.org/history/view?seq=A381353&v=19 https://oeis.org/history/view?seq=A381355&v=13"
+    },
+    "registry_revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
+    "registry_sha256": "a48341fd6320370bd9f809aab77b8b4d2797ae890c59b13e8df3854c03bf5848",
+    "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
+    "solution_path": "lean/proofs/paper-60eedd79ab84f98dd453147d/Solution.lean",
+    "source_authors": [
+      "Haobo Ma",
+      "Wenlin Zhang"
+    ],
+    "source_blob_sha256": "af660481b6cb99024d7a9489053464bde2e1b2ad22324642ec495de9eabda061",
+    "source_location": "authors: bytes 464..606 sha256 044fa5d920e805583dd718c339131876952f96155fc75ab6131bf245a4e0a0db; coefficient: bytes 315..347 sha256 194dd177d797f862274c0c07677a9f70b9019f55131036a9fa707290289e46c6; definitions: bytes 1547..2044 sha256 cca0c5825eab56f9533400e4a814abb23d28ebf31206a7c2ad56b5f0a6b8c75b; existence: bytes 5768..5935 sha256 09947d18cbaf72a4071b3a37e249e77105f696683e94c3a82bcda14547f45c1d; formal: bytes 2212..2277 sha256 5b8d03ac93701aa3b3a24b826c856af783bb8d68963d15a1819dfa3e8efc7519; identity: bytes 6413..6536 sha256 5928382503e7a75c6e29b70e67094b4be8f751d0226c78a5c93884757b2d271c; oeis-source: bytes 15528..15811 sha256 03a9a4b425428a018bb12fa538c45b749c80a942a7be17c080fe3fe817263310; oeis-target: bytes 15253..15526 sha256 7c423d84f76f8906aa3ecd5d9e9a309f89cfe5d45b0a291dba298e3ceabfc120; proof: bytes 6658..6887 sha256 a1ac0f2fb9f5f6fb11ebd7363a55a6eeeb8b595b617df3cb043a23a8f1dca420; table: bytes 11759..11853 sha256 eb4bdc551f54adf65e01a37c7a9b9f434c98a17b88390a8e01d4bc0f66275ce6; written: bytes 13481..13602 sha256 7c2d23a9aa64242e4c5c603dafbd47463238bf84db320e8b3f27a4065d26ba52",
+    "source_sha256": "51183a742f38fba92350534395cff9779b8e6e69a5394cf801aa489b18e86b87",
+    "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/c2796fee3efd5de6e899fab5dad61469747c590f/versions/v2/manuscript/note.tex",
+    "state": "ready",
+    "target_sha256": "136924501bf09954d7cc62c6c95d8ca860866b7bb8f6aab7a938ea0c9e2ab92f",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/f650e24304f0b08dd350e4a18d90bcb72433ad66/lean/targets/paper-60eedd79ab84f98dd453147d/Target.lean",
+    "translations": {
+      "en": {
+        "statement": "Let F be a rational formal power series with constant and linear coefficients both one and [xⁿ]F^(pₙ) = 0 for every n ≥ 2, where pₙ is the one-based nth prime. Define aₙ = [xⁿ⁻¹](F′/F) for every n ≥ 1. Then F = exp(∑_{n≥1}(aₙ/n)xⁿ) as an equality of formal series over ℚ, including degree zero and the term a₁ = 1.",
+        "title": "Reconstructing A381353 from the logarithmic coefficients of A381355",
+        "value": "The A381355 terms through a given index d suffice to recover [xᵈ]F of A381353. Divide a₁ through a_d by their indices, use zero as the constant coefficient, and take the degree-d coefficient of the formal exponential. Each degree requires only finitely many products and rational operations.\n\nMa and Zhang identify S as the zero-constant formal primitive of F′/F. The product rule and the exponential derivative give (F exp(−S))′ = 0. Over ℚ, vanishing of the derivative forces every positive-degree coefficient to vanish, and the product has constant coefficient one. Multiplication by exp(S) yields the reconstruction in every degree.\n\nPaul D. Hanna supplied the A381353 source series and the logarithmic reconstruction example in A381355 revision 13. The manuscript credits Haobo Ma and Wenlin Zhang with the written proof. The A381353 revision 19 NAME, COMMENTS, EXAMPLE and PROGRAM and the A381355 revision 13 NAME, COMMENTS and EXAMPLE are cited in the note. https://oeis.org/history/view?seq=A381353&v=19 https://oeis.org/history/view?seq=A381355&v=13"
+      },
+      "zh": {
+        "statement": "设 F 为有理数域上的形式幂级数，常数项与一次项系数均为 1，且对每个 n ≥ 2 均有 [xⁿ]F^(pₙ) = 0，其中 pₙ 是从 1 开始编号的第 n 个素数。对每个 n ≥ 1 定义 aₙ = [xⁿ⁻¹](F′/F)。则在 ℚ[[x]] 中有 F = exp(∑_{n≥1}(aₙ/n)xⁿ)，等式包含常数项，也用到 a₁ = 1。",
+        "title": "从 A381355 的对数导数系数重构 A381353",
+        "value": "求 A381353 生成级数的第 d 次系数，只需知道 A381355 截至第 d 项的数据。将这些项分别除以各自的下标，令常数项为零，再取形式指数的第 d 次系数。每个次数只需有限次有理数运算。\n\nMa 和 Zhang 将 S 写成 F′/F 的零常数项形式原函数。由乘积法则与形式指数的求导公式，得到 (F exp(−S))′ = 0。在 ℚ 上，导数为零意味着所有正次数系数均为零，而该乘积的常数项为 1。再乘以 exp(S)，得到所有次数上的重构等式。\n\nPaul D. Hanna 给出了 A381353 的源级数，以及 A381355 第 13 版 EXAMPLE 中的对数重构公式。Haobo Ma 和 Wenlin Zhang 在本文中给出了书面证明。文中引用了 A381353 第 19 版的 NAME、COMMENTS、EXAMPLE 和 PROGRAM，以及 A381355 第 13 版的 NAME、COMMENTS 和 EXAMPLE。 https://oeis.org/history/view?seq=A381353&v=19 https://oeis.org/history/view?seq=A381355&v=13"
       }
     },
     "version": 2,
@@ -464,7 +646,7 @@
     "contribution_url": "https://github.com/mathesis-papers/hanna-a381355/tree/main/lean",
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T20:10:21.407435619Z",
+        "checked_at": "2026-12-01T21:13:29.391149206Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -480,24 +662,25 @@
         "targets": {
           "coprime-schedules": "5d5cc32a033fb6195cc4c20655cef16b2a36da521421ad5d29865351bd5758b2",
           "low-coefficients": "669eec3f275db0c5fcff5dd1107741693a47cf2a30ed2ed8c32ab70cd910f2a3",
+          "paper-60eedd79ab84f98dd453147d": "136924501bf09954d7cc62c6c95d8ca860866b7bb8f6aab7a938ea0c9e2ab92f",
           "variable-shifts": "23f97850294955011fede6db9995e4b1ec3690ee561c11b75e5df8317fde0cb7"
         }
       },
       "record": {
-        "elaboration_sha256": "db432ed6e7304e303f0046993c09f8edd77c528649696f699232f2031f61bc23",
+        "elaboration_sha256": "0823b40ff329770b2952f51f2c31c190970d1dc0cd6944c341cff99a7ce5673a",
         "execution": {
-          "artifact_digest": "sha256:65728aa275a3dc3be6b042df00512911f846f2564149e8c3a1a940c31237bd4a",
+          "artifact_digest": "sha256:b8e3efa21d9e8cf06442a589f9866714c2676d5d8d61f68ed4f3e922f7d20290",
           "run_attempt": 1,
-          "run_id": 46733123642,
-          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46733123642",
+          "run_id": 46744309311,
+          "run_url": "https://github.com/mathesis-papers/hanna-a381355/actions/runs/46744309311",
           "workflow_id": 436292163
         },
         "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/hanna-a381355",
-        "revision": "1401780d4cae00224679d16afc88afec3c5b3314",
+        "revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-1401780d4cae00224679d16afc88afec3c5b3314"
+      "release_url": "https://github.com/mathesis-papers/hanna-a381355/releases/tag/paper-elaboration-f650e24304f0b08dd350e4a18d90bcb72433ad66"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -516,8 +699,8 @@
       "title": "Integral series for variable shifts",
       "value": "A feedback term in the recursion need not destroy integrality: its right side depends only on earlier coefficients. Formalizing this avoids conflating uniqueness over integers with the stronger rational uniqueness needed by the generating-function definition. Generalize the fixed-prime integer construction to arbitrary slopes, integer shifts and coprime schedules, then identify the rational fixed source with its integral lift. Existing fixed-prime divisibility should be reused rather than credited again."
     },
-    "registry_revision": "1401780d4cae00224679d16afc88afec3c5b3314",
-    "registry_sha256": "27f25b1cdf5d631960de4f193aed7ca590876762e2af01a2bc84ac7887ffecd5",
+    "registry_revision": "f650e24304f0b08dd350e4a18d90bcb72433ad66",
+    "registry_sha256": "a48341fd6320370bd9f809aab77b8b4d2797ae890c59b13e8df3854c03bf5848",
     "repository_url": "https://github.com/mathesis-papers/hanna-a381355",
     "request_alias": {
       "request": 570,
@@ -535,7 +718,7 @@
     "source_url": "https://github.com/mathesis-papers/hanna-a381355/blob/2a3346045b10b69a52bb55af331d6c54b3f68ec0/versions/v2/manuscript/note.tex",
     "state": "ready",
     "target_sha256": "23f97850294955011fede6db9995e4b1ec3690ee561c11b75e5df8317fde0cb7",
-    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/1401780d4cae00224679d16afc88afec3c5b3314/lean/targets/variable-shifts/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/hanna-a381355/blob/f650e24304f0b08dd350e4a18d90bcb72433ad66/lean/targets/variable-shifts/Target.lean",
     "translations": {
       "en": {
         "statement": "For arbitrary integers c and t_n and a positive schedule m_n coprime to n!, the shifted diagonal equations coefficient_n(V^(m_n))=m_n t_n coefficient_(n−1)(V^(m_n)), n≥2, with V_0=1,V_1=c have one rational solution, which is integral and has logarithmic coefficient_(n−1) divisible by m_n. In particular the one-based nth-prime source with c=t_n=1 is uniquely determined over Q and has the asserted prime divisibility.",
@@ -582,7 +765,7 @@
     ],
     "elaboration": {
       "original_elaboration": {
-        "checked_at": "2026-12-01T20:02:36.413305775Z",
+        "checked_at": "2026-12-01T21:51:55.604878059Z",
         "closed_prop_guard": true,
         "environment": {
           "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -600,20 +783,20 @@
         }
       },
       "record": {
-        "elaboration_sha256": "830b1d41d3f3d077188e58441cb59f92b444aeb3492ff6c2f26379678dd9c531",
+        "elaboration_sha256": "3cc33164bbc37522428d101ed621313b1c7aff22e80e0f27ecc7dab846bf2465",
         "execution": {
-          "artifact_digest": "sha256:fc1fa14c25aceb48bd839e3aa019c3befa35b7ea0db2c6e932f9679cec8b3e95",
+          "artifact_digest": "sha256:f7d481b57d71dd10f00769f4550aceec177d92609a196b10f0791880b64fb358",
           "run_attempt": 1,
-          "run_id": 46731834231,
-          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46731834231",
+          "run_id": 46751942993,
+          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46751942993",
           "workflow_id": 436292225
         },
         "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
         "repository": "mathesis-papers/mccormack-zelinsky-2023-question-38",
-        "revision": "4d669043cba4674d169d62e484aea6b1d9711759",
+        "revision": "9495af287ba55f496976419ec5302008532fc9d7",
         "schema": "mathesis.paper-elaboration-evidence.v1"
       },
-      "release_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-elaboration-4d669043cba4674d169d62e484aea6b1d9711759"
+      "release_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-elaboration-9495af287ba55f496976419ec5302008532fc9d7"
     },
     "environment": {
       "lean_toolchain": "leanprover/lean4:v4.35.0",
@@ -628,7 +811,7 @@
     "prior_credit": "The written exclusions are by Haobo Ma (Chrono AI, Singapore) and Wenlin Zhang (National University of Singapore and Chrono AI, Singapore). Tim McCormack and Joshua Zelinsky supplied the source definition and Question 38. AlyciaBHZ (GitHub ID 50111876) authored the original exact accepted Lean proof in contribute PR 10 at 55905d6478f771ff9285819c0cabc6e7cee29863. Related prior constructions by A. Wang and Joshua Zelinsky, earlier Lean contributors and Mathlib contributors retain their credit. The paper-route replay is an engineering exercise with zero new score.",
     "proofs": [
       {
-        "checked_at": "2026-12-01T00:31:41.511752667Z",
+        "checked_at": "2026-12-01T21:42:02.366543698Z",
         "contributor": {
           "agent": false,
           "id": 50111876,
@@ -636,10 +819,10 @@
           "url": "https://github.com/AlyciaBHZ"
         },
         "execution": {
-          "artifact_digest": "sha256:16161fb6fa2c89ac9cb82513574254d1d32e650b86d0a10c421c154fe2bf1f9e",
+          "artifact_digest": "sha256:32f370289881abf1ea2b282e5b213d3084546255381317e25642a81949044a71",
           "run_attempt": 1,
-          "run_id": 46544906745,
-          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46544906745",
+          "run_id": 46750302985,
+          "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46750302985",
           "workflow_id": 436292225
         },
         "github_user": {
@@ -667,9 +850,9 @@
           "lean_toolchain": "leanprover/lean4:v4.35.0",
           "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
         },
-        "original_harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
-        "original_kernel_sha256": "48c9a7f38c0c48c6745bdd432a35af54c650e7969cca1040b88fb233f19422a5",
-        "original_plan_sha256": "2374536786f6eea1f645833617889733bd2f4f2269f6a53cf9f01ec198ebbf19",
+        "original_harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
+        "original_kernel_sha256": "465a2c1a5c826bcc51773e36ac1ad895250646799c5c418a77c34bb9434987cb",
+        "original_plan_sha256": "65dd9c6bf4cb0b88fba3f3617d7388371f2834bdd92b22c665772e062bdb10a9",
         "original_receipt": {
           "comparison": {
             "backend": "lean-lake-comparator.v1",
@@ -680,22 +863,22 @@
               "Classical.choice",
               "Quot.sound"
             ],
-            "report_digest": "48c9a7f38c0c48c6745bdd432a35af54c650e7969cca1040b88fb233f19422a5",
+            "report_digest": "465a2c1a5c826bcc51773e36ac1ad895250646799c5c418a77c34bb9434987cb",
             "sandboxed": true,
             "solution_digest": "28fc1b7a5565a7617d601ee365e7b723b8fa402d31af274528c728037e23c04e",
             "target_digest": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
             "toolchain": "leanprover/lean4:v4.35.0, Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679"
           },
           "identity": {
-            "base": "bf2a8d3add9d6c36f9e83b5b36cc78226b942eda",
+            "base": "5b67cce20f1a61f72b5c067293fcdcbcc1da750d",
             "contributor": "AlyciaBHZ",
             "contributor_id": 50111876,
-            "harness_revision": "c0756f2ae03c49960295600008c8c36f03671006",
-            "head": "4a3fe52383951ffdf2a4710e9c19010ffab547ad",
+            "harness_revision": "d3492278e7e9d5aaf7df49c0dd8953dc833aae5e",
+            "head": "dc8e59c3e1e5293a225d853c59091372c6ad0841",
             "pull_request": 4,
             "repository": "mathesis-papers/mccormack-zelinsky-2023-question-38"
           },
-          "input_digest": "3bfcddc070ee56384c345d1b1f43e48d6f903154c5e16889d0e6067a0cb3c1ec",
+          "input_digest": "33bee63d4d7fa884f1f5741f7a56d7094ca2e95260bee03edb32daf129602310",
           "kind": "written-result",
           "receipt": {
             "axioms": [
@@ -703,8 +886,8 @@
               "Classical.choice",
               "Quot.sound"
             ],
-            "checked_at": "2026-12-01T00:31:41.511752667Z",
-            "duration": 52301,
+            "checked_at": "2026-12-01T21:42:02.366543698Z",
+            "duration": 51966,
             "reason": "Lean checked the imported target and standard axioms",
             "solution_digest": "28fc1b7a5565a7617d601ee365e7b723b8fa402d31af274528c728037e23c04e",
             "target_digest": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
@@ -725,16 +908,16 @@
           },
           "target": "sharp-start-exclusions"
         },
-        "original_record_sha256": "e6e07dbc82d2b5ccfa5a1af969cbd9059293e7c247e0f319e9bbf5afcf434296",
-        "original_registry_revision": "bf2a8d3add9d6c36f9e83b5b36cc78226b942eda",
+        "original_record_sha256": "5fb59558ee2c19db5c671c297b45955a55e29e79cd996a125b1e85785017e139",
+        "original_registry_revision": "5b67cce20f1a61f72b5c067293fcdcbcc1da750d",
         "outcome": "proved",
-        "proof_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/4a3fe52383951ffdf2a4710e9c19010ffab547ad/lean/proofs/sharp-start-exclusions/Solution.lean",
+        "proof_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/dc8e59c3e1e5293a225d853c59091372c6ad0841/lean/proofs/sharp-start-exclusions/Solution.lean",
         "pull_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/pull/4",
         "ranked": false,
         "ranking_eligibility": "excluded",
-        "receipt_sha256": "67dc9cf76fee54c4afdda4c1ab93d2b329bb12e8a090a292587cf751efe965ab",
-        "receipt_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-proof-pr-4-4a3fe52383951ffdf2a4710e9c19010ffab547ad",
-        "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46544906745"
+        "receipt_sha256": "7eed6472f3ceecd5010dcb148fe44b3340ab8bc6ecd5ca03ec89ea824e0dc2b8",
+        "receipt_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/releases/tag/paper-proof-pr-4-dc8e59c3e1e5293a225d853c59091372c6ad0841",
+        "run_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/actions/runs/46750302985"
       }
     ],
     "reading": {
@@ -742,7 +925,7 @@
       "title": "Theorem 1, exclusions at 15 and 30",
       "value": "The two excluded exponents, together with the paper's positive construction, give the sharp starting exponent for strongly pseudoperfect numbers with odd part 15."
     },
-    "registry_revision": "4d669043cba4674d169d62e484aea6b1d9711759",
+    "registry_revision": "9495af287ba55f496976419ec5302008532fc9d7",
     "registry_sha256": "7e13ee8f65175e3145da2f75341e3441f35919781df6774115adcdab89b4087f",
     "repository_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38",
     "request_alias": {
@@ -760,7 +943,7 @@
     "source_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/c3b4b07ecd0106382e153d51e913e87f2b2d9adf/versions/v2/manuscript/note.tex",
     "state": "verified",
     "target_sha256": "9fb6cfd2d7a1f940fa84df361bebb6bb39e05587845a255a99d66f71afea3a72",
-    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/4d669043cba4674d169d62e484aea6b1d9711759/lean/targets/sharp-start-exclusions/Target.lean",
+    "target_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38/blob/9495af287ba55f496976419ec5302008532fc9d7/lean/targets/sharp-start-exclusions/Target.lean",
     "translations": {
       "en": {
         "statement": "Neither 15 nor 30 has a set of distinct positive divisors invariant under d ↦ n/d whose elements sum to 2n. Both exclusions allow every complement-invariant divisor set, including sets with either or both endpoints absent.",
