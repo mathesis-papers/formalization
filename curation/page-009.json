@@ -3453,6 +3453,8 @@
     "motivation": "",
     "references": [
       "https://github.com/the-omega-institute/trureturing-requests/issues/1161",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1244",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3352",
       "https://github.com/the-omega-institute/trureturing-source-theories/blob/1cf4eb1f1611862762cc97bd38d74ef865736007/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3131",
       "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/Meta/Digestion/atoms/sha256/03956cd69e96c7da817c736d4fa618f9f2b2cc6793e8d4f7e647ee4516a222bb",
       "https://github.com/the-omega-institute/trureturing-source-theories/blob/df8d41fb35bf298e00e1e05ae9d6658d11c04b4d/Meta/Digestion/atoms/sha256/1f36f78f2c7c531a217bda5106c1c8f8d516b6c563b3a010229345b16bfc6b29",
@@ -3471,7 +3473,7 @@
     ],
     "request": 1177,
     "request_kind": "formalization",
-    "source_digest": "5b245d367b82cc7077293869e406e6607034acf7acad1151b351f0ab62b5d7ff",
+    "source_digest": "cdb170a0b94e8cf997437974676f7126c2bbcae765416d446e492959e3a137f3",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5012,11 +5014,16 @@
       "https://arxiv.org/abs/math/0408076",
       "https://arxiv.org/abs/quant-ph/0009063",
       "https://github.com/the-omega-institute/trureturing/pull/38058",
-      "https://github.com/the-omega-institute/trureturing/pull/38197"
+      "https://github.com/the-omega-institute/trureturing/pull/38197",
+      "https://github.com/the-omega-institute/trureturing/pull/38207",
+      "https://github.com/the-omega-institute/trureturing/pull/38228",
+      "https://github.com/the-omega-institute/trureturing/pull/38245",
+      "https://github.com/the-omega-institute/trureturing/pull/38296",
+      "https://github.com/the-omega-institute/trureturing/pull/38344"
     ],
     "request": 1205,
     "request_kind": "formalization",
-    "source_digest": "221deb08602e811f317144c527809f44878c64e86a27933de50f990e709d5a79",
+    "source_digest": "41a0d6ceb7149ec4a1cf905710030fba3d113f6028f8841296401fd78d25c731",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5849,6 +5856,1778 @@
     "statement": "",
     "target": null,
     "title": "Formalize positive-map data processing for optimized quantum resolvent and qubit divergences",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize preservation of topological mean dimension under natural extension” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1712.03050v1#S1",
+      "https://arxiv.org/html/2105.09708v1#S3.Thmthm6",
+      "https://arxiv.org/html/2105.09708v1#S3.Thmthm7",
+      "https://arxiv.org/html/2203.01122v3#S1.Thmtheorem1",
+      "https://arxiv.org/html/2203.01122v3#S1.Thmtheorem3",
+      "https://arxiv.org/html/2203.01122v3#S4.Thmtheorem1",
+      "https://arxiv.org/html/2407.07682v2#Thmmaintheorem2",
+      "https://doi.org/10.1007/s11856-023-2493-9",
+      "https://doi.org/10.1088/1361-6544/adbe20",
+      "https://doi.org/10.1090/proc/16632",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1016",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1165",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/992"
+    ],
+    "request": 1221,
+    "request_kind": "formalization",
+    "source_digest": "0b726d40cf3fa2daf6bf502ff454a0263c902ac90828aea7ad031d6d35f28ab3",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize preservation of topological mean dimension under natural extension",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the exact four-bit equality locus in Scacchetti Proposition 4.1” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1509.00398v1#S4.Thmthm1",
+      "https://arxiv.org/html/2612.00039v1#S2.E17",
+      "https://arxiv.org/html/2612.00039v1#S2.SS3",
+      "https://arxiv.org/html/2612.00039v1#S4.Thmtheorem1",
+      "https://arxiv.org/html/2612.00039v1#S8.I1.i2.p1.1",
+      "https://github.com/the-omega-institute/trureturing/pull/38252"
+    ],
+    "request": 1222,
+    "request_kind": "formalization",
+    "source_digest": "a0489be5689cda6b0efab629b7a307667489499d592018d06b1f80fbf31d5dd4",
+    "state": "preparing",
+    "statement": "For either M=J or M=K in the paper's independent-angle family, prove q_IFHM=4 bits exactly when both M-edges are closed, or both H-edges are closed and x belongs to π/2+πℤ, or one vertex has both incident H- and M-edges closed. Closed means angle in πℤ. The minimizers at four bits are exactly the real signed midpoints and vertices passing the tests below. For density operators the bound is 4+2S(ρ) bits, so any state attaining four is pure.",
+    "target": null,
+    "title": "Formalize the exact four-bit equality locus in Scacchetti Proposition 4.1",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Reuse the balanced word decoder, common margins, and compatible tilings. First prove triviality of any continuous finite-group generator by reading its finite window in each decoded tile, and use the normalized inverse limit for profinite groups. Reuse D5/S1/Dynamics/ProfiniteCoboundary.lean for compatible normalized transfers. Then derive the covering and isometric consequences. The compact-group converse uses proximal phase classes and Peter–Weyl.",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/2403.17892v3",
+      "https://arxiv.org/pdf/2609.01140v2"
+    ],
+    "request": 1223,
+    "request_kind": "formalization",
+    "source_digest": "59180b114fb54b6ac327fc947f7ddfa4fef20839853fd2c922ad304c63bc5a93",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize finite covering and profinite cocycle splitting on a regular Toeplitz base",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize optimal deterministic recovery from a finite clock invariant record” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0812.5040",
+      "https://arxiv.org/abs/1607.03901",
+      "https://arxiv.org/html/2609.21471v4#S6",
+      "https://arxiv.org/html/2612.00097v1#S7.E54",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1225",
+      "https://github.com/the-omega-institute/trureturing/pull/38252"
+    ],
+    "request": 1224,
+    "request_kind": "formalization",
+    "source_digest": "348d980ad17730450e3373477730d7af16100cf95d40c768b1f97173d036a9d2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize optimal deterministic recovery from a finite clock invariant record",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize vacuum divergence of Simmons Eq. 54 for bounded windows” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.00097v1#S2.E6",
+      "https://arxiv.org/html/2612.00097v1#S5.E37",
+      "https://arxiv.org/html/2612.00097v1#S7.E54",
+      "https://github.com/the-omega-institute/trureturing/pull/38252"
+    ],
+    "request": 1225,
+    "request_kind": "formalization",
+    "source_digest": "5b888607fa4b80fcbb4956f603f75e1191b2ea4d68085710916d4475d00ca0ed",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize vacuum divergence of Simmons Eq. 54 for bounded windows",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Maximal rank-two terms and preparation bounds for the complex 3×5 PPT witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/Meta/Digestion/atoms/sha256/07215783e12c61eb245af7571e8c011949e8e6ab973edc2613faea092367719d",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/Meta/Digestion/atoms/sha256/259ad6b182a303966aaa10787f770ca0cd2f7bf6c4cc0e6dca8bfc4be0356fa0",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/Meta/Digestion/atoms/sha256/9862fd8b9b4df8cf0b03d4e79f3010b157bf51a3aa24e4b016c38df61832ff5f",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/Meta/Digestion/atoms/sha256/b38478b3a41575fac7fdad894fa73221ba5e5bc5c1de47d48dec9957a10bb8d7",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/ppt-preparation-complex-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/ppt-preparation-complex-lower-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/ppt-preparation-complex-lower-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/theory-ppt-rank14-length-20261201/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1577-L1614",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1581-L1585",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1587-L1589",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1591-L1593",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/3ff75f80c2565428b6323aa4a4639dc5d971e869/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1595-L1604",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/204"
+    ],
+    "request": 1226,
+    "request_kind": "formalization",
+    "source_digest": "f9a27c488456996af7c161087e7c08fd8ec25c48753cae6f7e8564aba0e8c75d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Maximal rank-two terms and preparation bounds for the complex 3×5 PPT witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Nonabelian cocycle repair, matrix holonomy exclusion, and same-complex CSS transfer” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/Meta/Digestion/atoms/sha256/49d9af0c34c57f4736540c1c705f2f9639b872dc0371cd090de15fe8015e19f2",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/Meta/Digestion/atoms/sha256/626a0295af0512d47425daa9070434890318b122a9158615518f3c767ae9412a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/Meta/Digestion/atoms/sha256/7553cceb44fe0483622778544e3b293894f0388b22735a02272dd83c01f43508",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/Meta/Digestion/atoms/sha256/c508aeec6ffa1d8c9f30c17468d05160affa1e75c8b5200bae46d9dfeee55b0a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/Meta/Digestion/atoms/sha256/f667ee8af6d06720afdd48cb10b684a277ecf1826584e81fb8dafb75cd5d4423",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/chapman-peled-nonabelian-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/chapman-peled-nonabelian-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/chapman-peled-nonabelian-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/theory/SMITH_CSS_PERMUTATION_COCYCLE_OBSTRUCTION.md#L411",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/theory/SMITH_CSS_PERMUTATION_COCYCLE_OBSTRUCTION.md#L419",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/theory/SMITH_CSS_PERMUTATION_COCYCLE_OBSTRUCTION.md#L427",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/theory/SMITH_CSS_PERMUTATION_COCYCLE_OBSTRUCTION.md#L431",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/fd2c17e7794714ee5031c5e0b2206cb4d3114744/docs/develop/theory/SMITH_CSS_PERMUTATION_COCYCLE_OBSTRUCTION.md#L441",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/205"
+    ],
+    "request": 1227,
+    "request_kind": "formalization",
+    "source_digest": "39cec3011e1e494921a7e80208d7c3feadc97c0357861beb110da26bb2c5836c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Nonabelian cocycle repair, matrix holonomy exclusion, and same-complex CSS transfer",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Zubia–Jansen Problem 36 generic HMM identifiability and fixed-domain classifications” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.09104v1#Thmtheorem36",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/1993edd2e5e81b8b5bcce2b977ada6df518bd84c5bb3836eb139ff05571d99cd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/1cf2ac972b67bdda6c04a13e6c9acb2b8c7f7e9c81931930a0414d741ab3a50f",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/2b8ff9f191d84abc646144da69c28a71e9dd95adee94e8c22d0fd72b9558d4ff",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/437a8968442098228bc8e5590075cc09324400f15a572b31b4d9dd2b89b52ff9",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/4b0b7fd7c0aaff87304fa1c136d59687f6b6a3d7a85f4343bd7cc14a6d2780f2",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/5245c63c97e1db2075b360d6d6da200c8d15c62f59f4ccf634fbfa78534f9b8a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/Meta/Digestion/atoms/sha256/aaff32b90c7651d769bf8ddfab0b01f11756b551598e7a9fb9d1611d404edf9a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/connected-box/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/connected-box/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/connected-box/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/connected-box/source-provenance.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/full-complexity/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/full-complexity/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/hmm-generic-identifiability-20261202/full-complexity/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L113",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L131",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L23",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L25",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L59",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L61",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/1db669c5bf4032be8b154734766292e5196caa04/docs/develop/theory/HMM_GENERIC_IDENTIFIABILITY.md#L75",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/207",
+      "https://github.com/the-omega-institute/trureturing/issues/26566"
+    ],
+    "request": 1228,
+    "request_kind": "formalization",
+    "source_digest": "cf7f254908825bc02fe06515a5c6616ca2de4c15b9380d51b16d3e97900c5339",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Zubia–Jansen Problem 36 generic HMM identifiability and fixed-domain classifications",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize an effective answer to Ni’s fixed-prime twisted-period independence question” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1204.2253",
+      "https://arxiv.org/abs/2611.02933",
+      "https://arxiv.org/html/2608.04241v1#ThmQuestion3",
+      "https://arxiv.org/html/2610.11974v1",
+      "https://dlmf.nist.gov/10.9",
+      "https://doi.org/10.1007/s40687-020-00232-5"
+    ],
+    "request": 1229,
+    "request_kind": "formalization",
+    "source_digest": "b9596cb394a6057dbbbbd79c1377c04bf96793b8c474f15f4edde5213c919ce2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize an effective answer to Ni’s fixed-prime twisted-period independence question",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Universal central extension of the mixed Monster 6F BRST algebra” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1208.6254",
+      "https://arxiv.org/abs/1311.3258"
+    ],
+    "request": 1230,
+    "request_kind": "formalization",
+    "source_digest": "1043391da3b721751ab79f7c3b17bafb4a45d8aefe5ea58296334cf747e48e27",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Universal central extension of the mixed Monster 6F BRST algebra",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Interior occupation sector for Wu cubic CAR inequality” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2610.33686v1#S3.E54",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1170",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1183",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/16ce4982cb046a7366732a51a814ba6409bfecea/Meta/Digestion/atoms/sha256/e52bff40c20e3eed3f45223b996a865a615bc6ccf56718e79ea52dd64dc8f7b5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/16ce4982cb046a7366732a51a814ba6409bfecea/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L647",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/16ce4982cb046a7366732a51a814ba6409bfecea/docs/develop/wu-global-signed-cut-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/16ce4982cb046a7366732a51a814ba6409bfecea/docs/develop/wu-global-signed-cut-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/16ce4982cb046a7366732a51a814ba6409bfecea/docs/develop/wu-global-signed-cut-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/194",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/202",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/206"
+    ],
+    "request": 1231,
+    "request_kind": "formalization",
+    "source_digest": "7e5c76e35a1ca3261a235fac14b0f1b17542511bb48030ae3aaa64324fc234a0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Interior occupation sector for Wu cubic CAR inequality",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Recover the jointly translated AdS3 Hill stresses from common-origin lengths” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1232,
+    "request_kind": "formalization",
+    "source_digest": "d34bc004d0fca7dbfd0fc634ca6528b91eb19c586d812838b5c452746ea9d082",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Recover the jointly translated AdS3 Hill stresses from common-origin lengths",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact eleven-outcome realization for the complex 3×5 PPT Choi witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/Meta/Digestion/atoms/sha256/d7e2e3b2a41c1c7d69f0ce8ff9b59c18877034dc69c59a2edadeb52dcea9b36a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/Meta/Digestion/atoms/sha256/dc2e06c093235e855bf663f6eaf770f241a8540126c5e1a0aff78477214b24d1",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/ppt-eleven-preparation-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/ppt-eleven-preparation-20261202/counterexample.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/ppt-eleven-preparation-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/ppt-eleven-preparation-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/theory-ppt-rank14-length-20261201/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1618-L1696",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1622-L1682",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/0d7f66a2a40002a83b7eb86ad35a2cb8144e3a43/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1684-L1696",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/208"
+    ],
+    "request": 1233,
+    "request_kind": "formalization",
+    "source_digest": "e9ec08dac7c69e82c6ca0e3dc05126905a170dd52b13190d20ffa0c0bced6fd0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact eleven-outcome realization for the complex 3×5 PPT Choi witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Realize all binary-polyhedral H₃ classes by surjective genus-two mapping tori” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1234,
+    "request_kind": "formalization",
+    "source_digest": "0fea245d5c1414214816238c122f4485361a2c180fc7b670616dfe373ad85987",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Realize all binary-polyhedral H₃ classes by surjective genus-two mapping tori",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] zero-frequency disjoint Calderón counterexample and sharp marked-return instability” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/pdf/1701.09056v2",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/Meta/Digestion/atoms/sha256/290c6263ead9cc4601f2583f56a322ef1de11e361080cf571cb6755d29d51405",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/Meta/Digestion/atoms/sha256/57574c754499e3ed9e61e439d3c4458dc3dafee778dada36276d731278184de3",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/Meta/Digestion/atoms/sha256/646e50e0dfa668d28de2e3689c5a9fe29773baa422d25245e8d68e80c48a7620",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/docs/develop/calderon-fixed-frequency-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/docs/develop/calderon-fixed-frequency-20261202/equal-volume-extension.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/docs/develop/calderon-fixed-frequency-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/23e8f57f0ec9e41ce20335cdc1db09ed755a8773/docs/develop/theory/CALDERON_DISJOINT_BOUNDARY_ZERO_FREQUENCY.md#6-exact-classification-at-fixed-real-frequency",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/Meta/Digestion/atoms/sha256/23e8c55dad474460c1a47e8f644d4f60db1bcf99987202bfa58b452bc6acd837",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/Meta/Digestion/atoms/sha256/76fef7b2f54c00b547b1547c103d41223122bae68d0cf0c2f5290a7910eaf56a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/Meta/Digestion/atoms/sha256/cab5fd77e941e4d4efa936f86beccd590de23c26780c7f5bfcbdf0563766d6f9",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/Meta/Digestion/atoms/sha256/cc9a60cf26434e98705808af11dd8e37d3e0cbaee5e19aebf18d482b6f4596ee",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/docs/develop/calderon-disjoint-boundary-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/docs/develop/calderon-disjoint-boundary-20261202/harmonic-rescaling-audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/docs/develop/calderon-disjoint-boundary-20261202/harmonic-rescaling-proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/docs/develop/calderon-disjoint-boundary-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/docs/develop/calderon-disjoint-boundary-20261202/source-provenance.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/df462fbae8bc45c8bb70eba0e85239bc1c46d8c8/docs/develop/theory/CALDERON_DISJOINT_BOUNDARY_ZERO_FREQUENCY.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/209",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/210"
+    ],
+    "request": 1235,
+    "request_kind": "formalization",
+    "source_digest": "82496510674a87d520339d6bd442847863bdd4cc00c8e40e575b37fb694bb8d7",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] zero-frequency disjoint Calderón counterexample and sharp marked-return instability",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude type-one involutions on extremal holomorphic VOAs at c=48 and c=72” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0706.3359",
+      "https://arxiv.org/abs/1507.08142"
+    ],
+    "request": 1236,
+    "request_kind": "formalization",
+    "source_digest": "cdb9e44d02e0558502cfc6df04aaa2158e5fcdc82eb919083873b03ffa9f2e71",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude type-one involutions on extremal holomorphic VOAs at c=48 and c=72",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the one-bit weak-dispersion min-entropy limit and exact atom tensorization” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0806.1528v1",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Blueprint/D5/S3/Quantum/EnvironmentRecords.md#entropy-rate-of-exact-deterministic-phase-records",
+      "https://github.com/the-omega-institute/trureturing/pull/38245",
+      "https://github.com/the-omega-institute/trureturing/pull/38283"
+    ],
+    "request": 1237,
+    "request_kind": "formalization",
+    "source_digest": "459cf7d5b02440519575c654cdeb70547fcfa9f4e5455a42ed0bdbe408d16e4b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the one-bit weak-dispersion min-entropy limit and exact atom tensorization",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exclude anomalous order-three actions on extremal holomorphic VOAs at c=48 and c=72” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1507.08142"
+    ],
+    "request": 1238,
+    "request_kind": "formalization",
+    "source_digest": "3f20c70cf316bd4c524651c89a8324f7feab1aee314688c5baa881169cfe5e1c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exclude anomalous order-three actions on extremal holomorphic VOAs at c=48 and c=72",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Classify block mutually unbiased POVM ranks for binary pairs and qubits” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2612.01263v1#S4",
+      "https://arxiv.org/html/2612.01263v1#S5",
+      "https://github.com/the-omega-institute/trureturing/pull/38296",
+      "https://github.com/the-omega-institute/trureturing/pull/38335"
+    ],
+    "request": 1239,
+    "request_kind": "formalization",
+    "source_digest": "376fee9589c6d665c5c6c7a553f6ae60e5748015641f9d5b66f50ce3ceb7873d",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Classify block mutually unbiased POVM ranks for binary pairs and qubits",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Derive Virasoro splitting and exact inverse-orbifold characters from c=72 low-weight OPEs” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1507.08142"
+    ],
+    "request": 1240,
+    "request_kind": "formalization",
+    "source_digest": "cb2942d88325d70e525653417f7c65a66b888feee3db6bfa43d8af6dee918e55",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Derive Virasoro splitting and exact inverse-orbifold characters from c=72 low-weight OPEs",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Stationary MPS intermediate denominator band and full-mixture POVM” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/91f44f92ddff6aedcd52d2590c7f338009b2119a/docs/develop/theory/STATIONARY_EDGE_MPS_SEGMENTED_MEASUREMENTS.md#L939",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/Meta/Digestion/atoms/sha256/2a78f9c23d0afcda06f3df9357ce2e3dba36e1ecaca8bb8f9f9123662292a707",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/Meta/Digestion/atoms/sha256/3a12a9ec722e175b30d50d4fb1712a41d2f087b3b270aeaca338564346bea653",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/docs/develop/mps-intermediate-denominator-band-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/docs/develop/mps-intermediate-denominator-band-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/docs/develop/mps-intermediate-denominator-band-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/docs/develop/theory/STATIONARY_EDGE_MPS_SEGMENTED_MEASUREMENTS.md#L1003",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e3e281492bfe4cafbfc2250c8b6498eac09accd0/docs/develop/theory/STATIONARY_EDGE_MPS_SEGMENTED_MEASUREMENTS.md#L1075",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/211"
+    ],
+    "request": 1241,
+    "request_kind": "formalization",
+    "source_digest": "bacbb439050965036d49cba75c228204a8cc0db059a2a9e93cee2202f4667a1e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Stationary MPS intermediate denominator band and full-mixture POVM",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact ten-outcome minimum for the complex 3×5 PPT Choi witness” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/Meta/Digestion/atoms/sha256/1140bd4fed9879cf7a116ea512c0395c91c4a64d0b1f9500cfa2ceaf6d39c366",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/Meta/Digestion/atoms/sha256/3f558ebbacc06a27b2e5874d5c13736f70b0d204d0c19c2459080ef309d8dd2f",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/Meta/Digestion/atoms/sha256/9b9cd4165563cd6c3509a37e9886b6db7c5f225a80261d5a9833ab3fc7522bc5",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/Meta/Digestion/atoms/sha256/cd4683c84841641bee6416e616511ed503885c90f372ce710094e92bcebb2157",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/Meta/Digestion/atoms/sha256/e7b3ae0bc46cb202f1f011714385d2d443e8a1f5ca8b97d2fd9651b4d8abb9aa",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-eleven-preparation-20261202/counterexample.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-eleven-preparation-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/endpoint-audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/endpoint_data.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/exact_replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/positive-audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/positive_data.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/positive_replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/ppt-ten-exact-preparations-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory-ppt-rank14-length-20261201/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1704-L1741",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1743-L1745",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1747-L1753",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1755-L1768",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/41a36e58f00ea087f5186aca634caa42ba0a7884/docs/develop/theory/COMPLEX_PPT_RANK14_PRODUCT_LENGTH_AND_OUTCOME_BOUNDS.md#L1770-L1784",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/212"
+    ],
+    "request": 1242,
+    "request_kind": "formalization",
+    "source_digest": "c3d3052b8bfcd46b17942163a9da351b536b3c8de1170aba36597e06b57dbf2e",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact ten-outcome minimum for the complex 3×5 PPT Choi witness",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Quantitative AdS3 stress recovery from finite noisy raw winding moments” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [],
+    "request": 1243,
+    "request_kind": "formalization",
+    "source_digest": "4ca8ac534ce045e86ff1e33e4d1f385bc5ea03463a5625012516df8bda4d128a",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Quantitative AdS3 stress recovery from finite noisy raw winding moments",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Sharp ordinary Petz coefficient at nearly aligned retained collapse” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1177",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/Meta/Digestion/atoms/sha256/0cf736d839c511356101b99c2b0ce7f1d0d77a5de018e9f0ed655846503ffd3d",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/Meta/Digestion/atoms/sha256/353aafe657ff46e5f79fa6965379889d60729d12ac94f205f28645c1dbe98bbd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/Meta/Digestion/atoms/sha256/79da76accf15a4b4dd9991caa49eaad28b3cff1d1789765852f19fd84cf2ee1e",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/Meta/Digestion/atoms/sha256/9ea9a55620f66d07825d050029901b3d83baf9fd607ae86f7350b83ca97dd84e",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/petz-nearly-aligned-collapse-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/petz-nearly-aligned-collapse-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/petz-nearly-aligned-collapse-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3352",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3379",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3458",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3471",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/11b07c1342971e769236d08b8ca0db9d56bd770b/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3510",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/95f9d153303a36730d839070acc42a7075639067/docs/develop/theory/ORDINARY_PETZ_MARGINAL_NOISE_AND_BOUNDARY_TESTING_CONTINUATION_I.md#L3352",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/215"
+    ],
+    "request": 1244,
+    "request_kind": "formalization",
+    "source_digest": "ef63bd44a531c4231f20c855c5b5673165eac122718dac199b44ff0a0663154c",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Sharp ordinary Petz coefficient at nearly aligned retained collapse",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Q6.1 exact values with edge-dependent tolls and bounded marks” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1175",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/Meta/Digestion/atoms/sha256/40d6c1643cbf632472eb38dd05d65b6affb67c6dc5e73489da5cd338ff3fe15f",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/Meta/Digestion/atoms/sha256/a6b5a1f15915e1974ff4b8e1589225ca54f2ac2d380b50547c517bc09ad8305a",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/Meta/Digestion/backfill/meyerovitch-young-variable-positive-advances/residual-open/40d6c1643cbf632472eb38dd05d65b6affb67c6dc5e73489da5cd338ff3fe15f.yaml",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/Meta/Digestion/backfill/meyerovitch-young-variable-positive-advances/residual-open/a6b5a1f15915e1974ff4b8e1589225ca54f2ac2d380b50547c517bc09ad8305a.yaml",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/docs/develop/q61-edge-dependent-toll-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/docs/develop/q61-edge-dependent-toll-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/docs/develop/q61-edge-dependent-toll-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/docs/develop/theory/MEYEROVITCH_YOUNG_VARIABLE_POSITIVE_ADVANCES.md#L2495-L2735",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/docs/develop/theory/MEYEROVITCH_YOUNG_VARIABLE_POSITIVE_ADVANCES.md#L2739-L2977",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/37fcbfb62f454c498c912e60e63eef783b68d3d1/docs/develop/theory/MEYEROVITCH_YOUNG_VARIABLE_POSITIVE_ADVANCES.md#L2979-L3012",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/196",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/68"
+    ],
+    "request": 1245,
+    "request_kind": "formalization",
+    "source_digest": "61892744fb0a37ca5a297b5d95df74a895d2560009bbb477509266d256c3c863",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Q6.1 exact values with edge-dependent tolls and bounded marks",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Exact four-age minimax recovery with mass-proportional heat-port calibration” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e66febc11a7cec238c733e83a9906474ccaee7ca/Meta/Digestion/atoms/sha256/1b8860c7882b2c7a3e80ef0a04927fd69f6c87896be666abcfea3f8957d8da6f",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e66febc11a7cec238c733e83a9906474ccaee7ca/Meta/Digestion/atoms/sha256/419cee36b22ce140fe7ef05e5ac424444891efdc270d6891aee8ecc083404460",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e66febc11a7cec238c733e83a9906474ccaee7ca/docs/develop/four-vertex-mass-coupled-causal-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e66febc11a7cec238c733e83a9906474ccaee7ca/docs/develop/four-vertex-mass-coupled-causal-20261202/replay.py",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e66febc11a7cec238c733e83a9906474ccaee7ca/docs/develop/four-vertex-mass-coupled-causal-audit-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/e66febc11a7cec238c733e83a9906474ccaee7ca/docs/develop/theory/ZERO_NET_CONTROL_AND_HEAT_SPECTRAL_INVERSION.md#27-exact-four-age-minimax-recovery-with-mass-proportional-calibration",
+      "https://github.com/the-omega-institute/trureturing-source-theories/pull/217"
+    ],
+    "request": 1246,
+    "request_kind": "formalization",
+    "source_digest": "e000f59fbc8599b9b36a70553f5e7255bbc52a1050b47afd11ebd94655c7e6fd",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Exact four-age minimax recovery with mass-proportional heat-port calibration",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Two-group localization obstruction and all-angle pure-state quadrature instability” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0712.0291",
+      "https://arxiv.org/abs/1411.6874",
+      "https://arxiv.org/abs/2102.01100",
+      "https://arxiv.org/html/1101.1689v2#S0.E4",
+      "https://arxiv.org/html/2612.01251v1#S1.SS2.p6.1",
+      "https://arxiv.org/html/2612.01251v1#Thmproposition6",
+      "https://github.com/lukasliehr/Informational-Completeness"
+    ],
+    "request": 1247,
+    "request_kind": "formalization",
+    "source_digest": "220243435212eded0731013221a84696b7946ac3c96330f984810be5a1f1ead0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Two-group localization obstruction and all-angle pure-state quadrature instability",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu cubic CAR on the closed cold occupation interval” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/Meta/Digestion/atoms/sha256/0040b174630fa9141733783ce74cc79648d64c21b7264f6076b64a6ac4ca02a1",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/Meta/Digestion/atoms/sha256/d098bd556a03c54de46bbb7d5d652f230ebef4130b45d1de830937d0116cf517",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#42-wu-cubic-car-inequality-on-the-closed-cold-occupation-interval",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L865",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L909",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/docs/develop/wu-interior-low-warm-occupation-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/docs/develop/wu-interior-low-warm-occupation-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/92f31b66f66141a5270ad09ee79ee00036f11835/docs/develop/wu-interior-low-warm-occupation-20261202/replay.py"
+    ],
+    "request": 1248,
+    "request_kind": "formalization",
+    "source_digest": "64a0a2c04fc771010559cb3e05217b48316eccae4d9a37398704d3b2a4cc50bf",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu cubic CAR on the closed cold occupation interval",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Fixed split Ising regulator, reverse Rényi and joint Stein limits” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/01088c49373682a80757319a5fad494f70fe552b57e578f26cf5386be15dbc23",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/0a35dd2fd568963d9266b8834b8012f9ac70d11898f178582f7802955571f3b1",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/2046bb8afe11e24445a43c9291cd3fc807b9388d0132450bba01e288cf0af8de",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/55f795a827f60373d55080b82a426f77141ff111c498d8271c5616b1665fe2fd",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/7c22f5ffa09121c464944804d6498bec6de66571905f313f346b9a61f55c58be",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/9305fb85e1a25640c9dacfd5d358353463972ceee24077b876724688ca753102",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/Meta/Digestion/atoms/sha256/c680b8be2f12c6f698992a14d0af5367e6db7c751390b8c35c08337af5c031e3",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#9-a-fixed-noncentralizer-experiment-on-split-ising-intervals",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L255",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L287",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L349",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L353",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L363",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L400",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/theory/YANG_STATE_ORDER_REGULATOR_INDEPENDENCE.md#L430",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/yang-typeiii-noncentralizer-regulators-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/yang-typeiii-noncentralizer-regulators-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/yang-typeiii-noncentralizer-regulators-20261202/stein/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/yang-typeiii-noncentralizer-regulators-20261202/stein/critical-boundary.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/5f4325f6aa87dbe33a87adc41ee6d9b919e45665/docs/develop/yang-typeiii-noncentralizer-regulators-20261202/stein/proof.txt"
+    ],
+    "request": 1249,
+    "request_kind": "formalization",
+    "source_digest": "1c79fccd30f18d3256ffaf471cf0150bce3cb94f10b5daf37ae8a284ee09d288",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Fixed split Ising regulator, reverse Rényi and joint Stein limits",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] Wu's uniform cubic CAR high-purity bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/9309155a3be46973bb0d06b6e1dd4d12055738a9/Meta/Digestion/atoms/sha256/3db444dee426402d9b70dfac668b20809f32205a79d0850bf400013247d793df",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/9309155a3be46973bb0d06b6e1dd4d12055738a9/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#43-uniform-high-purity-bound-for-wus-two-mode-cubic-car-deficit",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/9309155a3be46973bb0d06b6e1dd4d12055738a9/docs/develop/theory/ContextualSpacetimeQuantum/WU_CUBIC_DIMENSION_FREE_OCCUPATION_TRANSFER.md#L979",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/9309155a3be46973bb0d06b6e1dd4d12055738a9/docs/develop/wu-uniform-pure-neighborhood-20261202/audit.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/9309155a3be46973bb0d06b6e1dd4d12055738a9/docs/develop/wu-uniform-pure-neighborhood-20261202/proof.txt",
+      "https://github.com/the-omega-institute/trureturing-source-theories/blob/9309155a3be46973bb0d06b6e1dd4d12055738a9/docs/develop/wu-uniform-pure-neighborhood-20261202/replay.py"
+    ],
+    "request": 1250,
+    "request_kind": "formalization",
+    "source_digest": "c894095a57d427a5ba352f10f8fdc2ae1279ab1f10090b2162f051f82f9ae931",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "[Formalization] Wu's uniform cubic CAR high-purity bound",
     "translations": {}
   }
 ]
