@@ -5011,11 +5011,12 @@
       "https://arxiv.org/abs/2403.19247",
       "https://arxiv.org/abs/math/0408076",
       "https://arxiv.org/abs/quant-ph/0009063",
-      "https://github.com/the-omega-institute/trureturing/pull/38058"
+      "https://github.com/the-omega-institute/trureturing/pull/38058",
+      "https://github.com/the-omega-institute/trureturing/pull/38197"
     ],
     "request": 1205,
     "request_kind": "formalization",
-    "source_digest": "012ff7a59ab6467206f2aae37ecf1b5653069898d4e710c53031602502445531",
+    "source_digest": "221deb08602e811f317144c527809f44878c64e86a27933de50f990e709d5a79",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5722,11 +5723,12 @@
     "motivation": "",
     "references": [
       "https://arxiv.org/abs/2310.03227",
-      "https://arxiv.org/html/2611.40180v1#A1.SS1"
+      "https://arxiv.org/html/2611.40180v1#A1.SS1",
+      "https://github.com/the-omega-institute/trureturing/pull/38171"
     ],
     "request": 1218,
     "request_kind": "formalization",
-    "source_digest": "e54ffbce02bfa48fa3749c295db0e1dc40e0aca9306d0061a6acdc0022107921",
+    "source_digest": "1d49ff64079f1c4cf297e355a9299a2be58cb8c70accad139757cef9286a43be",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5789,6 +5791,64 @@
     "statement": "",
     "target": null,
     "title": "Formalize the sharp Hansen–Zhang matrix entropy counterexample",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize positive-map data processing for optimized quantum resolvent and qubit divergences” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/0903.3639",
+      "https://arxiv.org/abs/1008.2529",
+      "https://arxiv.org/abs/1710.10252",
+      "https://arxiv.org/abs/2104.12890",
+      "https://arxiv.org/abs/quant-ph/9604001",
+      "https://doi.org/10.1007/s11128-024-04376-z",
+      "https://doi.org/10.22331/q-2020-02-20-233"
+    ],
+    "request": 1220,
+    "request_kind": "formalization",
+    "source_digest": "9267e65f7517cfd62b643f8c2e7c107236dffb490015f2e153d1e10300bf4926",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize positive-map data processing for optimized quantum resolvent and qubit divergences",
     "translations": {}
   }
 ]
