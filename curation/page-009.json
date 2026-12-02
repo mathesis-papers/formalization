@@ -5343,15 +5343,171 @@
       "https://arxiv.org/abs/1402.0062",
       "https://arxiv.org/abs/2403.19247",
       "https://arxiv.org/abs/quant-ph/0009063",
-      "https://github.com/the-omega-institute/trureturing-requests/issues/1205"
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1205",
+      "https://github.com/the-omega-institute/trureturing/pull/38110"
     ],
     "request": 1211,
     "request_kind": "formalization",
-    "source_digest": "862b58d40b30cff4de899b9cae8eee3c2c3b4961226aae9c86b921c436222498",
+    "source_digest": "780fa9e5d4bf840c2bd718c7f5c120c4fe361983c2018bcfd2186e840c269520",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "Exact deterministic phase records: spectral entropy-rate gap and conditional erasure",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize exact Drinfeld Frobenius counts and the congruence modulo q” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2407.04555",
+      "https://arxiv.org/html/2610.14458",
+      "https://arxiv.org/html/2610.14458v1#S4.Thmtheorem5",
+      "https://doi.org/10.1090/S0002-9947-07-04558-8",
+      "https://doi.org/10.2307/2372673",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/D5/S3/Zeros/GRH/Lib/LocalGL/Shintani/ShintaniLifting.lean"
+    ],
+    "request": 1212,
+    "request_kind": "formalization",
+    "source_digest": "25e204da9449c45397f87768a96120dd10baf586163fb532b3ffe900b41decff",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize exact Drinfeld Frobenius counts and the congruence modulo q",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "- DOI: https://doi.org/10.48550/arxiv.2603.29988\n- arXiv: https://arxiv.org/abs/2603.29988v1\n- Public source: https://arxiv.org/html/2603.29988v1#S8.Thmtheorem3\n- Source location: §8.3, Problem 8.3\n- Note location: Corollary 4, spectrum assertion",
+    "gaps": [
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence. For Corollary 4, spectrum assertion, verify the written-proof note and version separately from the posing literature; preserve each source's authorship and distinguish derived results."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “[Formalization] The realized local dimensions of G₁ are {0}; for every n≥2 they are exactly the integers r≥1 satisfying 1+r(r+1)/2≤n. | DOI:10.48550/arxiv.2603.29988 | §8.3, Problem 8.3” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "The pinned maximum and threshold declarations do not assert that all intermediate dimensions occur at a fixed size.",
+    "references": [
+      "https://arxiv.org/abs/2603.29988v1",
+      "https://arxiv.org/html/2603.29988v1#S8.Thmtheorem3",
+      "https://doi.org/10.48550/arxiv.2603.29988"
+    ],
+    "request": 1213,
+    "request_kind": "formalization",
+    "source_digest": "5f1e83afdf01c3dec56fecf8b3e0ceffda7eeda24397df57deb019de5adc49a6",
+    "state": "preparing",
+    "statement": "The realized local dimensions of G₁ are {0}; for every n≥2 they are exactly the integers r≥1 satisfying 1+r(r+1)/2≤n.",
+    "target": null,
+    "title": "[Formalization] The realized local dimensions of G₁ are {0}; for every n≥2 they are exactly the integers r≥1 satisfying 1+r(r+1)/2≤n. | DOI:10.48550/arxiv.2603.29988 | §8.3, Problem 8.3",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Approximate phase records on cyclic grids under adaptive observation” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1706.05264",
+      "https://arxiv.org/abs/1708.00769",
+      "https://arxiv.org/abs/2403.19247v1",
+      "https://doi.org/10.1109/TIT.2023.3307437",
+      "https://doi.org/10.3390/e25101466"
+    ],
+    "request": 1214,
+    "request_kind": "formalization",
+    "source_digest": "56ed92f995cb56406429ae41aa5ac7b655709bb8efd616808b0d5061a1e8b8a2",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Approximate phase records on cyclic grids under adaptive observation",
     "translations": {}
   }
 ]
