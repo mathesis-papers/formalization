@@ -5009,12 +5009,13 @@
       "https://arxiv.org/abs/1505.02510",
       "https://arxiv.org/abs/1708.00769",
       "https://arxiv.org/abs/2403.19247",
+      "https://arxiv.org/abs/math/0408076",
       "https://arxiv.org/abs/quant-ph/0009063",
       "https://github.com/the-omega-institute/trureturing/pull/38058"
     ],
     "request": 1205,
     "request_kind": "formalization",
-    "source_digest": "8ddb5fa58c8fe16e677fe8682849d7e5d8b1fbdffba9f7a370457e96dc227038",
+    "source_digest": "012ff7a59ab6467206f2aae37ecf1b5653069898d4e710c53031602502445531",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -5499,15 +5500,295 @@
       "https://arxiv.org/abs/1708.00769",
       "https://arxiv.org/abs/2403.19247v1",
       "https://doi.org/10.1109/TIT.2023.3307437",
-      "https://doi.org/10.3390/e25101466"
+      "https://doi.org/10.3390/e25101466",
+      "https://github.com/the-omega-institute/trureturing/pull/38129"
     ],
     "request": 1214,
     "request_kind": "formalization",
-    "source_digest": "56ed92f995cb56406429ae41aa5ac7b655709bb8efd616808b0d5061a1e8b8a2",
+    "source_digest": "8ed96332d0586881373d9c35aaf99a22172b16e85e95cc21d74c386c4ddb1a3a",
     "state": "preparing",
     "statement": "",
     "target": null,
     "title": "Approximate phase records on cyclic grids under adaptive observation",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Conformal interface saturation: sharp Dirac stability and cutoff recovery obstructions” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1110.5713",
+      "https://arxiv.org/abs/1410.0664",
+      "https://arxiv.org/abs/2205.04722",
+      "https://arxiv.org/abs/2307.14434",
+      "https://arxiv.org/abs/2404.01515",
+      "https://arxiv.org/html/2611.39186v1#S4",
+      "https://doi.org/10.1007/s11005-022-01510-9",
+      "https://github.com/the-omega-institute/trureturing/pull/38149"
+    ],
+    "request": 1215,
+    "request_kind": "formalization",
+    "source_digest": "e19033bc66e69a90758c7e21251e2631e19d228c1d352ac63012878e55818016",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Conformal interface saturation: sharp Dirac stability and cutoff recovery obstructions",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize universal Milnor attractors on the Hilbert cube” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2611.15353v1",
+      "https://doi.org/10.2140/pjm.1971.38.281"
+    ],
+    "request": 1216,
+    "request_kind": "formalization",
+    "source_digest": "ecb6f59285ca46dcecaacdc0071f9ea8f86c8da3651b7b8374f23032bba57e61",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize universal Milnor attractors on the Hilbert cube",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize signed Kloosterman–Hecke cancellation on prime-power strata” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2511.07550",
+      "https://arxiv.org/html/1801.07658v3",
+      "https://arxiv.org/html/1801.07658v3#S2.Thmconjecture2",
+      "https://arxiv.org/html/2610.10372v1",
+      "https://arxiv.org/html/2611.12500v1",
+      "https://arxiv.org/pdf/1207.0617",
+      "https://doi.org/10.1007/s10476-026-00197-7",
+      "https://doi.org/10.5802/ambp.385",
+      "https://www.numdam.org/item/ASENS_1978_4_11_4_471_0/"
+    ],
+    "request": 1217,
+    "request_kind": "formalization",
+    "source_digest": "9de74660fae39ca38ecd1f0cf55f445c54a4603e46aa0e5b7556983fb56e535c",
+    "state": "preparing",
+    "statement": "The exact stationary-phase identity, additive and quadratic reciprocity, cutoff-preserving interval completion, and Gram row bound have finite statements. The library has modular prime-power tools in `D5/S3/Arith/CharacterSums/PascadiPrimeSquareHyperbola.lean` and `PascadiTorusConductor.lean`, and finite quadratic character correlations in `QuadraticCharacterGram.lean`. The complete twisted Kloosterman trace bound uses the cited sheaf and monodromy results. The Hecke specialization additionally uses the adjoint moment bound. The requested end result is the actual bilinear estimate, with these analytic dependencies explicitly identified.",
+    "target": null,
+    "title": "Formalize signed Kloosterman–Hecke cancellation on prime-power strata",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Four-block entropy loss: equality, stability, and exact observation fiber” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2310.03227",
+      "https://arxiv.org/html/2611.40180v1#A1.SS1"
+    ],
+    "request": 1218,
+    "request_kind": "formalization",
+    "source_digest": "e54ffbce02bfa48fa3749c295db0e1dc40e0aca9306d0061a6acdc0022107921",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Four-block entropy loss: equality, stability, and exact observation fiber",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize the sharp Hansen–Zhang matrix entropy counterexample” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1007.4626",
+      "https://arxiv.org/abs/1309.4046",
+      "https://arxiv.org/abs/1402.2118v3",
+      "https://arxiv.org/abs/1405.7885v4",
+      "https://arxiv.org/abs/2610.29576v1",
+      "https://github.com/the-omega-institute/trureturing/blob/806711ab5126dc86e229ab36ca860a23c94d7a42/D5/S3/Quantum/Lieb/HilbertSchmidtOperatorSpace.lean",
+      "https://github.com/the-omega-institute/trureturing/blob/806711ab5126dc86e229ab36ca860a23c94d7a42/D5/S3/Quantum/Lieb/QuadraticPerspective.lean"
+    ],
+    "request": 1219,
+    "request_kind": "formalization",
+    "source_digest": "b395857459a7b0afb299939b5516bb51f8b525b8d1f8ba41d504b1b8bd228f77",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize the sharp Hansen–Zhang matrix entropy counterexample",
     "translations": {}
   }
 ]
