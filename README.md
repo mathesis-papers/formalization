@@ -2,7 +2,7 @@
 
 This repository is a projection of public Mathesis routes. Mathesis, its MongoDB records and independent verifier receipts remain the authority. A clone can read and compile the projected sources independently of trureturing publication. Repository pull requests and CI confer no verification or credit.
 
-Snapshot: `2026-12-01T23:26:52.618030333Z`. API: https://mathesis-omega-research.apps.chrono-ai.fun.
+Snapshot: `2026-12-02T02:03:29.282193676Z`. API: https://mathesis-omega-research.apps.chrono-ai.fun.
 
 | Category | Count | Scope |
 |---|---:|---|
