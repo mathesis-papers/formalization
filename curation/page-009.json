@@ -4259,7 +4259,7 @@
     ],
     "request": 1191,
     "request_kind": "formalization",
-    "source_digest": "305c908176210ade1147faa8b3c92209691176cd9bbcab2a7bc75ee3d3a42ef5",
+    "source_digest": "ea66f690857c8263d1d6dcb8bbba255c1d6392a915208025687f842f1c45b260",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4312,11 +4312,12 @@
       "https://arxiv.org/abs/2611.41900v1",
       "https://arxiv.org/html/2611.41898v1",
       "https://arxiv.org/html/2611.41900v1",
-      "https://doi.org/10.1063/1.2432065"
+      "https://doi.org/10.1063/1.2432065",
+      "https://github.com/the-omega-institute/trureturing/pull/38003"
     ],
     "request": 1192,
     "request_kind": "formalization",
-    "source_digest": "95cfe0dba99fe707130506da70ac3a03badd46d9119394803e7fc2d928460747",
+    "source_digest": "33d19e0ba8fd978fef38d4d25bc6739b101623f4cc3e7a8609b08cad95807258",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4365,6 +4366,7 @@
     "motivation": "",
     "references": [
       "https://arxiv.org/abs/1208.6254",
+      "https://arxiv.org/abs/1311.3258",
       "https://arxiv.org/abs/1601.05412",
       "https://arxiv.org/abs/hep-th/9211072",
       "https://arxiv.org/abs/math/0402315",
@@ -4372,7 +4374,7 @@
     ],
     "request": 1193,
     "request_kind": "formalization",
-    "source_digest": "edd073078d93c7bac0f5510b6a4bf08d3fc79dbe5f81237c3264348ab371bd27",
+    "source_digest": "fa67552a5100e522b5fca6c7a6c915efca7daf5a899912e2f41133ac87742cbc",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4423,11 +4425,12 @@
       "https://arxiv.org/abs/0807.1338",
       "https://arxiv.org/abs/quant-ph/0606035v1",
       "https://arxiv.org/html/2607.10663v2#A4",
-      "https://arxiv.org/html/2611.39454v1"
+      "https://arxiv.org/html/2611.39454v1",
+      "https://github.com/the-omega-institute/trureturing/pull/38005"
     ],
     "request": 1194,
     "request_kind": "formalization",
-    "source_digest": "47d69de51e05ba15ae5ba808c99e245f2ab9388b6c02de6d402c742c21f07a0e",
+    "source_digest": "53584b76163385b3ea3ef488cb6bc93b44ad238934ae45f78af45201ab336372",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4539,11 +4542,12 @@
     "references": [
       "https://arxiv.org/abs/1707.08388",
       "https://arxiv.org/abs/1810.00463",
-      "https://arxiv.org/abs/hep-th/9111004"
+      "https://arxiv.org/abs/hep-th/9111004",
+      "https://arxiv.org/abs/math/0503266"
     ],
     "request": 1196,
     "request_kind": "formalization",
-    "source_digest": "6be3c8a4d1a80676bdfbca914a9907a608508a03ec66577b819ceef6b4d28a63",
+    "source_digest": "348973aaa35abebbb18c432af621c6592a2b4cbcf00f688a25d9a3bbf8a6d4f8",
     "state": "preparing",
     "statement": "",
     "target": null,
@@ -4632,6 +4636,386 @@
     "statement": "For every n≥14 the largest absolute edge jump is two. At n=14 the k=5 pair attains it. For n≥15, with t=n−11, (t,4,4,2,1) and (t,4,4,3) are adjacent and have dimensions (4,2) at t=4 and (5,3) at t>4.",
     "target": null,
     "title": "[Formalization] For every n≥14 the largest absolute edge jump is two. At n=14 the k=5 pair attains it. For n≥15, with t=n−11, (t,4,4,2,1) and (t,4,4,3) are adjacent and have dimensions… | DOI:10.48550/arxiv.2605.28981 | Problems 7.4 and 8.2, growth clauses",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize Dawsey–McCarthy Table 2 row 15 via the order-24 Jacobi sum” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/2101.06303v1#Ch0.T2",
+      "https://doi.org/10.1090/S0002-9947-1987-0879564-8",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1195",
+      "https://mathweb.ucsd.edu/~revans/GaussJacobi1979.pdf#page=23",
+      "https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/24/3/h/a/"
+    ],
+    "request": 1199,
+    "request_kind": "formalization",
+    "source_digest": "24e7f7e24dbcc2cfc892fbee588a13563a018f462ca6b36ba8668d4f8c4c0921",
+    "state": "preparing",
+    "statement": "For each prime p ≡ 1 mod 12 and each character A of order twelve, the normalized row-15 value in Dawsey–McCarthy Table 2 equals the coefficient of 24.3.h.a. Both are zero for p ≡ 13 mod 24. For p ≡ 1 mod 24 write p = x² + 6y². Their common value is 2(x²−6y²).",
+    "target": null,
+    "title": "Formalize Dawsey–McCarthy Table 2 row 15 via the order-24 Jacobi sum",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      }
+    ],
+    "known_evidence": "Li established the overhead criterion and gave a direct single-time calibration. Ingham established the classical Fourier-gap mechanism. Ramsey and dynamical-decoupling noise spectroscopy supply the experimental setting. The Scribe proof places their ingredients in a single decision problem with an exact observation-equivalence statement and a uniform adaptive testing bound. Candidate Lean stages are the Fourier gap with positive spectral realization, the fixed-moment construction, and the controlled Duhamel estimate with Gaussian averaging. Search existing Fourier inversion, polynomial Gram positivity, Gaussian-process, and trace-norm contracts before adding interfaces.\n\n[Li, Theorem 1 and Appendix F](https://arxiv.org/html/2611.41678v1#A6) · [Ingham](https://doi.org/10.1112/jlms/s1-9.1.29) · [Álvarez and Suter](https://arxiv.org/abs/1106.3463)\n\n[Merged Scribe and Library delivery](https://github.com/the-omega-institute/trureturing/pull/38025)",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1106.3463",
+      "https://arxiv.org/html/2611.41678v1#A6",
+      "https://doi.org/10.1112/jlms/s1-9.1.29",
+      "https://github.com/the-omega-institute/trureturing/pull/38025"
+    ],
+    "request": 1200,
+    "request_kind": "formalization",
+    "source_digest": "e56be0a374979fbb2c3cffa95a734b9b4b0f61502e09ca9edeb59747ceb0e6f0",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Finite-horizon Gaussian dephasing: sharp spectral identification and adaptive certification limits",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize two noncommutative ranges of the He–Saunderson–Fawzi compatibility bound” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/2310.03227v1",
+      "https://arxiv.org/abs/2502.05627v1",
+      "https://arxiv.org/abs/2503.06328",
+      "https://arxiv.org/abs/2511.10584v4",
+      "https://arxiv.org/abs/2606.04348",
+      "https://arxiv.org/abs/2608.09206",
+      "https://arxiv.org/abs/2611.06404",
+      "https://doi.org/10.1007/s10107-025-02314-0",
+      "https://github.com/the-omega-institute/trureturing/blob/dev/Library/Divergence/he2025operatorconvexity.md",
+      "https://github.com/the-omega-institute/trureturing/issues/23103",
+      "https://github.com/the-omega-institute/trureturing/issues/23332",
+      "https://github.com/the-omega-institute/trureturing/pull/23154",
+      "https://github.com/the-omega-institute/trureturing/pull/23635"
+    ],
+    "request": 1201,
+    "request_kind": "formalization",
+    "source_digest": "4cf05e10920c6393ad8c5f344b0f22015a208ba77e0e6610d73bc190abed6c7b",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Formalize two noncommutative ranges of the He–Saunderson–Fawzi compatibility bound",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Finite dihedral entropy data: exact modular losses and CFT vacuum free-energy bounds” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1309.1121",
+      "https://arxiv.org/abs/1407.1358",
+      "https://arxiv.org/abs/1505.07839",
+      "https://arxiv.org/abs/1605.08072",
+      "https://arxiv.org/html/2611.41674v1"
+    ],
+    "request": 1202,
+    "request_kind": "formalization",
+    "source_digest": "f1d94211917eb7c13eb156d06577945c90b72c047dcc7a05b92618d7fd7e9677",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Finite dihedral entropy data: exact modular losses and CFT vacuum free-energy bounds",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Formalize superlinear three-segment crossing growth and the two-minimal-pair optimum” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/math/0301149",
+      "https://arxiv.org/html/2611.29175v2",
+      "https://arxiv.org/html/2611.29175v2#S8.SS4",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1203#issuecomment-7329935228"
+    ],
+    "request": 1203,
+    "request_kind": "formalization",
+    "source_digest": "7c5e15c0ca1543ed363a45c87768fc9ddf2cc4fb86739ac35dab7478f109ec9c",
+    "state": "preparing",
+    "statement": "For every integer \\(k\\ge1\\), Ozawa's three-segment crossing number satisfies \\(c_3(T(2,2k+1))\\le k^2+3k-1\\). Among presentations in which two of the three segment pairs have exactly \\(k\\) crossings each, the minimum is exactly \\(k^2+3k-1\\), with no assumption on the interleaving of the middle segment's crossings.\n\nThe construction removes the outer empty monogon of Ozawa's spiral. The lower bound uses the signed change of knot Floer \\(\\tau\\), the disk obtained by cutting along the middle segment, and the Conway coefficient, which fixes the interleaving inversion count. The first question about the exact unrestricted minimum remains open. [Ozawa, arXiv:2611.29175v2](https://arxiv.org/html/2611.29175v2) · [Ozsváth–Szabó](https://arxiv.org/abs/math/0301149)",
+    "target": null,
+    "title": "Formalize superlinear three-segment crossing growth and the two-minimal-pair optimum",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "The rectangular phase is a specialization of Wang and Clerk's Eq. (12b) and Appendix C Eq. (54). Paz-Silva, Norris and Viola derive the thermal symmetrized/antisymmetrized relation and thermometry. Li supplies the inverse-square overhead criterion. The project target combines a fixed-temperature exact Ramsey obstruction with finite-window controlled injectivity, including the one-parameter equal-duration protocol. The known Lean module D5/S3/Quantum/Analysis/NullConeGravity/NullModularKMSUniqueness provides normalization and KMS strip estimates. Reuse the classical Fourier-gap construction in #1200.\n\n[Wang and Clerk](https://arxiv.org/html/2104.02047#A3.E54) · [Paz-Silva, Norris and Viola](https://arxiv.org/html/1609.01792) · [Li](https://arxiv.org/html/2611.41678v1#A6) · [Classical spectral target](https://github.com/the-omega-institute/trureturing-requests/issues/1200)",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Thermal Gaussian bath spectroscopy: finite-horizon KMS injectivity and Ramsey ambiguity” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/html/1609.01792",
+      "https://arxiv.org/html/2104.02047#A3.E54",
+      "https://arxiv.org/html/2611.41678v1#A6",
+      "https://github.com/the-omega-institute/trureturing-requests/issues/1200"
+    ],
+    "request": 1204,
+    "request_kind": "formalization",
+    "source_digest": "74538d97c9a3ac6790b3fc4650a9fb27a31007923aec3bcd5ec8a51e94d01cda",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Thermal Gaussian bath spectroscopy: finite-horizon KMS injectivity and Ramsey ambiguity",
+    "translations": {}
+  },
+  {
+    "basis": "canonical_issue_text",
+    "contribution": "",
+    "credit": "",
+    "gaps": [
+      {
+        "code": "statement",
+        "detail": "Extract the complete source statement, including referenced definitions and every conclusion; registration does not supply a self-contained result."
+      },
+      {
+        "code": "value",
+        "detail": "Explain this result's mathematical use and what an exact formal proof adds."
+      },
+      {
+        "code": "source_audit",
+        "detail": "Verify exact-version source bytes and every requested clause. Resolve definitions, quantifiers, hypotheses, dependencies and boundary cases. Issue text and source links remain unreviewed evidence."
+      },
+      {
+        "code": "coverage",
+        "detail": "Compare all clauses with exact pinned declarations and their joint hypotheses. A linked Lean file does not establish complete coverage."
+      },
+      {
+        "code": "target",
+        "detail": "Prepare a closed complete Lean proposition in the public Mathlib profile, preserving every clause and exhibiting consistent hypotheses."
+      },
+      {
+        "code": "independent_review",
+        "detail": "Obtain a separate whole-source correspondence and nonvacuity audit with clause-level evidence, actual pinned elaboration and protected maintainer admission."
+      },
+      {
+        "code": "credit",
+        "detail": "Verify original authors and prior attribution from the cited work. The issue registrant is not automatically the mathematical author."
+      },
+      {
+        "code": "dependency_search",
+        "detail": "Locate definitions and prerequisite lemmas for “Finite dephasing process memory: rank-sharp deterministic phase records for two and three intervals” at exact revisions before choosing a library profile."
+      }
+    ],
+    "known_evidence": "",
+    "motivation": "",
+    "references": [
+      "https://arxiv.org/abs/1505.02510",
+      "https://arxiv.org/abs/1708.00769",
+      "https://arxiv.org/abs/2403.19247",
+      "https://arxiv.org/abs/quant-ph/0009063"
+    ],
+    "request": 1205,
+    "request_kind": "formalization",
+    "source_digest": "db962f4d74dea88fb5badb39e35a8670427e13dac76c80e50b88c04f9fc22538",
+    "state": "preparing",
+    "statement": "",
+    "target": null,
+    "title": "Finite dephasing process memory: rank-sharp deterministic phase records for two and three intervals",
     "translations": {}
   }
 ]
