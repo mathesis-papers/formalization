@@ -2,7 +2,7 @@
 
 This repository is a projection of public Mathesis routes. Mathesis, its MongoDB records and independent verifier receipts remain the authority. A clone can read and compile the projected sources independently of trureturing publication. Repository pull requests and CI confer no verification or credit.
 
-Snapshot: `2026-12-03T06:41:12.940622393Z`. API: https://mathesis-omega-research.apps.chrono-ai.fun.
+Snapshot: `2026-12-03T09:51:39.834007477Z`. API: https://mathesis-omega-research.apps.chrono-ai.fun.
 
 | Category | Count | Scope |
 |---|---:|---|
@@ -31,6 +31,6 @@ For a proof or disproof bundle, first prepare the root Lake workspace (`lake exe
 
 ## Take part
 
-Use [Mathesis Contribute](https://mathesis-omega-research.apps.chrono-ai.fun/contribute) and [sdk/contribute](https://github.com/the-omega-institute/mathesis/tree/develop/sdk/contribute). Choose one open ready fixed target, read its exact source and participation instructions, then fork `mathesis-papers/contribute`. Change only `proofs/<target-id>/Solution.lean` and its allowed Modules helpers, and open one PR against `mathesis-papers/contribute:main` with the canonical request link. The pinned Rust harness checks the unchanged target and preserves the original contributor receipt. Shared-library admission is the separate completion event used for eligible credit. This projection is a reading and replay artifact; its curated targets do not accept proof submissions.
+Use [Mathesis Contribute](https://mathesis-omega-research.apps.chrono-ai.fun/contribute) and [sdk/contribute](https://github.com/the-omega-institute/mathesis/tree/develop/sdk/contribute). Choose one open ready fixed target, read its exact source and participation instructions, then fork `the-omega-institute/mathesis-contribute`. Change only `proofs/<target-id>/Solution.lean` and its allowed Modules helpers, and open one PR against `the-omega-institute/mathesis-contribute:main` with the canonical request link. The pinned Rust harness checks the unchanged target and preserves the original contributor receipt. Shared-library admission is the separate completion event used for eligible credit. This projection is a reading and replay artifact; its curated targets do not accept proof submissions.
 
 [index/nodes.json](index/nodes.json) and `index/papers/<work>.json` keep the base/new/open/no-target split and exact API reasons. [LEADERBOARD.md](LEADERBOARD.md) and [leaderboard.json](leaderboard.json) preserve both public boards, with separate scopes. Finished work is displayed here and may be written back through the [trureturing request queue](https://github.com/the-omega-institute/trureturing-requests); request URL, state and revision remain null until publicly known. This generator never submits a request or invents write-back state.
