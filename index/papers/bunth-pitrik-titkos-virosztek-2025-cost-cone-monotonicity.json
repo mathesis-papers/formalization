@@ -1,0 +1,284 @@
+{
+  "authors": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "lean_source": {
+    "revision": "ce1e707a1a9f943e921e27e2ea055dcc834d8f20",
+    "url": "https://github.com/the-omega-institute/trureturing/blob/ce1e707a1a9f943e921e27e2ea055dcc834d8f20/D5/S3/Quantum/QuantumChannels/CostConeMonotonicity/Monotonicity.lean#L605"
+  },
+  "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+  "schema": "mathesis.formalization-paper.v1",
+  "split": {
+    "covered_by_existing_base": [],
+    "disproved": [],
+    "newly_formalized": [],
+    "no_target_yet": [
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s1",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:3:s1",
+        "kind": "paper",
+        "label": "Theorem",
+        "lean_source": {
+          "revision": "ce1e707a1a9f943e921e27e2ea055dcc834d8f20",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ce1e707a1a9f943e921e27e2ea055dcc834d8f20/D5/S3/Quantum/QuantumChannels/CostConeMonotonicity/Monotonicity.lean#L605"
+        },
+        "lineage": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:s1",
+        "macros": {
+          "\\Cp": "\\mathcal C",
+          "\\R": "\\mathbb R"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For any complex Hilbert space $H$ and $0<p\\le q<\\infty$ one has\n$\\Cp_p(H)\\subseteq\\Cp_q(H)$. If $p<q$ and $A$ has $n$ spectral values,\nthen $G_p(A)=\\sum_{\\ell=1}^m G_q(B_\\ell)$ with $m\\le\\binom{n}{2}$,\nwhere each $B_\\ell$ is a real function of $A$.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s2",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:3:s2",
+        "kind": "paper",
+        "label": "Proposition",
+        "lean_source": {
+          "revision": "ce1e707a1a9f943e921e27e2ea055dcc834d8f20",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ce1e707a1a9f943e921e27e2ea055dcc834d8f20/D5/S3/Quantum/QuantumChannels/CostConeMonotonicity/Monotonicity.lean#L605"
+        },
+        "lineage": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:s2",
+        "macros": {
+          "\\Cp": "\\mathcal C",
+          "\\R": "\\mathbb R"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "Let $A$ be bounded and selfadjoint with $n\\ge2$ distinct spectral values.\nIn a representation $G_p(A)=\\sum_{\\ell=1}^m G_q(B_\\ell)$ with bounded\nselfadjoint $B_\\ell$:\n\\begin{enumerate}\n\\item For $0<p<2$ and $q=4$ one needs $m\\ge n-1$.\n\\item For $n=3$ and any finite $0<p<q$ the minimum is two.\n\\end{enumerate}",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s3",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:3:s3",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ce1e707a1a9f943e921e27e2ea055dcc834d8f20",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ce1e707a1a9f943e921e27e2ea055dcc834d8f20/D5/S3/Quantum/QuantumChannels/CostConeMonotonicity/Monotonicity.lean#L605"
+        },
+        "lineage": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:s3",
+        "macros": {
+          "\\Cp": "\\mathcal C",
+          "\\R": "\\mathbb R"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $0<p<2$ the compact diagonal operator $Ae_j=j^{-1}e_j$ on\n$\\ell^2(\\mathbb N)$ has a cost $|A\\otimes I-I\\otimes A^T|^p$ in the\noperator-norm closure of $\\Cp_4$, but that cost is not a finite sum of\nquartic costs even of arbitrary bounded selfadjoint observables.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s4",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:3:s4",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ce1e707a1a9f943e921e27e2ea055dcc834d8f20",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ce1e707a1a9f943e921e27e2ea055dcc834d8f20/D5/S3/Quantum/QuantumChannels/CostConeMonotonicity/Monotonicity.lean#L605"
+        },
+        "lineage": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:s4",
+        "macros": {
+          "\\Cp": "\\mathcal C",
+          "\\R": "\\mathbb R"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "The cones at finite exponents coincide for $0<p\\le1$. For $0<p<q<\\infty$\nwith $q>1$ on separable spaces of dimension at least three, inclusion is\nstrict. All finite-order cones coincide in dimension at most two.\nFor separable $H$ one also has $\\Cp_p(H)\\subseteq\\Cp_\\infty(H)$ for every\nfinite $p>0$, with the limit cone defined in \\cite[eq.~(28)]{BPTV}.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity"
+      },
+      {
+        "attribution": null,
+        "authors": [
+          {
+            "affiliation": "ChronoAI Pte Ltd, Singapore",
+            "name": "Haobo Ma"
+          },
+          {
+            "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+            "name": "Wenlin Zhang"
+          }
+        ],
+        "claim": "s5",
+        "classification": "no_target_yet",
+        "contributor": null,
+        "identity": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:3:s5",
+        "kind": "paper",
+        "label": "Corollary",
+        "lean_source": {
+          "revision": "ce1e707a1a9f943e921e27e2ea055dcc834d8f20",
+          "url": "https://github.com/the-omega-institute/trureturing/blob/ce1e707a1a9f943e921e27e2ea055dcc834d8f20/D5/S3/Quantum/QuantumChannels/CostConeMonotonicity/Monotonicity.lean#L605"
+        },
+        "lineage": "collected:bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity:s5",
+        "macros": {
+          "\\Cp": "\\mathcal C",
+          "\\R": "\\mathbb R"
+        },
+        "next_step": "Formalization work is coordinated through the shared requests.",
+        "proof_basis": null,
+        "proof_state": "preparing",
+        "reason": "Formalization work is coordinated through the shared requests.",
+        "receipt": null,
+        "record": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity",
+        "request_queue_url": "https://github.com/the-omega-institute/trureturing-requests",
+        "results": [],
+        "scope": "in_scope",
+        "statement": "For $0<p\\le2$ and every finite family of bounded finite-spectrum\nobservables on a separable $H$, the centered cost in equation~(25) of\n\\cite{BPTV} is nonnegative for every pair of states.",
+        "status": "preparing",
+        "target_digest": null,
+        "target_path": null,
+        "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+        "toolchain": null,
+        "trureturing_write_back": {
+          "request_url": null,
+          "revision": null,
+          "state": null
+        },
+        "version": 3,
+        "work": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity"
+      }
+    ],
+    "open_target": []
+  },
+  "title": "Generator counts for Bunth, Pitrik, Titkos and Virosztek's cost-cone conjecture: beyond the anonymous proof",
+  "trureturing_write_back": {
+    "request_url": null,
+    "revision": null,
+    "state": null
+  },
+  "version": 3,
+  "work": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity"
+}
